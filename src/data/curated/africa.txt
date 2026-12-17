@@ -1,0 +1,55 @@
+# ISO|stolica|ocena|koszty vs PL %|ruch|wtyczki|napięcie|napiwki|angielski|woda|wjazd|najlepsze miesiące|temp. stolicy I-XII|szczepienia|dania|uzasadnienie
+DZ|Algier|3|-45|R|CF|230|1|1|0|V|4-5,10|12,12,14,16,19,23,26,27,24,20,16,13|A|Kuskus;Chakhchoukha;Mechoui|Słaba infrastruktura turystyczna i brud w miastach.
+AO|Luanda|2|+10|R|C|220|1|1|0|P30|5-9|27,28,28,27,25,22,21,21,23,25,26,27|AYM|Muamba de galinha;Funge;Calulu|Drogo i bardzo słaby standard poza enklawami.
+BJ|Porto-Novo|2|-40|R|CE|220|1|1|0|EV30|11-2|27,28,29,28,27,26,25,25,26,27,27,27|AYM|Amiwo;Akassa;Kuli kuli|Słaba infrastruktura i higiena.
+BW|Gaborone|6|-20|L|DGM|230|2|3|1|P90|5-10|26,25,23,20,16,13,13,16,20,24,25,26|AM|Seswaa;Pap;Morogo|Safari na wysokim poziomie, kraj spokojny i stabilny.
+BF|Wagadugu|1|-45|R|CE|220|1|1|0|V|11-2|25,28,31,33,32,29,27,26,27,29,28,26|AYM|Tô;Riz gras;Poulet bicyclette|Zagrożenie terrorystyczne, MSZ odradza podróże.
+BI|Gitega|2|-55|R|CE|220|1|1|0|V|6-8|21,21,21,21,21,20,20,21,22,22,21,21|AYM|Boko boko;Ugali;Fasola z bananami|Bardzo uboga infrastruktura.
+TD|Ndżamena|1|-30|R|CDEF|220|1|1|0|V|11-2|24,27,31,33,33,31,28,27,28,29,27,25|AYM|Boule;Kissar;Gombo|Wysokie ryzyko, MSZ odradza podróże.
+CD|Kinszasa|1|-20|R|CDE|220|1|1|0|V|6-9|26,27,27,27,26,24,22,23,25,26,26,26|AYM|Moambe;Fufu;Pondu|Wysokie ryzyko i bardzo słaba higiena.
+DJ|Dżibuti|3|+10|R|CE|220|1|1|0|EV30|11-2|26,26,27,29,31,34,36,36,33,29,27,26|AM|Skoudehkaris;Fah-fah;Lahoh|Upał i słaba infrastruktura turystyczna.
+EG|Kair|3|-55|R|CF|220|2|2|0|VOA30|10-4|14,15,18,22,25,28,29,29,27,24,19,15|A|Koshari;Ful medames;Molokhia|Piramidy i resorty, ale poza nimi brud, nagabywanie i chaos.
+ER|Asmara|2|-40|R|CL|230|1|1|0|V|10-3|13,14,16,17,18,18,17,17,17,16,14,13|AM|Zigni;Injera;Shiro|Kraj zamknięty, trudno dostępny.
+ET|Addis Abeba|3|-55|R|CEFL|220|1|1|0|EV30|10-3|16,17,18,18,19,17,16,16,16,16,15,15|AYM|Injera z wotem;Doro wat;Tibs|Ciekawa historia, ale bieda i słaba higiena.
+GA|Libreville|3|+20|R|C|220|1|1|0|EV30|6-9|27,27,27,27,27,25,24,24,25,26,26,26|AYM|Poulet nyembwe;Maniok;Ryba z grilla|Drogo i słaba infrastruktura turystyczna.
+GM|Bandżul|3|-45|R|G|230|1|3|0|P90|11-5|24,25,26,26,26,28,28,27,28,28,27,25|AYM|Domoda;Benachin;Yassa|Tanie plaże, ale niski standard poza hotelami.
+GH|Akra|3|-30|R|DG|230|1|3|0|V|11-3|27,28,28,28,27,26,25,25,25,26,27,27|AYM|Jollof rice;Fufu;Kelewele|Przyjaźnie, ale brud i słaba infrastruktura.
+GN|Konakry|1|-40|R|CFK|220|1|1|0|V|11-4|27,27,28,28,28,27,26,25,26,27,27,27|AYM|Riz sauce arachide;Fouti;Poulet yassa|Bardzo niski standard i ryzyko zdrowotne.
+GW|Bissau|1|-40|R|C|220|1|1|0|VOA90|11-5|25,26,27,27,28,28,27,26,27,27,27,25|AYM|Caldo de mancarra;Jollof;Ryba z grilla|Bardzo słaba infrastruktura.
+GQ|Malabo|2|+10|R|CE|220|1|1|0|V|12-2|25,26,26,26,26,25,24,24,24,25,25,25|AYM|Succotash;Pepesoup;Ryba w liściach|Drogo, zamknięty kraj, słaba infrastruktura.
+KE|Nairobi|5|-35|L|G|240|2|3|0|ETA90|7-10,1-2|19,20,21,20,19,17,16,17,19,20,19,19|AyM|Nyama choma;Ugali;Sukuma wiki|Świetne safari w lodge'ach, ale Nairobi brudne i niebezpieczne.
+KM|Moroni|2|-40|L|CE|220|1|1|0|VOA45|5-10|27,27,27,27,26,25,24,24,25,26,27,27|AM|Langouste à la vanille;Mataba;Pilaou|Bardzo słaba infrastruktura turystyczna.
+CG|Brazzaville|2|-10|R|CE|230|1|1|0|V|6-9|26,26,27,27,26,24,23,24,25,26,26,26|AYM|Saka-saka;Moambe;Liboké|Wysokie ryzyko i słaba higiena.
+LS|Maseru|4|-45|L|M|220|1|3|0|P14|3-5,9-11|21,20,18,14,10,7,7,9,13,16,18,20|A|Papa;Moroho;Likhobe|Piękne góry, ale bieda i słaba infrastruktura.
+LR|Monrovia|1|-30|R|AB|120|1|3|0|V|11-4|26,27,27,27,26,25,25,25,25,26,26,26|AYM|Jollof rice;Fufu;Palm butter soup|Bardzo niski standard i ryzyko zdrowotne.
+LY|Trypolis|1|-50|R|CDFL|230|1|1|0|V|10-4|13,14,16,19,22,26,28,29,27,23,18,14|A|Bazeen;Kuskus;Shorba|Konflikt zbrojny, MSZ odradza podróże.
+MG|Antananarywa|3|-55|R|CDEJK|220|1|1|0|VOA30|4-11|21,21,20,19,17,15,14,15,17,19,20,21|AM|Romazava;Ravitoto;Mofo gasy|Unikalna przyroda, ale bieda i słaba infrastruktura.
+MW|Lilongwe|2|-50|L|G|230|1|3|0|EV30|5-10|22,22,21,20,17,15,15,17,20,23,23,22|AM|Nsima;Chambo;Kondowole|Bardzo uboga infrastruktura.
+ML|Bamako|1|-45|R|CE|220|1|1|0|V|11-2|25,28,31,33,32,29,27,26,27,28,27,25|AYM|Tiguadege na;Riz au gras;Fakoye|Zagrożenie terrorystyczne, MSZ odradza podróże.
+MA|Rabat|3|-30|R|CE|220|2|2|2|P90|3-5,9-11|12,13,14,16,18,21,23,23,22,19,16,13|A|Tadżin;Kuskus;Harira|Piękne kolory i atrakcje, ale brud i nagabywanie na co dzień.
+MR|Nawakszut|2|-40|R|C|220|1|1|0|VOA30|11-2|21,23,24,26,27,28,28,29,30,28,25,22|AM|Thieboudienne;Méchoui;Couscous|Pustynia i bardzo słaba infrastruktura.
+MU|Port Louis|8|-20|L|CG|230|1|3|1|P90|5-11|27,27,27,26,24,22,22,22,23,24,25,26|A|Dholl puri;Rougaille;Curry rybne|Resorty w wysokim standardzie, wyspa spokojna.
+MZ|Maputo|3|-30|L|CFM|220|1|1|0|P30|5-10|26,26,25,24,21,19,19,20,21,22,24,25|AYM|Matapa;Piri-piri chicken;Krewetki|Piękne plaże, ale bieda i słaba infrastruktura.
+NA|Windhuk|7|-20|L|DM|220|2|3|1|VOA90|5-10|24,23,22,19,16,13,13,16,20,22,23,24|AM|Kapana;Potjiekos;Biltong|Spokojnie, dobre drogi i kempingi, pustynne krajobrazy.
+NE|Niamey|1|-45|R|ABCDEF|220|1|1|0|V|11-2|25,28,32,35,34,32,29,28,29,31,29,26|AYM|Djerma stew;Kilishi;Fura|Zagrożenie terrorystyczne, MSZ odradza podróże.
+NG|Abudża|1|-40|R|DG|240|1|3|0|V|11-2|26,28,30,30,28,26,25,25,25,26,26,26|AyM|Jollof rice;Suya;Egusi soup|Wysokie ryzyko i bardzo słaba higiena.
+ZA|Pretoria|6|-20|L|CDMN|230|2|3|1|P90|9-5|22,22,20,17,14,11,11,14,18,20,21,22|A|Braai;Bobotie;Bunny chow|Kapsztad i winnice w świetnym standardzie, ale wysoka przestępczość.
+CF|Bangi|1|-30|R|CE|220|1|1|0|V|11-2|26,28,29,28,27,26,25,25,26,26,26,25|AYM|Kanda;Gozo;Maniok|Konflikt zbrojny, MSZ odradza podróże.
+CV|Praia|6|-25|R|CF|220|1|2|0|ETA30|11-6|23,23,24,24,25,26,26,27,27,27,26,24|A|Cachupa;Pastel com diabo dentro;Ryba z grilla|Sal i Boa Vista mają dobre resorty, poza nimi skromnie.
+RW|Kigali|4|-45|R|CJ|230|1|2|0|VOA30|6-9,12-2|21,21,21,21,20,21,21,22,22,21,20,21|AyM|Brochettes;Isombe;Ugali|Wyjątkowo czyste ulice jak na Afrykę, ale ogólny standard wciąż niski.
+SN|Dakar|3|-30|R|CDEK|230|1|1|0|P90|11-5|21,21,22,22,23,26,27,27,28,28,26,23|AYM|Thieboudienne;Yassa;Mafé|Ciekawe miejsce, ale brud i nagabywanie.
+SC|Victoria|9|+40|L|G|240|1|3|1|ETA90|4-5,10-11|27,27,28,28,28,27,26,26,27,27,27,27||Curry z owoców morza;Ladob;Grillowana ryba|Rajskie, zadbane plaże i dobre resorty.
+SL|Freetown|1|-40|R|DG|230|1|3|0|VOA30|11-4|27,27,28,28,27,26,25,25,26,26,27,27|AYM|Cassava leaves;Jollof rice;Groundnut soup|Bardzo niski standard i ryzyko zdrowotne.
+SO|Mogadiszu|1|-40|R|C|220|1|1|0|V|12-3|27,27,28,29,29,27,26,26,27,28,28,27|AYM|Bariis iskukaris;Canjeero;Suqaar|Wojna i terroryzm, MSZ odradza podróże.
+SZ|Mbabane|5|-35|L|M|230|1|3|0|P30|5-9|20,20,19,17,14,12,12,13,16,17,18,19|A|Sishwala;Umncweba;Emahewu|Spokojne safari, ale skromna infrastruktura.
+SD|Chartum|1|-50|R|CD|230|1|1|0|V|11-2|23,25,28,32,34,34,32,31,32,32,28,24|AYM|Ful medames;Kisra;Asida|Wojna, MSZ odradza podróże.
+SS|Dżuba|1|-30|R|CD|230|1|2|0|V|12-3|28,29,30,30,28,27,26,26,27,27,28,28|AYM|Kisra;Asida;Ful|Konflikt i kryzys humanitarny, MSZ odradza podróże.
+TZ|Dodoma|5|-45|L|DG|230|2|2|0|EV90|6-10,1-2|23,23,23,22,21,19,19,20,21,23,24,24|AyM|Ugali;Nyama choma;Pilau|Zanzibar i Serengeti świetne w resortach, poza nimi niski standard.
+TG|Lomé|2|-40|R|C|220|1|1|0|EV30|11-2|27,28,28,28,27,26,25,25,26,27,27,27|AYM|Fufu;Akoumé;Ayimolou|Słaba infrastruktura i higiena.
+TN|Tunis|4|-45|R|CE|230|1|2|2|P90|4-6,9-10|11,12,14,17,21,25,28,29,26,22,16,12|A|Kuskus;Brik;Lablabi|Resorty w porządku, ale poza nimi śmieci i bałagan.
+UG|Kampala|3|-50|L|G|240|1|3|0|EV90|12-2,6-8|23,23,23,22,22,21,21,21,22,22,22,22|AYM|Rolex;Matoke;Luwombo|Goryle zachwycają, ale ogólnie słaba infrastruktura.
+CI|Jamusukro|3|-25|R|CE|220|1|1|0|EV90|11-3|27,28,28,28,27,26,25,25,25,26,27,27|AYM|Attiéké;Alloco;Kedjenou|Abidżan rozwinięty, ale ogólnie niski standard.
+CM|Jaunde|2|-35|R|CE|220|1|2|0|V|11-2|24,25,25,25,24,23,22,22,23,23,24,24|AYM|Ndolé;Poulet DG;Eru|Słaba infrastruktura i problemy z bezpieczeństwem.
+ST|São Tomé|4|-20|R|CF|230|1|1|0|P15|6-9|26,27,27,27,26,25,24,25,25,26,26,26|AYM|Calulu;Ryba z grilla;Banan pieczony|Dzika przyroda, ale bardzo skromna infrastruktura.
+ZM|Lusaka|4|-45|L|CDG|230|1|3|0|P90|5-10|22,22,22,21,18,16,16,19,22,24,24,22|AyM|Nshima;Ifisashi;Kapenta|Wodospady Wiktorii piękne, ale poza nimi skromnie.
+ZW|Harare|3|-30|L|DG|220|1|3|0|VOA30|4-10|21,21,20,18,16,13,13,15,19,21,21,21|AM|Sadza;Muriwo;Biltong|Wodospady Wiktorii, ale kryzys gospodarczy i słaba infrastruktura.
