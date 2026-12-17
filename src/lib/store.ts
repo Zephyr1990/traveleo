@@ -2,12 +2,16 @@ import { computed, signal } from '@preact/signals';
 import { country, COUNTRIES } from './countries';
 import * as db from './db';
 import { newId } from './id';
-import type { Country, CountryStatus, CustomCollection, StatusRecord, Trip } from './types';
+import type { Country, CountryStatus, CustomCollection, RegionScore, SeenRecord, StatusRecord, Trip } from './types';
 
 export const loaded = signal(false);
 export const statuses = signal<Record<string, StatusRecord>>({});
 export const trips = signal<Trip[]>([]);
 export const collections = signal<CustomCollection[]>([]);
+/** Attractions ticked as seen, by attraction key. */
+export const seen = signal<Record<string, SeenRecord>>({});
+/** The user's own region scores, by region key. */
+export const regionScores = signal<Record<string, RegionScore>>({});
 
 export function sortTrips(list: Trip[]): Trip[] {
   return [...list].sort((a, b) => b.from.localeCompare(a.from) || b.createdAt.localeCompare(a.createdAt));
@@ -18,6 +22,8 @@ export async function loadStore(): Promise<void> {
   statuses.value = Object.fromEntries(data.statuses.map((s) => [s.iso, s]));
   trips.value = sortTrips(data.trips);
   collections.value = [...data.collections].sort((a, b) => a.createdAt.localeCompare(b.createdAt));
+  seen.value = Object.fromEntries(data.seen.map((x) => [x.key, x]));
+  regionScores.value = Object.fromEntries(data.regionScores.map((x) => [x.key, x]));
   loaded.value = true;
 }
 
@@ -113,7 +119,40 @@ export async function deleteCollection(id: string): Promise<void> {
   await db.removeCollection(id);
 }
 
-export async function replaceAllData(data: { statuses: StatusRecord[]; trips: Trip[]; collections: CustomCollection[] }): Promise<void> {
+function without<T>(record: Record<string, T>, key: string): Record<string, T> {
+  const out = { ...record };
+  delete out[key];
+  return out;
+}
+
+export async function toggleSeen(key: string): Promise<void> {
+  if (seen.value[key]) {
+    seen.value = without(seen.value, key);
+    await db.removeSeen(key);
+  } else {
+    const record: SeenRecord = { key, at: new Date().toISOString() };
+    seen.value = { ...seen.value, [key]: record };
+    await db.putSeen(record);
+  }
+}
+
+/** The user's score for a region when set, else the app's. */
+export function regionScoreOf(r: { key: string; score: number }, s: Record<string, RegionScore> = regionScores.value): number {
+  return s[r.key]?.score ?? r.score;
+}
+
+export async function setRegionScore(key: string, score: number | null): Promise<void> {
+  if (score == null) {
+    regionScores.value = without(regionScores.value, key);
+    await db.removeRegionScore(key);
+  } else {
+    const record: RegionScore = { key, score, updatedAt: new Date().toISOString() };
+    regionScores.value = { ...regionScores.value, [key]: record };
+    await db.putRegionScore(record);
+  }
+}
+
+export async function replaceAllData(data: db.UserData): Promise<void> {
   await db.replaceAll(data);
   await loadStore();
 }

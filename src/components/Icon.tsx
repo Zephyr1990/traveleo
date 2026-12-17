@@ -95,6 +95,28 @@ const PATHS = {
       <path d="M5 20h14" />
     </>
   ),
+  // Attraction types
+  miasto: (
+    <>
+      <path d="M3 21h18" />
+      <path d="M5 21V9h5v12M10 21V4h6v17M16 21v-9h4v9" />
+    </>
+  ),
+  zabytek: <path d="M3 21h18M5 21V10M19 21V10M9.5 21V10M14.5 21V10M2 10l10-6 10 6z" />,
+  muzeum: (
+    <>
+      <rect x="4" y="5" width="16" height="14" rx="1" />
+      <path d="m4 16 5-4 4 3 3-2 4 3" />
+    </>
+  ),
+  natura: <path d="M12 21v-5M12 3 5 14h14z" />,
+  gory: <path d="m3 20 6-11 4 6 3-4 5 9z" />,
+  plaza: (
+    <>
+      <path d="M2 17c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2" />
+      <circle cx="17" cy="8" r="3" />
+    </>
+  ),
 } as const;
 
 export type IconName = keyof typeof PATHS;

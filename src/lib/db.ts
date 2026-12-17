@@ -1,5 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { CustomCollection, StatusRecord, Trip } from './types';
+import type { CustomCollection, RegionScore, SeenRecord, StatusRecord, Trip } from './types';
 
 export interface CacheEntry {
   key: string;
@@ -12,10 +12,12 @@ interface TraveleoDB extends DBSchema {
   trips: { key: string; value: Trip; indexes: { 'by-iso': string } };
   collections: { key: string; value: CustomCollection };
   cache: { key: string; value: CacheEntry };
+  seen: { key: string; value: SeenRecord };
+  regionScores: { key: string; value: RegionScore };
 }
 
 export const DB_NAME = 'traveleo';
-export const DB_VERSION = 1;
+export const DB_VERSION = 2;
 
 let dbPromise: Promise<IDBPDatabase<TraveleoDB>> | null = null;
 
@@ -30,15 +32,33 @@ function db(): Promise<IDBPDatabase<TraveleoDB>> {
         database.createObjectStore('collections', { keyPath: 'id' });
         database.createObjectStore('cache', { keyPath: 'key' });
       }
+      if (oldVersion < 2) {
+        database.createObjectStore('seen', { keyPath: 'key' });
+        database.createObjectStore('regionScores', { keyPath: 'key' });
+      }
     },
   });
   return dbPromise;
 }
 
-export async function loadAll(): Promise<{ statuses: StatusRecord[]; trips: Trip[]; collections: CustomCollection[] }> {
+export interface UserData {
+  statuses: StatusRecord[];
+  trips: Trip[];
+  collections: CustomCollection[];
+  seen: SeenRecord[];
+  regionScores: RegionScore[];
+}
+
+export async function loadAll(): Promise<UserData> {
   const d = await db();
-  const [statuses, trips, collections] = await Promise.all([d.getAll('statuses'), d.getAll('trips'), d.getAll('collections')]);
-  return { statuses, trips, collections };
+  const [statuses, trips, collections, seen, regionScores] = await Promise.all([
+    d.getAll('statuses'),
+    d.getAll('trips'),
+    d.getAll('collections'),
+    d.getAll('seen'),
+    d.getAll('regionScores'),
+  ]);
+  return { statuses, trips, collections, seen, regionScores };
 }
 
 export async function putStatus(record: StatusRecord): Promise<void> {
@@ -61,15 +81,35 @@ export async function removeCollection(id: string): Promise<void> {
   await (await db()).delete('collections', id);
 }
 
+export async function putSeen(record: SeenRecord): Promise<void> {
+  await (await db()).put('seen', record);
+}
+
+export async function removeSeen(key: string): Promise<void> {
+  await (await db()).delete('seen', key);
+}
+
+export async function putRegionScore(record: RegionScore): Promise<void> {
+  await (await db()).put('regionScores', record);
+}
+
+export async function removeRegionScore(key: string): Promise<void> {
+  await (await db()).delete('regionScores', key);
+}
+
+const USER_STORES = ['statuses', 'trips', 'collections', 'seen', 'regionScores'] as const;
+
 /** Replaces all user data in one transaction (backup import). */
-export async function replaceAll(data: { statuses: StatusRecord[]; trips: Trip[]; collections: CustomCollection[] }): Promise<void> {
+export async function replaceAll(data: UserData): Promise<void> {
   const d = await db();
-  const tx = d.transaction(['statuses', 'trips', 'collections'], 'readwrite');
-  await Promise.all([tx.objectStore('statuses').clear(), tx.objectStore('trips').clear(), tx.objectStore('collections').clear()]);
+  const tx = d.transaction([...USER_STORES], 'readwrite');
+  await Promise.all(USER_STORES.map((name) => tx.objectStore(name).clear()));
   await Promise.all([
     ...data.statuses.map((s) => tx.objectStore('statuses').put(s)),
     ...data.trips.map((t) => tx.objectStore('trips').put(t)),
     ...data.collections.map((c) => tx.objectStore('collections').put(c)),
+    ...data.seen.map((x) => tx.objectStore('seen').put(x)),
+    ...data.regionScores.map((x) => tx.objectStore('regionScores').put(x)),
     tx.done,
   ]);
 }

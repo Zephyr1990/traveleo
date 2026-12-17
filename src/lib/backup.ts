@@ -1,8 +1,11 @@
 import { z } from 'zod';
-import type { CustomCollection, StatusRecord, Trip } from './types';
+import type { CustomCollection, RegionScore, SeenRecord, StatusRecord, Trip } from './types';
 
-/** 1: statuses, own scores, trips and custom collections. */
-export const BACKUP_VERSION = 1;
+/**
+ * 1: statuses, own scores, trips and custom collections.
+ * 2: also seen attractions and own region scores (version 1 files still import).
+ */
+export const BACKUP_VERSION = 2;
 
 const DATE = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const ISO = z.string().regex(/^[A-Z]{2}$/);
@@ -34,6 +37,17 @@ const CollectionSchema = z.object({
   updatedAt: z.string(),
 });
 
+const SeenSchema = z.object({
+  key: z.string().min(1),
+  at: z.string(),
+});
+
+const RegionScoreSchema = z.object({
+  key: z.string().min(1),
+  score: z.number().int().min(1).max(10),
+  updatedAt: z.string(),
+});
+
 const BackupSchema = z.object({
   app: z.literal('traveleo'),
   version: z.number(),
@@ -41,12 +55,16 @@ const BackupSchema = z.object({
   statuses: z.array(StatusSchema),
   trips: z.array(TripSchema),
   collections: z.array(CollectionSchema),
+  seen: z.array(SeenSchema).optional(),
+  regionScores: z.array(RegionScoreSchema).optional(),
 });
 
 export interface Backup {
   statuses: StatusRecord[];
   trips: Trip[];
   collections: CustomCollection[];
+  seen: SeenRecord[];
+  regionScores: RegionScore[];
 }
 
 export class BackupError extends Error {}
@@ -71,7 +89,8 @@ export function parseBackup(text: string): Backup {
   if (result.data.version > BACKUP_VERSION) {
     throw new BackupError('Ta kopia pochodzi z nowszej wersji aplikacji. Zaktualizuj aplikację.');
   }
-  return { statuses: result.data.statuses, trips: result.data.trips, collections: result.data.collections };
+  const d = result.data;
+  return { statuses: d.statuses, trips: d.trips, collections: d.collections, seen: d.seen ?? [], regionScores: d.regionScores ?? [] };
 }
 
 export function backupFileName(now = new Date()): string {

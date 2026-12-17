@@ -101,3 +101,18 @@ export interface CustomCollection {
   createdAt: string;
   updatedAt: string;
 }
+
+/** An attraction the user has seen ("Widziałem"). */
+export interface SeenRecord {
+  /** Attraction key, e.g. "ES/alhambra". */
+  key: string;
+  at: string;
+}
+
+/** The user's own score for a region, overriding the app's. */
+export interface RegionScore {
+  /** Region key, e.g. "ES/kanary". */
+  key: string;
+  score: number;
+  updatedAt: string;
+}

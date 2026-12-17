@@ -5,6 +5,7 @@ import { BADGE_GROUPS, evaluateBadges, latestBadge, nextBadge, type BadgeState }
 import { fullDate } from '../lib/dates';
 import { thousands } from '../lib/format';
 import { hrefs } from '../lib/router';
+import { tripRegions } from '../lib/tripRegions';
 import { markedOnly, trips } from '../lib/store';
 import { SectionTabs } from './CollectionsView';
 
@@ -27,7 +28,8 @@ function Patch({ b, ink, size = 68 }: { b: BadgeState; ink: string; size?: numbe
 export function BadgesView() {
   const list = trips.value;
   const marked = markedOnly.value;
-  const states = useMemo(() => evaluateBadges({ trips: list, markedOnly: marked }), [list, marked]);
+  const regionMap = tripRegions.value;
+  const states = useMemo(() => evaluateBadges({ trips: list, markedOnly: marked, tripRegions: regionMap }), [list, marked, regionMap]);
   const [open, setOpen] = useState<string | null>(null);
   const earned = states.filter((s) => s.done).length;
   const latest = latestBadge(states);

@@ -5,6 +5,7 @@ import { TabBar } from '../components/TabBar';
 import { country, flagUrl, searchCountries } from '../lib/countries';
 import { addDays, isDateKey, todayKey } from '../lib/dates';
 import { geocodeRegion, type Place } from '../lib/geocode';
+import { hasRegions, labelPoint, loadRegionMap, region as regionByKey, regionKey, regionsOf, regionWord, tripRegionId, type RegionMap } from '../lib/regions';
 import { hrefs, navigate } from '../lib/router';
 import { deleteTrip, saveTrip, setStatus, trips, visited } from '../lib/store';
 
@@ -13,12 +14,15 @@ type Lookup = { state: 'idle' } | { state: 'searching' } | { state: 'found'; pla
 /** Default trip length: the return date starts a week after arrival. */
 const TRIP_DAYS = 7;
 
-export function TripView({ id, iso: presetIso }: { id: string | null; iso: string | null }) {
+export function TripView({ id, iso: presetIso, region: presetRegion = null }: { id: string | null; iso: string | null; region?: string | null }) {
   const existing = id ? trips.value.find((t) => t.id === id) : undefined;
   const [iso, setIso] = useState<string | null>(existing?.iso ?? presetIso);
   const [query, setQuery] = useState(() => (existing ? country(existing.iso)?.name : presetIso ? country(presetIso)?.name : '') ?? '');
   const [suggestOpen, setSuggestOpen] = useState(false);
-  const [region, setRegion] = useState(existing?.region ?? '');
+  const [region, setRegion] = useState(
+    () => existing?.region ?? (presetIso && presetRegion ? (regionByKey(regionKey(presetIso, presetRegion))?.name ?? '') : ''),
+  );
+  const [regionMap, setRegionMap] = useState<RegionMap | null>(null);
   const [from, setFrom] = useState(existing?.from ?? todayKey());
   const [to, setTo] = useState(existing ? (existing.to ?? '') : addDays(todayKey(), TRIP_DAYS));
   // The return date follows the arrival date until it is picked by hand, so old trips need no scrolling.
@@ -59,6 +63,18 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
   }
 
   useEffect(() => {
+    setRegionMap(null);
+    if (!iso || !hasRegions(iso)) return;
+    let live = true;
+    loadRegionMap(iso)
+      .then((m) => live && setRegionMap(m))
+      .catch(() => undefined);
+    return () => {
+      live = false;
+    };
+  }, [iso]);
+
+  useEffect(() => {
     if (`${iso}|${region}` === initialKey.current) return;
     const timer = setTimeout(() => void runLookup(iso, region), 900);
     return () => clearTimeout(timer);
@@ -81,6 +97,12 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
   const c = iso ? country(iso) : undefined;
   const suggestions = suggestOpen && query.trim() ? searchCountries(query).slice(0, 8) : [];
   const isNewCountry = c && !visited.value.has(c.iso);
+  const regionList = c ? regionsOf(c.iso) : [];
+  const found = lookup.state === 'found' ? lookup.place : null;
+  const detected = regionList.length
+    ? tripRegionId({ region, lat: found?.lat ?? null, lon: found?.lon ?? null }, regionList, regionMap?.shapes ?? null)
+    : null;
+  const detectedRegion = detected && regionMap ? regionList.find((r) => r.id === detected) : undefined;
 
   async function submit(e: Event) {
     e.preventDefault();
@@ -95,7 +117,16 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
       if (!unchanged && (lookup.state === 'searching' || lookup.state === 'idle') && region.trim().length >= 2) {
         result = await (lookup.state === 'searching' && pending.current ? pending.current : runLookup(c.iso, region));
       }
-      const place = result.state === 'found' ? result.place : null;
+      let place: { lat: number; lon: number } | null = result.state === 'found' ? result.place : null;
+      // Not found on the map, but the text names one of the app's regions: pin the middle of that region.
+      if (!place && result.state === 'missing' && regionMap) {
+        const id = tripRegionId({ region, lat: null, lon: null }, regionsOf(c.iso), null);
+        const shape = id ? regionMap.shapes.find((x) => x.properties.id === id) : undefined;
+        if (shape) {
+          const [lon, lat] = labelPoint(shape);
+          place = { lat: Number(lat.toFixed(4)), lon: Number(lon.toFixed(4)) };
+        }
+      }
       await saveTrip({ id, iso: c.iso, region, from, to: to || null, lat: place?.lat ?? null, lon: place?.lon ?? null });
       navigate(hrefs.passport());
     } finally {
@@ -192,8 +223,23 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
                 Znaleziono na mapie, pinezka trafi do „Moje miasta”
               </span>
             )}
-            {lookup.state === 'missing' && (
+            {lookup.state === 'missing' && detectedRegion && (
+              <span class="note-ok">
+                <Icon name="pin" size={14} stroke={2.2} />
+                Nie znalazłem dokładnego miejsca, pinezka trafi na środek regionu: {detectedRegion.name}
+              </span>
+            )}
+            {lookup.state === 'missing' && !detectedRegion && (
               <span class="note-warn">Nie znalazłem tego miejsca. Podróż zapisze się bez pinezki, dystans liczę do stolicy.</span>
+            )}
+            {c && regionList.length > 0 && (
+              <div class="region-chips" role="group" aria-label={`${regionWord(c.iso).many} w aplikacji`}>
+                {regionList.map((r) => (
+                  <button key={r.key} type="button" aria-pressed={detected === r.id} onClick={() => setRegion(r.name)}>
+                    {r.name}
+                  </button>
+                ))}
+              </div>
             )}
           </div>
 

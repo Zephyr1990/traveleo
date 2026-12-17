@@ -1,0 +1,52 @@
+# Włochy. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|rzym|*|Koloseum|Rzym|zabytek|Największy amfiteatr starożytnego Rzymu, obok Forum Romanum i Palatyn.|pl:Koloseum|41.8902|12.4922
+A|rzym||Panteon|Rzym|zabytek|Rzymska świątynia z kopułą i okiem w sklepieniu, wstęp za niewielką opłatą.|pl:Panteon w Rzymie|41.8986|12.4769
+A|rzym||Fontanna di Trevi|Rzym|zabytek|Barokowa fontanna, do której wrzuca się monetę, żeby wrócić do Rzymu.|pl:Fontanna di Trevi|41.9009|12.4833
+A|rzym||Villa d'Este|Tivoli|zabytek|Renesansowa willa z setkami fontann w ogrodach na zboczu.|pl:Villa d’Este|41.9633|12.7961
+A|rzym||Civita di Bagnoregio|Bagnoregio|miasto|Wioska na kruszącym się wzgórzu, dostępna tylko pieszą kładką.|en:Civita di Bagnoregio|42.6275|12.1136
+A|toskania|*|Katedra we Florencji|Florencja|zabytek|Kopuła Brunelleschiego, dzwonnica Giotta i baptysterium w sercu Florencji.|pl:Katedra Santa Maria del Fiore|43.7731|11.2560
+A|toskania||Krzywa Wieża w Pizie|Piza|zabytek|Pochylona dzwonnica na Placu Cudów, można wejść na szczyt.|pl:Krzywa Wieża w Pizie|43.7230|10.3966
+A|toskania||Piazza del Campo|Siena|miasto|Muszlowy plac Sieny, na którym dwa razy w roku odbywa się Palio.|pl:Piazza del Campo|43.3186|11.3317
+A|toskania||Val d'Orcia|Pienza|natura|Toskania z pocztówek: cyprysy, wzgórza i miasteczka Pienza i Montalcino.|pl:Val d’Orcia|43.0770|11.6790
+A|toskania||Bazylika św. Franciszka|Asyż|zabytek|Bazylika z freskami Giotta na zboczu umbryjskiego Asyżu.|pl:Bazylika św. Franciszka w Asyżu|43.0748|12.6054
+A|wenecja|*|Plac św. Marka|Wenecja|zabytek|Bazylika, Pałac Dożów i kampanila nad Canal Grande.|pl:Plac św. Marka|45.4341|12.3388
+A|wenecja||Burano|Wenecja|miasto|Wyspa kolorowych domów i koronek, rejs tramwajem wodnym z Wenecji.|pl:Burano|45.4853|12.4167
+A|wenecja||Arena w Weronie|Werona|zabytek|Rzymski amfiteatr, w którym latem gra się opery pod gwiazdami.|pl:Amfiteatr w Weronie|45.4390|10.9944
+A|wenecja||Tre Cime di Lavaredo|Dolomity|gory|Trzy skalne wieże Dolomitów, łatwa pętla wokół nich.|pl:Tre Cime di Lavaredo|46.6187|12.3030
+A|wenecja||Jezioro Braies|Dolomity|natura|Szmaragdowe jezioro pod ścianami Dolomitów, łódki do wynajęcia.|pl:Jezioro Braies|46.6944|12.0853
+A|jeziora||Katedra w Mediolanie|Mediolan|zabytek|Gotycka katedra z lasem iglic, spacer po dachu z widokiem na Alpy.|pl:Katedra w Mediolanie|45.4641|9.1919
+A|jeziora||Jezioro Como|Bellagio|natura|Wille i ogrody nad jeziorem, promy między Bellagio, Varenną i Menaggio.|pl:Jezioro Como|45.9850|9.2610
+A|jeziora||Sirmione|Jezioro Garda|miasto|Zamek na wodzie i ruiny rzymskiej willi na cyplu jeziora Garda.|pl:Sirmione|45.4970|10.6070
+A|jeziora||Wyspy Boromejskie|Stresa|zabytek|Barokowy pałac i ogrody tarasowe na Isola Bella na Lago Maggiore.|pl:Wyspy Boromejskie|45.8960|8.5270
+A|jeziora||Breuil-Cervinia|Dolina Aosty|gory|Widok na Matterhorn od włoskiej strony i kolejka na lodowiec.|pl:Breuil-Cervinia|45.9333|7.6300
+A|liguria|*|Cinque Terre|Vernazza|miasto|Pięć kolorowych wiosek na klifach, połączonych szlakiem i pociągiem.|pl:Cinque Terre|44.1350|9.6840
+A|liguria||Portofino|Portofino|miasto|Elegancki port z pastelowymi kamienicami i jachtami.|pl:Portofino|44.3036|9.2097
+A|liguria||Camogli|Camogli|miasto|Rybackie miasteczko z wysokimi kolorowymi domami nad kamienistą plażą.|pl:Camogli|44.3497|9.1547
+A|liguria||Akwarium w Genui|Genua|muzeum|Jedno z największych akwariów w Europie, w starym porcie.|pl:Akwarium w Genui|44.4100|8.9264
+A|liguria||Palazzi dei Rolli|Genua|zabytek|Renesansowe pałace przy Via Garibaldi z listy UNESCO.|pl:Genua|44.4113|8.9339
+A|adriatyk||Piazza Maggiore|Bolonia|miasto|Średniowieczne centrum z arkadami i najlepszą kuchnią Włoch dookoła.|en:Piazza Maggiore|44.4939|11.3428
+A|adriatyk||Bazylika San Vitale|Rawenna|zabytek|Bizantyjskie mozaiki z VI wieku w złocie i zieleni.|pl:Bazylika San Vitale w Rawennie|44.4206|12.1965
+A|adriatyk||Urbino|Urbino|miasto|Renesansowe miasto Rafaela z Pałacem Książęcym na wzgórzu.|pl:Urbino|43.7262|12.6366
+A|adriatyk||Riwiera Conero|Sirolo|plaza|Białe klify i zatoczki pod górą Conero, czysta woda.|en:Monte Conero|43.5240|13.6170
+A|adriatyk||Gran Sasso|Abruzja|gory|Najwyższe szczyty Apeninów i płaskowyż Campo Imperatore.|pl:Park Narodowy Gran Sasso i Monti della Laga|42.4690|13.5660
+A|kampania|*|Wybrzeże Amalfi|Positano|miasto|Kolorowe miasteczka na klifach nad morzem, kręta droga widokowa.|pl:Wybrzeże Amalfitańskie|40.6281|14.4850
+A|kampania||Pompeje|Pompeje|zabytek|Rzymskie miasto zasypane przez Wezuwiusz, ulice, domy i freski.|pl:Pompeje|40.7489|14.4848
+A|kampania||Lazurowa Grota|Capri|natura|Morska grota świecąca na niebiesko, wpływa się małą łódką.|pl:Lazurowa Grota|40.5606|14.2056
+A|kampania||Wezuwiusz|Ercolano|gory|Krótki szlak na krawędź krateru z widokiem na Zatokę Neapolitańską.|pl:Wezuwiusz|40.8214|14.4260
+A|kampania||Pałac Królewski w Casercie|Caserta|zabytek|Włoski Wersal z ogromnym parkiem i kaskadą.|pl:Pałac Królewski w Casercie|41.0732|14.3270
+A|apulia||Trulli w Alberobello|Alberobello|zabytek|Białe domki ze stożkowymi dachami z listy UNESCO.|pl:Alberobello|40.7826|17.2378
+A|apulia||Sassi di Matera|Matera|miasto|Skalne miasto wykute w wąwozie, nocą oświetlone jak szopka.|en:Sassi di Matera|40.6664|16.6106
+A|apulia||Polignano a Mare|Polignano a Mare|plaza|Miasteczko na klifie nad zatoczką Lama Monachile.|pl:Polignano a Mare|40.9958|17.2190
+A|apulia||Lecce|Lecce|miasto|Barokowe miasto z miodowego kamienia, nazywane Florencją Południa.|pl:Lecce|40.3529|18.1743
+A|apulia||Tropea|Tropea|plaza|Miasteczko na skale nad turkusową plażą w Kalabrii.|pl:Tropea|38.6767|15.8970
+A|sycylia||Etna|Etna|gory|Najwyższy czynny wulkan Europy, kolejka i jeepy pod kratery.|pl:Etna|37.7510|14.9934
+A|sycylia||Taormina|Taormina|zabytek|Grecki teatr z widokiem na Etnę i morze, eleganckie uliczki.|pl:Taormina|37.8523|15.2921
+A|sycylia||Dolina Świątyń|Agrigento|zabytek|Greckie świątynie doryckie zachowane lepiej niż w Grecji.|pl:Dolina Świątyń|37.2900|13.5850
+A|sycylia||Ortygia|Syrakuzy|miasto|Wyspa starego miasta Syrakuz: barokowa katedra i targ rybny.|pl:Ortygia|37.0600|15.2930
+A|sycylia||Katedra w Monreale|Monreale|zabytek|Złote mozaiki normańskiej katedry nad Palermo.|pl:Katedra w Monreale|38.0817|13.2923
+A|sardynia||Costa Smeralda|Porto Cervo|plaza|Szmaragdowe zatoczki i eleganckie kurorty na północnym wschodzie.|pl:Costa Smeralda|41.1360|9.5350
+A|sardynia||Archipelag La Maddalena|La Maddalena|natura|Wysepki z białymi plażami, rejsy łodzią na cały dzień.|pl:Arcipelago della Maddalena|41.2200|9.4060
+A|sardynia||Cala Goloritzé|Baunei|plaza|Zatoczka pod skalną iglicą, dojście szlakiem albo łodzią.|en:Cala Goloritzé|40.1090|9.6890
+A|sardynia||Su Nuraxi|Barumini|zabytek|Kamienna twierdza nuragów sprzed ponad 3000 lat.|pl:Nurag „Su Nuraxi” w Barumini|39.7058|8.9908
+A|sardynia||Alghero|Alghero|miasto|Katalońskie miasteczko w murach nad morzem, obok Grota Neptuna.|pl:Alghero|40.5580|8.3190
