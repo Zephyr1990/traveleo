@@ -49,7 +49,7 @@ A|yellowstone|*|Old Faithful|Yellowstone|natura|Gejzer wybuchający mniej więce
 A|yellowstone||Grand Prismatic Spring|Yellowstone|natura|Tęczowe gorące źródło, najlepiej widoczne ze szlaku na wzgórze.|pl:Grand Prismatic Spring|44.5251|-110.8382
 A|yellowstone||Wielki Kanion Yellowstone|Canyon Village|natura|Żółte ściany kanionu i Lower Falls z punktu Artist Point.|pl:Wielki Kanion Yellowstone|44.7180|-110.4960
 A|yellowstone||Park Narodowy Grand Teton|Jackson|gory|Ostre szczyty nad jeziorami Jenny i Jackson, łosie przy drodze.|pl:Park Narodowy Grand Teton|43.7904|-110.6818
-A|yellowstone||Park Narodowy Glacier|West Glacier|gory|Droga Going-to-the-Sun przez lodowcowe doliny Montany.|pl:Park Narodowy Glacier|48.6967|-113.7183
+A|yellowstone||Park Narodowy Glacier|West Glacier|gory|Droga Going-to-the-Sun przez lodowcowe doliny Montany.|pl:Park Narodowy Glacier (USA)|48.6967|-113.7183
 R|floryda|Miami Beach|3|Art Deco i Ocean Drive|25.7907|-80.1300
 R|floryda|Homestead|1|Everglades: łodzie ślizgowe i aligatory|25.4687|-80.4776
 R|floryda|Key Largo|2|rafa koralowa i snorkeling|25.0865|-80.4473

@@ -1,0 +1,17 @@
+# Dania. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|kopenhaga|*|Nyhavn|Kopenhaga|miasto|Kolorowe kamienice nad kanałem i stare żaglowce.|pl:Nyhavn|55.6798|12.5907
+A|kopenhaga||Ogrody Tivoli|Kopenhaga|zabytek|Jeden z najstarszych parków rozrywki świata.|pl:Ogrody Tivoli|55.6737|12.5681
+A|kopenhaga|*|Zamek Kronborg|Helsingør|zabytek|Zamek Hamleta nad cieśniną Sund.|pl:Kronborg|56.0390|12.6211
+A|kopenhaga||Møns Klint|Møn|natura|Białe klify kredowe nad Bałtykiem.|pl:Møns Klint|54.9670|12.5450
+A|kopenhaga||Bornholm|Bornholm|plaza|Wyspa z okrągłymi kościołami, skałami i plażami.|pl:Bornholm|55.1000|14.9000
+A|fionia|*|LEGO House|Billund|muzeum|Dom z klocków ze strefami zabawy, obok Legoland.|en:Lego House (Billund)|55.7350|9.1270
+A|fionia||Odense|Odense|miasto|Rodzinne miasto Andersena z muzeum baśni.|pl:Odense|55.3959|10.3883
+A|fionia||Ribe|Ribe|miasto|Najstarsze miasto Danii z katedrą i domami z muru pruskiego.|pl:Ribe|55.3280|8.7600
+A|fionia||Zamek Egeskov|Kværndrup|zabytek|Renesansowy zamek na wodzie z ogrodami.|pl:Egeskov|55.1770|10.4890
+A|fionia||Rømø|Rømø|plaza|Ogromna plaża, po której można jeździć autem.|pl:Rømø|55.1500|8.5000
+A|jutlandia|*|Skagen|Skagen|natura|Cypel Grenen, gdzie spotykają się dwa morza.|pl:Skagen|57.7209|10.5839
+A|jutlandia||Latarnia Rubjerg Knude|Lønstrup|natura|Latarnia na wędrującej wydmie.|pl:Latarnia morska Rubjerg Knude|57.4490|9.7740
+A|jutlandia||ARoS|Aarhus|muzeum|Muzeum sztuki z tęczową panoramą na dachu.|pl:Muzeum Sztuki w Aarhus (ARoS Aarhus Kunstmuseum)|56.1538|10.1997
+A|jutlandia||Den Gamle By|Aarhus|muzeum|Skansen z dawnymi duńskimi miasteczkami.|pl:Den Gamle By|56.1590|10.1920
+A|jutlandia||Park Narodowy Mols Bjerge|Ebeltoft|natura|Wzgórza, wrzosowiska i plaże nad zatoką.|pl:Park Narodowy Mols Bjerge|56.2300|10.5700

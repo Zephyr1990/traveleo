@@ -1,0 +1,27 @@
+# Szwecja. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|sztokholm|*|Gamla Stan|Sztokholm|miasto|Średniowieczne stare miasto z Pałacem Królewskim.|pl:Gamla stan|59.3250|18.0710
+A|sztokholm|*|Muzeum Vasa|Sztokholm|muzeum|Okręt z 1628 roku, który zatonął w dziewiczym rejsie.|pl:Muzeum Vasa|59.3280|18.0914
+A|sztokholm||Skansen|Sztokholm|muzeum|Najstarsze muzeum na wolnym powietrzu świata.|pl:Skansen w Sztokholmie|59.3260|18.1036
+A|sztokholm||Pałac Drottningholm|Sztokholm|zabytek|Rezydencja rodziny królewskiej z barokowym teatrem.|pl:Drottningholm|59.3217|17.8866
+A|sztokholm||Archipelag Sztokholmski|Vaxholm|natura|Tysiące wysp, rejsy z centrum miasta.|pl:Archipelag Sztokholmski|59.4020|18.3510
+A|zachod||Smögen|Smögen|natura|Granitowe wyspy Bohuslän i kolorowe szopy rybackie.|pl:Smögen|58.3540|11.2190
+A|zachod||Göteborg|Göteborg|miasto|Kanały, dzielnica Haga i owoce morza.|pl:Göteborg|57.7089|11.9746
+A|zachod||Marstrand|Marstrand|miasto|Wyspa z twierdzą Carlsten.|pl:Marstrand|57.8870|11.5850
+A|zachod||Twierdza Bohus|Kungälv|zabytek|Średniowieczne ruiny twierdzy nad rzeką.|pl:Twierdza Bohus|57.8580|12.0170
+A|zachod||Tylösand|Halmstad|plaza|Piaszczysta plaża wśród wydm nad Kattegatem.|pl:Tylösand|56.6490|12.7330
+A|poludnie|*|Visby|Gotlandia|miasto|Średniowieczne miasto w murach na Gotlandii.|pl:Visby|57.6348|18.2948
+A|poludnie||Zamek Kalmar|Kalmar|zabytek|Renesansowy zamek nad morzem.|pl:Zamek kalmarski|56.6585|16.3560
+A|poludnie||Ales stenar|Kåseberga|zabytek|Kamienny statek z czasów wikingów na klifie.|pl:Ales stenar|55.3830|14.0540
+A|poludnie||Zamek Borgholm|Olandia|zabytek|Ruiny zamku na wyspie Olandii.|pl:Zamek Borgholm|56.8640|16.6450
+A|poludnie||Turning Torso|Malmö|zabytek|Skręcony wieżowiec Calatravy.|pl:Turning Torso|55.6131|12.9767
+A|dalarna|*|Wysokie Wybrzeże|Höga Kusten|natura|Najwyższe wybrzeże świata, wypiętrzone po epoce lodowcowej.|pl:Höga Kusten|62.9000|18.3000
+A|dalarna||Kopalnia w Falun|Falun|zabytek|Kopalnia miedzi z listy UNESCO.|pl:Kopalnia w Falun|60.6000|15.6150
+A|dalarna||Jezioro Siljan|Rättvik|natura|Jezioro w kraterze po meteorycie, z długim drewnianym pomostem.|pl:Siljan (jezioro)|60.9000|14.7000
+A|dalarna||Åre|Åre|gory|Największy ośrodek narciarski Szwecji.|pl:Åre|63.3990|13.0810
+A|dalarna||Dom Carla Larssona|Sundborn|muzeum|Kolorowy dom malarza, który stworzył szwedzki styl.|en:Carl Larsson-gården|60.6550|15.7930
+A|laponia|*|Park Narodowy Abisko|Abisko|natura|Jedno z najlepszych miejsc do oglądania zorzy polarnej.|pl:Park Narodowy Abisko|68.3500|18.8300
+A|laponia||Icehotel|Jukkasjärvi|zabytek|Hotel budowany co roku z lodu rzeki Torne.|en:Icehotel (Jukkasjärvi)|67.8510|20.5940
+A|laponia||Gammelstad|Luleå|zabytek|Wioska kościelna z listy UNESCO.|pl:Gammelstad|65.6460|22.0280
+A|laponia||Kebnekaise|Kiruna|gory|Najwyższy szczyt Szwecji.|pl:Kebnekaise|67.9000|18.5300
+A|laponia||Kiruna|Kiruna|miasto|Górnicze miasto przenoszone w całości w nowe miejsce.|pl:Kiruna|67.8557|20.2253

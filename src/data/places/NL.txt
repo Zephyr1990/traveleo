@@ -1,0 +1,22 @@
+# Holandia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|amsterdam|*|Kanały Amsterdamu|Amsterdam|miasto|Pierścień kanałów z XVII wieku, najlepiej oglądany z łódki.|pl:Kanały w Amsterdamie|52.3676|4.8852
+A|amsterdam||Rijksmuseum|Amsterdam|muzeum|„Straż nocna” Rembrandta i złoty wiek Holandii.|pl:Rijksmuseum|52.3600|4.8852
+A|amsterdam||Muzeum Van Gogha|Amsterdam|muzeum|Największa kolekcja obrazów Van Gogha.|pl:Muzeum Vincenta van Gogha|52.3584|4.8811
+A|amsterdam|*|Zaanse Schans|Zaandam|zabytek|Zabytkowe wiatraki i drewniane domy nad rzeką Zaan.|pl:Zaanse Schans|52.4740|4.8170
+A|amsterdam||Dom Anny Frank|Amsterdam|muzeum|Kryjówka z czasów wojny, bilety tylko przez internet.|pl:Dom Anne Frank|52.3752|4.8840
+A|haga|*|Keukenhof|Lisse|natura|Największy ogród tulipanów świata, otwarty tylko wiosną.|pl:Keukenhof|52.2697|4.5462
+A|haga|*|Kinderdijk|Kinderdijk|zabytek|19 wiatraków z XVIII wieku z listy UNESCO.|pl:Kinderdijk|51.8848|4.6390
+A|haga||Mauritshuis|Haga|muzeum|„Dziewczyna z perłą” Vermeera w pałacyku nad stawem.|pl:Mauritshuis|52.0804|4.3143
+A|haga||Delft|Delft|miasto|Kanały, błękitna porcelana i miasto Vermeera.|pl:Delft|52.0116|4.3571
+A|haga||Domy kostki|Rotterdam|zabytek|Przechylone żółte domy obok hali targowej Markthal.|en:Cube houses|51.9200|4.4900
+A|polnoc|*|Giethoorn|Giethoorn|miasto|Wieś bez dróg, z kanałami i domami krytymi strzechą.|pl:Giethoorn|52.7400|6.0800
+A|polnoc||Park Narodowy Hoge Veluwe|Otterlo|natura|Wrzosowiska, wydmy i muzeum Kröller-Müller z obrazami Van Gogha.|pl:De Hoge Veluwe|52.0700|5.8400
+A|polnoc||Groningen|Groningen|miasto|Studenckie miasto z wieżą Martinitoren.|pl:Groningen|53.2194|6.5665
+A|polnoc||Morze Wattowe|Holwerd|natura|Spacery po dnie morza w czasie odpływu, z listy UNESCO.|pl:Morze Wattowe|53.3900|5.8800
+A|polnoc||Pałac Het Loo|Apeldoorn|zabytek|Królewski pałac z barokowymi ogrodami.|pl:Het Loo|52.2340|5.9450
+A|poludnie||Maastricht|Maastricht|miasto|Burgundzkie miasto, księgarnia w kościele i podziemne korytarze.|pl:Maastricht|50.8514|5.6910
+A|poludnie||Delta Works|Zelandia|zabytek|Gigantyczne zapory przeciwpowodziowe, w tym zapora Oosterschelde.|pl:Plan Delta|51.6500|3.7200
+A|poludnie||'s-Hertogenbosch|'s-Hertogenbosch|miasto|Katedra św. Jana i rejsy pod miastem po kanałach.|pl:’s-Hertogenbosch|51.6978|5.3037
+A|poludnie||Domburg|Domburg|plaza|Szerokie plaże i wydmy nad Morzem Północnym.|en:Domburg|51.5640|3.4960
+A|poludnie||Park Narodowy De Biesbosch|Drimmelen|natura|Labirynt rzek i wierzb, kajaki i bobry.|en:De Biesbosch National Park|51.7500|4.8000

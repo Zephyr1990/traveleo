@@ -10,14 +10,14 @@ A|kreta||Wąwóz Samaria|Omalos|gory|16 km przez jeden z najdłuższych wąwozó
 A|kreta||Knossos|Heraklion|zabytek|Pałac kultury minojskiej, legenda o Minotaurze.|pl:Knossos|35.2980|25.1630
 A|kreta||Elafonisi|Elafonisi|plaza|Plaża z różowym piaskiem i płytką laguną.|pl:Elafonisi|35.2720|23.5410
 A|kreta||Port w Chanii|Chania|miasto|Wenecki port z latarnią, tawerny i wąskie uliczki.|pl:Chania|35.5170|24.0180
-A|cyklady|*|Oia|Santoryn|miasto|Białe domy i niebieskie kopuły na krawędzi kaldery, słynny zachód słońca.|pl:Oia|36.4618|25.3753
+A|cyklady|*|Oia|Santoryn|miasto|Białe domy i niebieskie kopuły na krawędzi kaldery, słynny zachód słońca.|pl:Ia (wieś)|36.4618|25.3753
 A|cyklady||Mykonos|Mykonos|miasto|Wiatraki, Mała Wenecja i labirynt białych uliczek.|pl:Mykonos (miasto)|37.4440|25.3270
 A|cyklady||Stare miasto w Rodos|Rodos|zabytek|Średniowieczne miasto joannitów w potężnych murach.|pl:Rodos (miasto)|36.4450|28.2270
 A|cyklady||Sarakiniko|Milos|plaza|Białe skały jak z księżyca nad turkusową wodą.|en:Sarakiniko Beach|36.7600|24.4270
 A|cyklady||Naksos|Naksos|miasto|Brama Portara, wenecki zamek i długie piaszczyste plaże.|pl:Naksos (miasto)|37.1060|25.3760
 A|jonskie|*|Zatoka Wraku|Zakynthos|plaza|Wrak statku na białej plaży pod klifami, widok z platformy lub z łodzi.|pl:Navagio|37.8590|20.6250
 A|jonskie||Stare miasto Korfu|Korfu|miasto|Weneckie twierdze, arkady Liston i włoski klimat.|pl:Korfu (miasto)|39.6250|19.9220
-A|jonskie||Plaża Myrtos|Kefalonia|plaza|Biała plaża w zatoce pod stromymi klifami.|en:Myrtos Beach|38.3430|20.5350
+A|jonskie||Plaża Myrtos|Kefalonia|plaza|Biała plaża w zatoce pod stromymi klifami.|pl:Mirtos (plaża)|38.3430|20.5350
 A|jonskie||Jaskinia Melissani|Kefalonia|natura|Podziemne jezioro oświetlane słońcem przez otwór w sklepieniu.|pl:Jaskinia Melissani|38.2570|20.6230
 A|jonskie||Porto Katsiki|Lefkada|plaza|Plaża pod białym klifem, jedna z najpiękniejszych w Grecji.|en:Porto Katsiki|38.6010|20.5480
 A|peloponez||Nafplio|Nafplio|miasto|Pierwsza stolica Grecji: twierdza Palamidi i weneckie uliczki.|pl:Nauplion|37.5650|22.8070
@@ -26,7 +26,7 @@ A|peloponez||Olimpia|Olimpia|zabytek|Miejsce starożytnych igrzysk: stadion i ś
 A|peloponez||Monemwazja|Monemwazja|miasto|Bizantyjskie miasto ukryte na skalnej wyspie.|pl:Monemwazja|36.6870|23.0560
 A|peloponez||Teatr w Epidauros|Epidauros|zabytek|Najlepiej zachowany teatr starożytny z doskonałą akustyką.|pl:Teatr w Epidauros|37.5960|23.0790
 A|polnoc||Biała Wieża|Saloniki|miasto|Symbol Salonik na nabrzeżu, bizantyjskie kościoły i świetne jedzenie.|en:White Tower of Thessaloniki|40.6264|22.9484
-A|polnoc||Kassandra|Chalkidiki|plaza|Sosnowe lasy schodzące do czystego morza na półwyspie Chalkidiki.|en:Kassandra, Chalkidiki|40.0500|23.4200
+A|polnoc||Kassandra|Chalkidiki|plaza|Sosnowe lasy schodzące do czystego morza na półwyspie Chalkidiki.|pl:Kasandra (gmina)|40.0500|23.4200
 A|polnoc||Góra Athos|Uranopolis|zabytek|Rejs wzdłuż wybrzeża z klasztorami Świętej Góry.|pl:Athos|40.3270|23.9820
 A|polnoc||Thasos|Thasos|plaza|Zielona wyspa z marmurowymi plażami i laguną Giola.|pl:Thasos|40.7800|24.7100
 A|polnoc||Olimp|Litochoro|gory|Góra bogów: szlak przez wąwóz Enipeas do schronisk pod szczytem.|pl:Olimp|40.1030|22.5040

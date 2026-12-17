@@ -1,0 +1,37 @@
+# Niemcy. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|berlin|*|Brama Brandenburska|Berlin|zabytek|Symbol zjednoczonych Niemiec na końcu alei Unter den Linden.|pl:Brama Brandenburska|52.5163|13.3777
+A|berlin||Wyspa Muzeów|Berlin|muzeum|Pięć muzeów na wyspie na Szprewie, w tym popiersie Nefertiti.|pl:Wyspa Muzeów|52.5169|13.4019
+A|berlin||East Side Gallery|Berlin|zabytek|Najdłuższy zachowany fragment Muru Berlińskiego pokryty muralami.|pl:East Side Gallery|52.5050|13.4397
+A|berlin||Pałac Sanssouci|Poczdam|zabytek|Rokokowy pałac Fryderyka Wielkiego wśród tarasowych ogrodów.|pl:Sanssouci|52.4043|13.0386
+A|berlin||Spreewald|Lübbenau|natura|Kanały wśród lasów, po których pływa się płaskimi łodziami.|pl:Spreewald|51.8700|13.9700
+A|bawaria|*|Zamek Neuschwanstein|Schwangau|zabytek|Bajkowy zamek Ludwika II na skale nad wąwozem.|pl:Neuschwanstein|47.5576|10.7498
+A|bawaria||Marienplatz|Monachium|miasto|Serce Monachium z ratuszem i grającym kurantem.|pl:Marienplatz (Monachium)|48.1374|11.5755
+A|bawaria||Zugspitze|Garmisch-Partenkirchen|gory|Najwyższy szczyt Niemiec, kolejka z widokiem na cztery kraje.|pl:Zugspitze|47.4211|10.9853
+A|bawaria||Królewskie Jezioro|Berchtesgaden|natura|Szmaragdowe jezioro wśród skał, rejs łodzią do kościoła św. Bartłomieja.|pl:Königssee|47.5530|12.9870
+A|bawaria||Rothenburg ob der Tauber|Rothenburg|miasto|Średniowieczne miasteczko w murach z domami z muru pruskiego.|pl:Rothenburg ob der Tauber|49.3772|10.1789
+A|badenia|*|Zamek w Heidelbergu|Heidelberg|zabytek|Ruiny zamku nad Neckarem i najstarszy uniwersytet w Niemczech.|pl:Zamek w Heidelbergu|49.4106|8.7153
+A|badenia||Wodospady Triberg|Triberg|natura|Najwyższe wodospady Niemiec w sercu Szwarcwaldu.|pl:Wodospady w Tribergu|48.1300|8.2300
+A|badenia||Wyspa Mainau|Konstancja|natura|Wyspa-ogród na Jeziorze Bodeńskim z palmami i motylarnią.|pl:Mainau|47.7050|9.1950
+A|badenia||Baden-Baden|Baden-Baden|miasto|Eleganckie uzdrowisko z termami i kasynem.|pl:Baden-Baden|48.7606|8.2398
+A|badenia||Muzeum Mercedes-Benz|Stuttgart|muzeum|130 lat motoryzacji w futurystycznym budynku.|en:Mercedes-Benz Museum|48.7880|9.2340
+A|ren|*|Katedra w Kolonii|Kolonia|zabytek|Gotycka katedra z dwiema wieżami o wysokości 157 m.|pl:Katedra Kolońska|50.9413|6.9583
+A|ren||Dolina Środkowego Renu|Bacharach|natura|Zamki na skałach i winnice, najlepiej z pokładu statku.|en:Rhine Gorge|50.1400|7.7300
+A|ren||Zamek Eltz|Wierschem|zabytek|Średniowieczny zamek w lesie nad Mozelą, od 800 lat w rękach jednego rodu.|pl:Zamek Eltz|50.2056|7.3367
+A|ren||Cochem|Cochem|miasto|Miasteczko nad Mozelą z zamkiem i winiarniami.|pl:Cochem|50.1469|7.1667
+A|ren||Porta Nigra|Trewir|zabytek|Rzymska brama z II wieku w najstarszym mieście Niemiec.|pl:Porta Nigra|49.7597|6.6439
+A|polnoc||Speicherstadt|Hamburg|zabytek|Ceglane magazyny nad kanałami, obok szklana Elbphilharmonie.|pl:Speicherstadt|53.5440|9.9890
+A|polnoc||Miniatur Wunderland|Hamburg|muzeum|Największa makieta kolejowa świata.|pl:Miniatur Wunderland|53.5437|9.9886
+A|polnoc||Holstentor|Lubeka|zabytek|Ceglana brama miejska, symbol Hanzy i lubeckiego marcepanu.|pl:Brama Holsztyńska|53.8663|10.6797
+A|polnoc||Sylt|Westerland|plaza|Wyspa z wydmami i długimi plażami nad Morzem Północnym.|pl:Sylt|54.9000|8.3200
+A|polnoc||Rynek w Bremie|Brema|miasto|Ratusz i posąg Rolanda z listy UNESCO.|pl:Rynek w Bremie|53.0758|8.8072
+A|baltyk||Klify kredowe Rugii|Park Narodowy Jasmund|natura|Białe klify Königsstuhl nad Bałtykiem w bukowym lesie.|pl:Jasmundzki Park Narodowy|54.5700|13.6600
+A|baltyk||Kąpieliska Uznamu|Heringsdorf|plaza|Molo i białe wille Ahlbeck, Heringsdorf i Bansin.|pl:Heringsdorf (Meklemburgia-Pomorze Przednie)|53.9539|14.1650
+A|baltyk||Stralsund|Stralsund|miasto|Hanzeatyckie stare miasto i oceanarium Ozeaneum.|pl:Stralsund|54.3090|13.0820
+A|baltyk||Wismar|Wismar|miasto|Ceglany gotyk i stary port z listy UNESCO.|pl:Wismar|53.8920|11.4650
+A|baltyk||Zamek w Schwerinie|Schwerin|zabytek|Bajkowy zamek na wyspie na jeziorze.|pl:Zamek w Schwerinie|53.6240|11.4180
+A|saksonia|*|Frauenkirche|Drezno|zabytek|Odbudowany barokowy kościół Marii Panny nad Łabą, obok Zwinger.|pl:Kościół Marii Panny w Dreźnie|51.0519|13.7416
+A|saksonia||Bastei|Szwajcaria Saksońska|natura|Kamienny most między piaskowcowymi skałami nad Łabą.|pl:Bastei|50.9620|14.0740
+A|saksonia||Wartburg|Eisenach|zabytek|Zamek, w którym Luter tłumaczył Biblię.|pl:Zamek Wartburg|50.9664|10.3061
+A|saksonia||Weimar|Weimar|miasto|Miasto Goethego, Schillera i Bauhausu.|pl:Weimar|50.9795|11.3235
+A|saksonia||Brocken|Harz|gory|Najwyższy szczyt Harzu, wjazd parową kolejką.|pl:Brocken|51.7991|10.6156

@@ -1,0 +1,17 @@
+# Finlandia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|helsinki|*|Suomenlinna|Helsinki|zabytek|Morska twierdza na wyspach, prom z Rynku.|pl:Suomenlinna|60.1454|24.9881
+A|helsinki||Katedra w Helsinkach|Helsinki|zabytek|Biała katedra nad placem Senackim.|pl:Katedra w Helsinkach|60.1704|24.9522
+A|helsinki||Kościół Temppeliaukio|Helsinki|zabytek|Kościół wykuty w granitowej skale.|pl:Kościół Temppeliaukio|60.1729|24.9253
+A|helsinki||Porvoo|Porvoo|miasto|Czerwone szopy nad rzeką i drewniana starówka.|pl:Porvoo|60.3923|25.6651
+A|helsinki||Zamek w Turku|Turku|zabytek|Średniowieczny zamek w dawnej stolicy.|pl:Zamek w Turku|60.4355|22.2297
+A|jeziora|*|Olavinlinna|Savonlinna|zabytek|Średniowieczny zamek na wyspie, latem festiwal operowy.|pl:Olavinlinna|61.8640|28.9000
+A|jeziora||Park Narodowy Koli|Koli|gory|Widok na jezioro Pielinen, narodowy krajobraz Finlandii.|en:Koli National Park|63.0960|29.8060
+A|jeziora||Saimaa|Saimaa|natura|Największe jezioro Finlandii z rzadką foką obrączkowaną.|pl:Saimaa|61.3000|28.0000
+A|jeziora||Muzeum Muminków|Tampere|muzeum|Oryginalne ilustracje Tove Jansson.|pl:Muzeum Muminków|61.4950|23.7720
+A|jeziora||Wieża Puijo|Kuopio|zabytek|Wieża widokowa nad jeziorami Kuopio.|en:Puijo Tower|62.9090|27.6560
+A|laponia|*|Wioska Świętego Mikołaja|Rovaniemi|zabytek|Biuro Mikołaja na kole podbiegunowym.|pl:Wioska Świętego Mikołaja|66.5436|25.8470
+A|laponia|*|Saariselkä|Inari|natura|Zorza polarna oglądana ze szklanych igloo.|pl:Saariselkä|68.4200|27.4150
+A|laponia||Levi|Kittilä|gory|Najpopularniejszy ośrodek narciarski Finlandii.|pl:Levi|67.8040|24.8080
+A|laponia||Muzeum Siida|Inari|muzeum|Kultura Saamów i przyroda Laponii.|pl:Muzeum Siida|68.9100|27.0290
+A|laponia||Park Narodowy Oulanka|Kuusamo|natura|Szlak Niedźwiedzia, wiszące mosty i bystrza.|pl:Park Narodowy Oulanka|66.3700|29.3300

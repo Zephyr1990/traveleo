@@ -1,0 +1,27 @@
+# Szwajcaria. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|zurych|*|Wodospad Renu|Neuhausen|natura|Największy wodospad Europy pod względem przepływu.|pl:Rheinfall|47.6779|8.6155
+A|zurych||Fraumünster|Zurych|zabytek|Kościół nad Limmatem z witrażami Chagalla na starym mieście.|pl:Fraumünster|47.3697|8.5413
+A|zurych||Opactwo St. Gallen|St. Gallen|zabytek|Barokowa biblioteka klasztorna z listy UNESCO.|pl:Opactwo Sankt Gallen|47.4233|9.3770
+A|zurych||Säntis|Schwägalp|gory|Szczyt z widokiem na sześć krajów.|pl:Säntis|47.2494|9.3432
+A|zurych||Bazylea|Bazylea|miasto|Czerwony ratusz, muzea sztuki i kąpiele w Renie.|pl:Bazylea|47.5596|7.5886
+A|srodkowa|*|Jungfraujoch|Grindelwald|gory|Najwyżej położona stacja kolejowa Europy z widokiem na lodowiec Aletsch.|pl:Jungfraujoch|46.5474|7.9853
+A|srodkowa||Most Kapellbrücke|Lucerna|zabytek|Drewniany most z malowidłami nad rzeką Reusą.|pl:Kapellbrücke|47.0517|8.3075
+A|srodkowa||Dolina Lauterbrunnen|Lauterbrunnen|natura|72 wodospady w dolinie o pionowych ścianach.|pl:Lauterbrunnen|46.5935|7.9091
+A|srodkowa||Pilatus|Lucerna|gory|Najbardziej stroma kolej zębata świata na szczyt nad Lucerną.|pl:Pilatus (góra)|46.9790|8.2550
+A|srodkowa||Stare miasto w Bernie|Berno|miasto|Arkady, fontanny i wieża zegarowa Zytglogge.|en:Old City (Bern)|46.9480|7.4474
+A|genewa|*|Zamek Chillon|Montreux|zabytek|Średniowieczny zamek na skale w Jeziorze Genewskim.|pl:Château de Chillon|46.4142|6.9275
+A|genewa||Winnice Lavaux|Lavaux|natura|Tarasowe winnice nad jeziorem z listy UNESCO.|pl:Lavaux|46.4920|6.7460
+A|genewa||Jet d'Eau|Genewa|zabytek|140-metrowa fontanna, symbol Genewy.|pl:Jet d'eau de Genève|46.2074|6.1557
+A|genewa||Muzeum Olimpijskie|Lozanna|muzeum|Historia igrzysk w ogrodach nad jeziorem.|pl:Muzeum Olimpijskie|46.5086|6.6340
+A|genewa||Creux du Van|Neuchâtel|natura|Skalny amfiteatr w górach Jury.|pl:Creux du Van|46.9330|6.7270
+A|valais|*|Matterhorn|Zermatt|gory|Najsłynniejszy szczyt Alp nad wioską bez samochodów.|pl:Matterhorn|45.9763|7.6586
+A|valais||Gornergrat|Zermatt|gory|Kolej zębata na 3089 m z panoramą 29 czterotysięczników.|pl:Gornergrat|45.9830|7.7850
+A|valais||Lodowiec Aletsch|Riederalp|natura|Najdłuższy lodowiec Alp.|pl:Aletschgletscher|46.4500|8.0500
+A|valais||Saas-Fee|Saas-Fee|gory|Wioska bez samochodów otoczona lodowcami.|pl:Saas-Fee|46.1086|7.9277
+A|valais||Bazylika Valère|Sion|zabytek|Kościół-twierdza na wzgórzu nad doliną Rodanu.|en:Valère Basilica|46.2340|7.3640
+A|gryzonia|*|Ekspres Bernina|St. Moritz|zabytek|Kolej przez lodowce do palm Tirano, z listy UNESCO.|en:Bernina Railway|46.4100|10.0200
+A|gryzonia||St. Moritz|St. Moritz|gory|Luksusowy kurort nad jeziorem w Engadynie.|pl:Sankt Moritz|46.4983|9.8390
+A|gryzonia||Ruinaulta|Flims|natura|Kanion Renu wśród białych skał.|en:Ruinaulta|46.8100|9.3200
+A|gryzonia||Lugano|Lugano|miasto|Włoska atmosfera, palmy i góra Monte San Salvatore.|pl:Lugano|46.0037|8.9511
+A|gryzonia||Zamki Bellinzony|Bellinzona|zabytek|Trzy średniowieczne zamki z listy UNESCO.|en:Castles of Bellinzona|46.1930|9.0200
