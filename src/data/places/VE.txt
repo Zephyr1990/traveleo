@@ -1,0 +1,6 @@
+# Wenezuela. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Salto Ángel|Canaima|natura|Najwyższy wodospad świata.|en:Angel Falls|5.9670|-62.5350
+A|-||Roraima|Santa Elena de Uairén|gory|Stołowa góra tepui.|en:Mount Roraima|5.1430|-60.7620
+A|-||Morrocoy|Tucacas|plaza|Wysepki i rafy na Karaibach.|en:Morrocoy National Park|10.8700|-68.2500
+A|-||Mérida|Mérida|gory|Andyjskie miasto z najwyższą kolejką linową.|en:Mérida, Venezuela|8.5897|-71.1561

@@ -1,0 +1,5 @@
+# Jemen. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Stare Miasto w Sanie|Sana|zabytek|Wieżowce z gliny zdobione białymi ornamentami.|en:Old City of Sanaa|15.3540|44.2140
+A|-||Szibam|Hadramaut|zabytek|Manhattan pustyni z glinianych wieżowców.|pl:Szibam|15.9270|48.6260
+A|-||Sokotra|Sokotra|natura|Wyspa smoczych drzew.|pl:Sokotra (wyspa)|12.5000|53.8000

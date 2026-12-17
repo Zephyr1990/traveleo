@@ -1,0 +1,7 @@
+# Mauritius. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Le Morne Brabant|Le Morne|gory|Skała z listy UNESCO nad laguną.|pl:Le Morne Brabant|-20.4500|57.3167
+A|-||Chamarel|Chamarel|natura|Ziemia siedmiu kolorów i wodospad.|en:Chamarel|-20.4200|57.3800
+A|-||Park Narodowy Black River Gorges|Black River|natura|Wąwozy z endemicznymi ptakami.|pl:Park Narodowy Black River Gorges|-20.4167|57.4500
+A|-||Île aux Cerfs|Trou d'Eau Douce|plaza|Wysepka z białymi plażami.|en:Île aux Cerfs|-20.2717|57.8050
+A|-||Grand Baie|Grand Baie|plaza|Kurort na północy wyspy.|pl:Grand Baie|-20.0130|57.5800

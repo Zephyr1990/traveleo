@@ -1,0 +1,6 @@
+# Gwinea Bissau. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Archipelag Bijagos|Bubaque|plaza|Wyspy z plażami, hipopotamami i żółwiami.|pl:Bijagós|11.2833|-15.8333
+A|-||Bissau|Bissau|miasto|Kolonialna dzielnica Bissau Velho.|pl:Bissau|11.8636|-15.5977
+A|-||Park Narodowy Orango|Orango|natura|Hipopotamy pływające w morzu.|en:Orango National Park|11.1000|-16.1000
+A|-||Cacheu|Cacheu|zabytek|Portugalski fort z XVI wieku.|pl:Cacheu|12.2700|-16.1650

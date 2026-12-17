@@ -1,0 +1,6 @@
+# Gambia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Rzeki Gambia|Janjanbureh|natura|Rejsy wśród hipopotamów i ptaków.|pl:Park Narodowy Gambii|13.6500|-14.9500
+A|-||Wyspa Kunta Kinteh|Juffureh|zabytek|Ruiny fortu z czasów handlu niewolnikami.|pl:Kunta Kinteh Island|13.3167|-16.3600
+A|-||Kololi|Serrekunda|plaza|Główny pas hoteli i plaż.|pl:Kololi|13.4500|-16.7200
+A|-||Rezerwat Abuko|Abuko|natura|Mały las z małpami i krokodylami.|en:Abuko Nature Reserve|13.4000|-16.6500

@@ -1,0 +1,6 @@
+# Dominika. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Boiling Lake|Roseau|natura|Wrzące jezioro w kraterze.|en:Boiling Lake|15.3190|-61.2930
+A|-||Park Narodowy Morne Trois Pitons|Roseau|natura|Lasy deszczowe i wodospady z listy UNESCO.|en:Morne Trois Pitons National Park|15.3667|-61.3333
+A|-||Wodospady Trafalgar|Trafalgar|natura|Bliźniacze wodospady.|en:Trafalgar Falls|15.3150|-61.3400
+A|-||Champagne Reef|Soufrière|plaza|Nurkowanie wśród wulkanicznych bąbelków.|en:Champagne Reef|15.2400|-61.3650

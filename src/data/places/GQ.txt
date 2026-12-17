@@ -1,0 +1,6 @@
+# Gwinea Równikowa. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Malabo|Malabo|miasto|Kolonialna stolica na wyspie Bioko.|pl:Malabo|3.7500|8.7833
+A|-||Pico Basilé|Bioko|gory|Najwyższy szczyt kraju nad Malabo.|pl:Pico Basilé|3.5833|8.7667
+A|-||Park Narodowy Monte Alén|Evinayong|natura|Las deszczowy z gorylami.|pl:Park Narodowy Monte Alén|1.6600|10.3000
+A|-||Bata|Bata|plaza|Promenada i plaże części kontynentalnej.|pl:Bata (Gwinea Równikowa)|1.8639|9.7658

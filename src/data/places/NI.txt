@@ -1,0 +1,6 @@
+# Nikaragua. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Granada|Granada|miasto|Kolonialne miasto nad jeziorem Nikaragua.|en:Granada, Nicaragua|11.9344|-85.9560
+A|-||Ometepe|Moyogalpa|natura|Wyspa z dwoma wulkanami na jeziorze.|en:Ometepe|11.5000|-85.5800
+A|-||León|León|miasto|Katedra z listy UNESCO i zjazd z wulkanu Cerro Negro.|en:León, Nicaragua|12.4350|-86.8780
+A|-||San Juan del Sur|San Juan del Sur|plaza|Surfing i plaże Pacyfiku.|en:San Juan del Sur|11.2530|-85.8700

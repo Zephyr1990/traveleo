@@ -1,0 +1,6 @@
+# Gabon. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Loango|Omboué|natura|Słonie i hipopotamy na plaży.|pl:Park Narodowy Loango|-2.2000|9.6000
+A|-||Park Narodowy Lopé|Lopé|natura|Sawanna i las z mandrylami.|pl:Park Narodowy Lopé|-0.5000|11.5000
+A|-||Libreville|Libreville|miasto|Nadmorska stolica.|pl:Libreville|0.3901|9.4544
+A|-||Park Narodowy Pongara|Pongara|plaza|Plaże, na których żółwie skórzaste składają jaja.|en:Pongara National Park|0.1500|9.6000

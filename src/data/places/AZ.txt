@@ -1,0 +1,6 @@
+# Azerbejdżan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Stare Miasto w Baku|Baku|zabytek|Mury, Wieża Panieńska i Pałac Szirwanszachów.|pl:Miasto Wewnętrzne|40.3660|49.8370
+A|-||Centrum Hejdara Alijewa|Baku|zabytek|Falista biała budowla Zahy Hadid.|pl:Centrum Heydəra Əliyeva|40.3960|49.8670
+A|-||Gobustan|Gobustan|zabytek|Ryty naskalne i błotne wulkany.|pl:Park Narodowy Qobustan|40.1100|49.4000
+A|-||Pałac Chanów w Szeki|Szeki|zabytek|Pałac z witrażami szebeke u stóp Kaukazu.|pl:Pałac Chanów Szekijskich|41.2050|47.1960

@@ -1,0 +1,6 @@
+# Mozambik. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Archipelag Bazaruto|Vilankulo|plaza|Wydmy, diugonie i rafy.|pl:Archipelag Bazaruto|-21.6667|35.4667
+A|-||Wyspa Mozambik|Ilha de Moçambique|zabytek|Dawna portugalska stolica z listy UNESCO.|pl:Mozambik (wyspa)|-15.0347|40.7358
+A|-||Tofo|Inhambane|plaza|Nurkowanie z mantami i rekinami wielorybimi.|en:Tofo|-23.8500|35.5450
+A|-||Archipelag Quirimbas|Ibo|plaza|Wyspy i stara twierdza na wyspie Ibo.|pl:Quirimbas (archipelag)|-12.3700|40.6000

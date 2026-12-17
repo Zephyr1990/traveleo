@@ -1,0 +1,7 @@
+# Rosja. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Plac Czerwony|Moskwa|zabytek|Kreml i Sobór Wasyla Błogosławionego.|pl:Plac Czerwony w Moskwie|55.7539|37.6208
+A|-||Ermitaż|Petersburg|muzeum|Jedno z największych muzeów świata w Pałacu Zimowym.|pl:Ermitaż|59.9398|30.3146
+A|-||Peterhof|Petersburg|zabytek|Pałac z kaskadami fontann nad Zatoką Fińską.|en:Peterhof Palace|59.8850|29.9090
+A|-||Jezioro Bajkał|Irkuck|natura|Najgłębsze jezioro świata.|pl:Bajkał|53.5000|108.0000
+A|-||Kiży|Karelia|zabytek|Drewniane cerkwie na wyspie jeziora Onega.|en:Kizhi Pogost|62.0670|35.2240

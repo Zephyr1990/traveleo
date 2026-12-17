@@ -1,0 +1,6 @@
+# Gujana. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospad Kaieteur|Kaieteur|natura|Jeden z najpotężniejszych wodospadów świata.|en:Kaieteur Falls|5.1750|-59.4800
+A|-||Georgetown|Georgetown|miasto|Drewniana katedra i kolonialne domy.|en:Georgetown, Guyana|6.8013|-58.1551
+A|-||Iwokrama|Annai|natura|Las deszczowy z kładką w koronach drzew.|en:Iwokrama Forest|4.3500|-58.8000
+A|-||Rupununi|Lethem|natura|Sawanna z ranczami i wydrami olbrzymimi.|en:Rupununi|3.3800|-59.8000

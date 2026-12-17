@@ -1,0 +1,6 @@
+# Ukraina. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Ławra Peczerska|Kijów|zabytek|Monaster ze złotymi kopułami i jaskiniami.|pl:Ławra Peczerska|50.4347|30.5571
+A|-||Lwów|Lwów|miasto|Stare Miasto z Rynkiem, kawiarniami i Cmentarzem Łyczakowskim.|pl:Lwów|49.8397|24.0297
+A|-||Twierdza w Kamieńcu Podolskim|Kamieniec Podolski|zabytek|Zamek nad jarem Smotrycza.|pl:Twierdza w Kamieńcu Podolskim|48.6740|26.5630
+A|-||Opera w Odessie|Odessa|zabytek|Jeden z najpiękniejszych teatrów Europy.|pl:Teatr Opery i Baletu w Odessie|46.4850|30.7410

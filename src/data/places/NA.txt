@@ -1,6 +1,6 @@
 # Namibia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|windhuk||Christuskirche|Windhuk|zabytek|Kolonialny kościół, symbol stolicy.|en:Christ Church, Windhoek|-22.5680|17.0870
+A|windhuk||Christuskirche|Windhuk|zabytek|Kolonialny kościół, symbol stolicy.|pl:Kościół Chrystusa w Windhuku|-22.5680|17.0870
 A|windhuk||Płaskowyż Waterberg|Otjiwarongo|natura|Czerwone urwiska nad sawanną i rzadkie zwierzęta.|pl:Park Narodowy Waterberg|-20.5000|17.2500
 A|windhuk||Daan Viljoen|Windhuk|natura|Rezerwat z oryksami i zebrami tuż za miastem.|en:Daan Viljoen Game Reserve|-22.5300|16.9700
 A|pustynia|*|Sossusvlei|Sesriem|natura|Najwyższe czerwone wydmy świata o wschodzie słońca.|en:Sossusvlei|-24.7300|15.2900

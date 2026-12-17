@@ -1,0 +1,6 @@
+# Saint Vincent i Grenadyny. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Tobago Cays|Union Island|plaza|Park morski z żółwiami.|en:Tobago Cays|12.6330|-61.3570
+A|-||Bequia|Port Elizabeth|plaza|Spokojna wyspa żeglarzy.|en:Bequia|13.0130|-61.2400
+A|-||La Soufrière|Chateaubelair|gory|Czynny wulkan na północy wyspy.|en:La Soufrière (volcano)|13.3300|-61.1800
+A|-||Mustique|Mustique|plaza|Prywatna wyspa celebrytów.|en:Mustique|12.8800|-61.1900

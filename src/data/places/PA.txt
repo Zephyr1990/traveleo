@@ -1,0 +1,7 @@
+# Panama. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Śluzy Miraflores|Panama|zabytek|Statki przechodzące przez Kanał Panamski.|en:Miraflores Locks|8.9967|-79.5917
+A|-||Casco Viejo|Panama|miasto|Kolonialna dzielnica stolicy.|en:Casco Viejo, Panama|8.9530|-79.5350
+A|-||San Blas|Guna Yala|plaza|Setki wysepek ludu Guna.|en:San Blas Islands|9.5600|-78.8300
+A|-||Bocas del Toro|Bocas del Toro|plaza|Karaibski archipelag z domami na palach.|en:Bocas del Toro Archipelago|9.3400|-82.2400
+A|-||Boquete|Boquete|gory|Kawa, wulkan Barú i wiszące mosty.|en:Boquete|8.7800|-82.4400

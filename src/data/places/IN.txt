@@ -1,0 +1,7 @@
+# Indie. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Tadż Mahal|Agra|zabytek|Marmurowe mauzoleum z XVII wieku.|pl:Tadź Mahal|27.1751|78.0421
+A|-||Jaipur|Jaipur|miasto|Różowe miasto z Pałacem Wiatrów i fortem Amber.|pl:Jaipur|26.9124|75.7873
+A|-||Waranasi|Waranasi|miasto|Ghaty nad Gangesem i wieczorne ceremonie ognia.|pl:Waranasi|25.3176|83.0062
+A|-||Rozlewiska Kerali|Alappuzha|natura|Sieć kanałów i lagun zwiedzana łodzią-domem.|en:Kerala backwaters|9.4981|76.3388
+A|-||Goa|Panaji|plaza|Plaże i portugalskie kościoły.|pl:Goa|15.4909|73.8278

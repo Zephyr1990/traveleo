@@ -1,0 +1,7 @@
+# Peru. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Machu Picchu|Aguas Calientes|zabytek|Miasto Inków na grzbiecie gór.|en:Machu Picchu|-13.1631|-72.5450
+A|-||Cusco|Cusco|miasto|Dawna stolica Inków.|en:Cusco|-13.5320|-71.9675
+A|-||Tęczowa Góra|Pitumarca|gory|Kolorowe pasy minerałów na 5000 m.|en:Vinicunca|-13.8700|-71.3030
+A|-||Kanion Colca|Chivay|natura|Głęboki kanion z kondorami.|en:Colca Canyon|-15.6000|-71.9000
+A|-||Linie z Nazca|Nazca|zabytek|Gigantyczne rysunki na pustyni.|en:Nazca Lines|-14.7390|-75.1300

@@ -1,0 +1,5 @@
+# Kuwejt. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wieże Kuwejtu|Kuwejt|miasto|Symbol kraju z tarasem widokowym nad zatoką.|pl:Wieże Kuwejckie|29.3890|48.0030
+A|-||Wielki Meczet|Kuwejt|zabytek|Największy meczet kraju.|en:Grand Mosque (Kuwait)|29.3760|47.9750
+A|-||Suk Al-Mubarakiya|Kuwejt|miasto|Tradycyjny targ z daktylami i przyprawami.|en:Souq Al-Mubarakiya|29.3700|47.9720

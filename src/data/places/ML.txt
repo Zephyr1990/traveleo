@@ -1,0 +1,6 @@
+# Mali. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wielki Meczet w Dżenne|Dżenne|zabytek|Największa budowla z gliny na świecie.|pl:Wielki Meczet w Dżenne|13.9053|-4.5555
+A|-||Kraj Dogonów|Bandiagara|zabytek|Wioski na urwisku Bandiagara.|en:Bandiagara Escarpment|14.3500|-3.6000
+A|-||Timbuktu|Timbuktu|zabytek|Gliniane meczety i dawne rękopisy.|pl:Timbuktu|16.7666|-3.0026
+A|-||Bamako|Bamako|miasto|Stolica nad Nigrem z muzeum narodowym.|pl:Bamako|12.6392|-8.0029

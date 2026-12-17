@@ -1,0 +1,5 @@
+# Liechtenstein. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Zamek Vaduz|Vaduz|zabytek|Siedziba księcia na skale nad stolicą.|pl:Zamek w Vaduz|47.1390|9.5240
+A|-||Malbun|Malbun|gory|Mały kurort narciarski i szlaki latem.|pl:Malbun|47.1020|9.6100
+A|-||Kunstmuseum Liechtenstein|Vaduz|muzeum|Czarny sześcian ze sztuką współczesną.|en:Kunstmuseum Liechtenstein|47.1400|9.5210

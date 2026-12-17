@@ -1,0 +1,7 @@
+# Maroko. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Plac Dżama al-Fana|Marrakesz|miasto|Serce Marrakeszu z kuglarzami i straganami.|pl:Dżami al-Fana|31.6258|-7.9892
+A|-||Medyna Fezu|Fez|miasto|Średniowieczna medyna i garbarnie.|en:Fes el Bali|34.0640|-4.9730
+A|-||Szafszawan|Szafszawan|miasto|Niebieskie miasteczko w górach Rif.|pl:Szafszawan|35.1688|-5.2636
+A|-||Erg Chebbi|Merzouga|natura|Wydmy Sahary i noc w obozie.|pl:Irk asz-Szabbi|31.1500|-4.0000
+A|-||Ajt Bin Haddu|Warzazat|zabytek|Gliniany ksar znany z filmów.|pl:Ajt Bin Haddu|31.0470|-7.1290

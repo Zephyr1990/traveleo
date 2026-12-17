@@ -1,0 +1,7 @@
+# Ghana. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Zamek Cape Coast|Cape Coast|zabytek|Fort niewolniczy nad Atlantykiem.|en:Cape Coast Castle|5.1036|-1.2414
+A|-||Park Narodowy Kakum|Kakum|natura|Kładka w koronach drzew.|pl:Park Narodowy Kakum|5.3500|-1.3833
+A|-||Park Narodowy Mole|Larabanga|natura|Safari wśród słoni na sawannie.|pl:Park Narodowy Mole|9.2600|-1.8500
+A|-||Akra|Akra|miasto|Targi, plaża Labadi i mauzoleum Nkrumaha.|pl:Akra|5.6037|-0.1870
+A|-||Zamek Elmina|Elmina|zabytek|Najstarsza europejska budowla na południe od Sahary.|pl:Zamek w Elminie|5.0828|-1.3483

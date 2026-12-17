@@ -1,0 +1,6 @@
+# Sudan Południowy. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Boma|Boma|natura|Wędrówka antylop kob.|pl:Park Narodowy Boma|6.5000|33.5000
+A|-||Dżuba|Dżuba|miasto|Stolica nad Nilem.|pl:Dżuba|4.8594|31.5713
+A|-||Sudd|Bor|natura|Jedne z największych mokradeł świata.|pl:Sudd|7.5000|30.5000
+A|-||Park Narodowy Nimule|Nimule|natura|Słonie i hipopotamy nad Nilem.|pl:Park Narodowy Nimule|3.6800|32.0800

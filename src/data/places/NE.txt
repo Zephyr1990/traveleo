@@ -1,0 +1,6 @@
+# Niger. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Agadez|Agadez|zabytek|Gliniany minaret i stare miasto.|pl:Agadez|16.9733|7.9911
+A|-||Park Narodowy W|Tapoa|natura|Rezerwat na styku trzech krajów.|pl:Park Narodowy W|12.2500|2.4000
+A|-||Góry Aïr|Iferouane|natura|Pustynne masywy i wydmy Ténéré.|pl:Aïr|18.0000|8.5000
+A|-||Niamej|Niamej|miasto|Stolica nad Nigrem.|pl:Niamey|13.5116|2.1254

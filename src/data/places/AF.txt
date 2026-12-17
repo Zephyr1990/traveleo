@@ -1,0 +1,5 @@
+# Afganistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Band-e Amir|Bamian|natura|Szafirowe jeziora rozdzielone naturalnymi tamami.|pl:Band-e Amir|34.8380|67.2310
+A|-||Posągi Buddów z Bamianu|Bamian|zabytek|Nisze po zniszczonych posągach Buddów.|pl:Posągi Buddy w Bamianie|34.8320|67.8270
+A|-||Błękitny Meczet|Mazar-i Szarif|zabytek|Sanktuarium pokryte niebieskimi kafelkami.|pl:Błękitny Meczet w Mazar-i Szarif|36.7090|67.1100

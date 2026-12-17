@@ -1,0 +1,5 @@
+# Monako. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Kasyno Monte Carlo|Monte Carlo|zabytek|Belle époque kasyno i plac z luksusowymi autami.|pl:Casino de Monte-Carlo|43.7390|7.4280
+A|-||Pałac Książęcy|Monaco-Ville|zabytek|Zmiana warty przed pałacem Grimaldich.|en:Prince's Palace of Monaco|43.7310|7.4200
+A|-||Muzeum Oceanograficzne|Monaco-Ville|muzeum|Akwarium na klifie założone przez księcia Alberta I.|pl:Muzeum Oceanograficzne w Monako|43.7310|7.4250

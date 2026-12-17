@@ -1,0 +1,6 @@
+# Białoruś. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Twierdza Brzeska|Brześć|zabytek|Dziewiętnastowieczna twierdza i pomnik obrony z 1941 roku.|pl:Twierdza Brzeska|52.0830|23.6560
+A|-||Zamek w Mirze|Mir|zabytek|Gotycko-renesansowy zamek Radziwiłłów.|pl:Zamek w Mirze|53.4510|26.4730
+A|-||Zamek w Nieświeżu|Nieśwież|zabytek|Rezydencja Radziwiłłów z parkiem.|pl:Zamek w Nieświeżu|53.2230|26.6910
+A|-||Puszcza Białowieska|Kamieniuki|natura|Białoruska część puszczy z żubrami.|pl:Park Narodowy „Puszcza Białowieska”|52.5700|23.8000

@@ -1,0 +1,6 @@
+# Nigeria. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Gaj Osun-Osogbo|Osogbo|natura|Święty gaj z rzeźbami, z listy UNESCO.|pl:Święty gaj Osogbo|7.7550|4.5550
+A|-||Lagos|Lagos|miasto|Metropolia z plażami i sztuką.|pl:Lagos|6.4550|3.3941
+A|-||Skała Zuma|Madalla|natura|Monolit przy drodze do Abudży.|pl:Zuma Rock|9.1333|7.2333
+A|-||Obudu|Obudu|gory|Płaskowyż z ranczem i kolejką linową.|en:Obudu Mountain Resort|6.3700|9.3700

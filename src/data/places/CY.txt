@@ -1,0 +1,7 @@
+# Cypr. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Archeologiczny w Pafos|Pafos|zabytek|Rzymskie wille z mozaikami i Grobowce Królewskie.|pl:Nea Pafos|34.7560|32.4060
+A|-||Skała Afrodyty|Kouklia|plaza|Miejsce narodzin Afrodyty z morskiej piany.|pl:Skała Afrodyty|34.6640|32.6270
+A|-||Kurion|Episkopi|zabytek|Antyczny teatr na klifie nad morzem.|pl:Kurion|34.6640|32.8870
+A|-||Góry Trodos|Platres|gory|Malowane cerkwie i chłodne lasy sosnowe.|pl:Trodos|34.9300|32.8700
+A|-||Ajia Napa|Ajia Napa|plaza|Plaże z białym piaskiem i turkusową wodą.|pl:Ajia Napa|34.9890|34.0000

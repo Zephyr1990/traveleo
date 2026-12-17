@@ -1,0 +1,6 @@
+# Demokratyczna Republika Konga. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Wirunga|Goma|natura|Goryle górskie w najstarszym parku Afryki.|pl:Park Narodowy „Wirunga”|-1.4000|29.2000
+A|-||Nyiragongo|Goma|gory|Wulkan z jeziorem lawy w kraterze.|pl:Nyiragongo|-1.5200|29.2500
+A|-||Park Narodowy Kahuzi-Biega|Bukavu|natura|Goryle nizinne wschodnie.|pl:Park Narodowy Kahuzi-Biéga|-2.3000|28.7500
+A|-||Lola ya Bonobo|Kinszasa|natura|Azyl dla bonobo pod stolicą.|en:Lola ya Bonobo|-4.4700|15.2400

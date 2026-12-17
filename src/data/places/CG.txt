@@ -1,0 +1,6 @@
+# Kongo. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Odzala-Kokoua|Mbomo|natura|Goryle nizinne w lesie deszczowym.|pl:Park Narodowy Odzala-Kokoua|0.7500|14.8000
+A|-||Brazzaville|Brazzaville|miasto|Bazylika św. Anny i nabrzeże Konga.|pl:Brazzaville|-4.2634|15.2429
+A|-||Park Narodowy Nouabalé-Ndoki|Bomassa|natura|Dziewicza dżungla i polany słoni.|en:Nouabalé-Ndoki National Park|2.3000|16.4000
+A|-||Pointe-Noire|Pointe-Noire|plaza|Port i plaże Atlantyku.|pl:Pointe-Noire|-4.7692|11.8664

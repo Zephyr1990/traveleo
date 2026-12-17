@@ -1,0 +1,6 @@
+# Armenia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Klasztor Geghard|Goght|zabytek|Klasztor częściowo wykuty w skale.|pl:Geghard|40.1400|44.8180
+A|-||Klasztor Tatew|Tatew|zabytek|Klasztor nad przepaścią i najdłuższa kolejka linowa.|pl:Tatew|39.3800|46.2500
+A|-||Jezioro Sewan|Sewan|natura|Wysokogórskie jezioro z klasztorem na półwyspie.|pl:Sewan (jezioro)|40.3500|45.3000
+A|-||Chor Wirap|Lusarat|zabytek|Klasztor z widokiem na Ararat.|pl:Chor Wirap|39.8780|44.5760

@@ -1,0 +1,6 @@
+# Komory. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Moroni|Moroni|miasto|Medyna i meczet piątkowy nad portem.|pl:Moroni (miasto)|-11.7022|43.2551
+A|-||Karthala|Wielki Komor|gory|Czynny wulkan z ogromnym kraterem.|pl:Kartala|-11.7500|43.3800
+A|-||Park Morski Mohéli|Nioumachoua|natura|Żółwie zielone i rafy.|en:Mohéli National Park|-12.3800|43.7200
+A|-||Mutsamudu|Anjouan|miasto|Cytadela i stara medyna.|pl:Mutsamudu|-12.1667|44.4000

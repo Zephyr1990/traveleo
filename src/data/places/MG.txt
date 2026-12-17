@@ -1,0 +1,7 @@
+# Madagaskar. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Aleja Baobabów|Morondava|natura|Rząd wiekowych baobabów przy szutrowej drodze.|pl:Aleja Baobabów|-20.2508|44.4186
+A|-||Tsingy de Bemaraha|Bekopaka|natura|Las ostrych wapiennych iglic.|pl:Park Narodowy Tsingy de Bemaraha|-19.0000|44.7800
+A|-||Park Narodowy Andasibe-Mantadia|Andasibe|natura|Lemury indri śpiewające w lesie.|pl:Park Narodowy Andasibe-Mantadia|-18.9333|48.4167
+A|-||Nosy Be|Hell-Ville|plaza|Wyspa z plażami i rafami.|pl:Nosy Be|-13.3333|48.2667
+A|-||Park Narodowy Isalo|Ranohira|natura|Kaniony z piaskowca i naturalne baseny.|pl:Park Narodowy Isalo|-22.5500|45.3667

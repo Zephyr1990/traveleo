@@ -1,0 +1,6 @@
+# Angola. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospady Kalandula|Kalandula|natura|Jedne z największych wodospadów Afryki.|pl:Kalandula|-9.0750|16.0000
+A|-||Luanda|Luanda|miasto|Stolica z promenadą Marginal i twierdzą São Miguel.|pl:Luanda|-8.8390|13.2894
+A|-||Szczelina Tundavala|Lubango|gory|Krawędź płaskowyżu z widokiem na kilometr w dół.|en:Lubango|-14.8170|13.4000
+A|-||Park Narodowy Kissama|Kissama|natura|Sawanna nad Atlantykiem z przesiedlonymi słoniami.|pl:Park Narodowy Quiçama|-9.7500|13.5000

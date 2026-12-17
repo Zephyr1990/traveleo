@@ -1,0 +1,7 @@
+# Kolumbia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Kartagena|Kartagena|miasto|Kolonialne mury nad Karaibami.|en:Cartagena, Colombia|10.3910|-75.4794
+A|-||Park Narodowy Tayrona|Santa Marta|plaza|Plaże między dżunglą a morzem.|en:Tayrona National Natural Park|11.3000|-74.0300
+A|-||Dolina Cocora|Salento|natura|Najwyższe palmy świata.|en:Cocora Valley|4.6380|-75.4870
+A|-||Medellín|Medellín|miasto|Kolejki linowe i Comuna 13.|en:Medellín|6.2442|-75.5812
+A|-||Caño Cristales|La Macarena|natura|Tęczowa rzeka.|en:Caño Cristales|2.2600|-73.7900

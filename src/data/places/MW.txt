@@ -1,0 +1,6 @@
+# Malawi. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Park Narodowy Jeziora Malawi|Cape Maclear|plaza|Słodkowodne plaże i kolorowe pielęgnice.|en:Lake Malawi National Park|-14.0300|34.8500
+A|-||Park Narodowy Liwonde|Liwonde|natura|Hipopotamy i słonie nad rzeką Shire.|en:Liwonde National Park|-14.8500|35.3500
+A|-||Płaskowyż Zomba|Zomba|gory|Lasy i wodospady nad dawną stolicą.|en:Zomba Plateau|-15.3500|35.3000
+A|-||Wyspa Likoma|Likoma|plaza|Wyspa z anglikańską katedrą i plażami.|pl:Likoma|-12.0667|34.7333

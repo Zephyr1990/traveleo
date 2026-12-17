@@ -1,0 +1,5 @@
+# Watykan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Bazylika św. Piotra|Watykan|zabytek|Największy kościół świata z kopułą Michała Anioła.|pl:Bazylika św. Piotra na Watykanie|41.9022|12.4539
+A|-||Kaplica Sykstyńska|Watykan|muzeum|Freski Michała Anioła z Sądem Ostatecznym.|pl:Kaplica Sykstyńska|41.9029|12.4545
+A|-||Muzea Watykańskie|Watykan|muzeum|Kolekcje papieży i Stanze Rafaela.|pl:Muzea Watykańskie|41.9065|12.4536

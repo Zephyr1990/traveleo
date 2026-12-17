@@ -1,0 +1,7 @@
+# Zimbabwe. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospady Wiktorii|Victoria Falls|natura|Widok na wodospad z mglistego lasu.|pl:Wodospady Wiktorii|-17.9300|25.8400
+A|-||Park Narodowy Hwange|Hwange|natura|Wielkie stada słoni.|pl:Park Narodowy Hwange|-19.0000|26.5000
+A|-||Wielkie Zimbabwe|Masvingo|zabytek|Kamienne ruiny średniowiecznego państwa.|pl:Wielkie Zimbabwe|-20.2675|30.9338
+A|-||Mana Pools|Kariba|natura|Rozlewiska Zambezi i piesze safari.|pl:Park Narodowy Mana Pools|-15.8000|29.4000
+A|-||Jezioro Kariba|Kariba|natura|Sztuczne jezioro i łodzie-domy.|pl:Kariba (jezioro)|-16.5200|28.8000

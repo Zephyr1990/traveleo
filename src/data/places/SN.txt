@@ -1,0 +1,7 @@
+# Senegal. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wyspa Gorée|Dakar|zabytek|Dom Niewolników i kolorowe uliczki.|pl:Gorée|14.6672|-17.3983
+A|-||Saint-Louis|Saint-Louis|miasto|Kolonialne miasto na wyspie.|pl:Saint-Louis (Senegal)|16.0300|-16.5000
+A|-||Różowe Jezioro|Niaga|natura|Jezioro Retba o różowej wodzie.|pl:Lac Retba|14.8389|-17.2333
+A|-||Delta Saloum|Toubakouta|natura|Namorzyny i wyspy z muszli.|en:Saloum Delta|13.8000|-16.5000
+A|-||Saly|Saly|plaza|Kurort na Petite-Côte.|en:Saly|14.4500|-17.0100

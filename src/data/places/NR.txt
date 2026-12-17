@@ -1,0 +1,5 @@
+# Nauru. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Anibare Bay|Anibare|plaza|Najładniejsza plaża wyspy.|en:Anibare Bay|-0.5300|166.9500
+A|-||Command Ridge|Aiwo|zabytek|Japońskie działa z II wojny światowej.|en:Command Ridge|-0.5300|166.9300
+A|-||Laguna Buada|Buada|natura|Śródlądowe jezioro wśród palm.|en:Buada Lagoon|-0.5330|166.9300
