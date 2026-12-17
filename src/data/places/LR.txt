@@ -1,0 +1,5 @@
+# Liberia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Monrowia|Monrowia|miasto|Stolica na cyplu Cape Mesurado.|en:Monrovia|6.3156|-10.8074
+A|-||Park Narodowy Sapo|Sinoe|natura|Las deszczowy z hipopotamami karłowatymi.|en:Sapo National Park|5.3000|-8.6667
+A|-||Robertsport|Robertsport|plaza|Fale dla surferów.|en:Robertsport|6.7533|-11.3686

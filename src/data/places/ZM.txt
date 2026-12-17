@@ -1,0 +1,6 @@
+# Zambia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospady Wiktorii|Livingstone|natura|Ściana wody na Zambezi.|en:Victoria Falls|-17.9243|25.8572
+A|-||Park Narodowy South Luangwa|Mfuwe|natura|Piesze safari i lamparty.|en:South Luangwa National Park|-13.0800|31.8000
+A|-||Park Narodowy Lower Zambezi|Chirundu|natura|Kajaki wśród słoni i hipopotamów.|en:Lower Zambezi National Park|-15.5000|29.7500
+A|-||Park Narodowy Kafue|Itezhi-Tezhi|natura|Jeden z największych parków Afryki.|en:Kafue National Park|-15.0000|25.9000

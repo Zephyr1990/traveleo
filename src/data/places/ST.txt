@@ -1,0 +1,6 @@
+# Wyspy Świętego Tomasza i Książęca. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Pico Cão Grande|São Tomé|gory|Wulkaniczna iglica w dżungli.|en:Pico Cão Grande|0.1158|6.5675
+A|-||Wyspa Książęca|Santo António|plaza|Dziewicze plaże rezerwatu biosfery.|en:Príncipe|1.6167|7.4000
+A|-||Ilhéu das Rolas|Rolas|plaza|Wysepka na równiku.|en:Ilhéu das Rolas|0.0000|6.5250
+A|-||São Tomé|São Tomé|miasto|Kolonialna stolica nad zatoką.|en:São Tomé|0.3365|6.7273

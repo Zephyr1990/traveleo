@@ -1,0 +1,6 @@
+# Dżibuti. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Jezioro Assal|Tadżura|natura|Słone jezioro w najniższym punkcie Afryki.|en:Lake Assal (Djibouti)|11.6500|42.4167
+A|-||Jezioro Abbe|Dikhil|natura|Wapienne kominy na granicy z Etiopią.|en:Lake Abbe|11.1500|41.7800
+A|-||Zatoka Tadżura|Tadżura|plaza|Pływanie z rekinami wielorybimi zimą.|en:Gulf of Tadjoura|11.7000|43.0000
+A|-||Dżibuti|Dżibuti|miasto|Portowa stolica z targiem i plażami.|en:Djibouti City|11.5890|43.1450

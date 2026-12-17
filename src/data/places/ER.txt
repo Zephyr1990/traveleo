@@ -1,0 +1,6 @@
+# Erytrea. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Asmara|Asmara|miasto|Modernistyczna architektura włoska z listy UNESCO.|en:Asmara|15.3229|38.9251
+A|-||Massaua|Massaua|zabytek|Port z osmańską i egipską zabudową.|en:Massawa|15.6097|39.4500
+A|-||Archipelag Dahlak|Massaua|plaza|Rafy koralowe na Morzu Czerwonym.|en:Dahlak Archipelago|15.7000|40.1000
+A|-||Keren|Keren|miasto|Targ wielbłądów i kolonialne centrum.|en:Keren, Eritrea|15.7778|38.4511

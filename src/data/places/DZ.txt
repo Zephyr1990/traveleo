@@ -1,0 +1,7 @@
+# Algieria. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Kasba w Algierze|Algier|zabytek|Labirynt uliczek starej medyny nad zatoką.|en:Casbah of Algiers|36.7850|3.0600
+A|-||Timgad|Batna|zabytek|Rzymskie miasto z regularną siatką ulic.|en:Timgad|35.4845|6.4686
+A|-||Tassili n'Ajjer|Dżanet|natura|Skalne łuki i prehistoryczne malowidła na Saharze.|en:Tassili n'Ajjer|24.8000|9.2000
+A|-||Konstantyna|Konstantyna|miasto|Miasto mostów zawieszonych nad wąwozem.|en:Constantine, Algeria|36.3650|6.6147
+A|-||Dolina Mzab|Ghardaja|zabytek|Ibadyckie miasteczka z listy UNESCO.|en:M'zab|32.4900|3.6700

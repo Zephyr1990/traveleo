@@ -34,7 +34,7 @@ function world(): Shape[] {
 }
 
 /** The world map keeps only the main islands of these archipelagos, so their attractions may lie farther out. */
-const ARCHIPELAGO_KM: Record<string, number> = { MV: 200 };
+const ARCHIPELAGO_KM: Record<string, number> = { MV: 200, SC: 100 };
 
 /** Within `km` of a shape: inside it, or near one of its vertices (shapes are simplified). */
 function near(shape: { type: 'Feature'; geometry: Polygon | MultiPolygon }, lon: number, lat: number, km: number): boolean {

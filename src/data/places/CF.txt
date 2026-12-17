@@ -1,0 +1,6 @@
+# Republika Środkowoafrykańska. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Rezerwat Dzanga-Sangha|Bayanga|natura|Goryle i polana z setkami słoni.|en:Dzanga-Sangha Special Reserve|2.9000|16.2500
+A|-||Wodospady Boali|Boali|natura|Pięćdziesięciometrowe wodospady pod Bangi.|en:Boali Falls|4.7900|18.1200
+A|-||Bangi|Bangi|miasto|Stolica nad rzeką Ubangi.|en:Bangui|4.3947|18.5582
+A|-||Park Narodowy Manovo-Gounda St. Floris|Birao|natura|Sawanna z listy UNESCO.|en:Manovo-Gounda St. Floris National Park|8.9000|21.5000

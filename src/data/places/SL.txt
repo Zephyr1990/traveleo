@@ -1,0 +1,7 @@
+# Sierra Leone. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Freetown|Freetown|miasto|Stolica z plażami półwyspu.|en:Freetown|8.4840|-13.2299
+A|-||Wyspy Banana|Dublin|plaza|Wysepki z rafami.|en:Banana Islands|8.1167|-13.2167
+A|-||Rezerwat Tacugama|Freetown|natura|Azyl dla szympansów.|en:Tacugama Chimpanzee Sanctuary|8.4300|-13.2000
+A|-||Wyspa Tiwai|Potoru|natura|Rezerwat z małpami i hipopotamami karłowatymi.|en:Tiwai Island|7.5500|-11.3500
+A|-||Wyspa Bunce|Freetown|zabytek|Ruiny fortu handlu niewolnikami.|en:Bunce Island|8.5700|-13.0400

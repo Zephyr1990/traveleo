@@ -1,0 +1,6 @@
+# Somalia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Mogadiszu|Mogadiszu|miasto|Plaża Lido i stara dzielnica Hamar Weyne.|en:Mogadishu|2.0469|45.3182
+A|-||Ras Hafun|Hafun|natura|Najdalej wysunięty na wschód punkt kontynentalnej Afryki.|en:Ras Hafun|10.4400|51.4100
+A|-||Kismaju|Kismaju|plaza|Port i plaże na południu.|en:Kismayo|-0.3582|42.5454
+A|-||Merka|Merka|zabytek|Biała stara zabudowa nad oceanem.|en:Merca|1.7133|44.7700

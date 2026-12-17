@@ -1,0 +1,7 @@
+# Republika Południowej Afryki. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Góra Stołowa|Kapsztad|gory|Płaska góra nad miastem i kolejka linowa.|en:Table Mountain|-33.9628|18.4098
+A|-||Park Narodowy Krugera|Skukuza|natura|Wielka piątka na safari.|en:Kruger National Park|-24.9960|31.5920
+A|-||Przylądek Dobrej Nadziei|Kapsztad|natura|Klify i pingwiny na Boulders Beach.|en:Cape of Good Hope|-34.3570|18.4740
+A|-||Garden Route|Knysna|natura|Wybrzeże z lasami i lagunami.|en:Garden Route|-34.0360|23.0480
+A|-||Stellenbosch|Stellenbosch|miasto|Kraina win pod Kapsztadem.|en:Stellenbosch|-33.9321|18.8602

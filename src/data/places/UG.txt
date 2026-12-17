@@ -1,0 +1,7 @@
+# Uganda. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Nieprzenikniony Las Bwindi|Buhoma|natura|Trekking do goryli górskich.|en:Bwindi Impenetrable National Park|-1.0500|29.7000
+A|-||Park Narodowy Wodospadu Murchisona|Masindi|natura|Nil przeciska się przez siedmiometrową szczelinę.|en:Murchison Falls National Park|2.2000|31.8000
+A|-||Park Narodowy Królowej Elżbiety|Kasese|natura|Lwy wspinające się na drzewa.|en:Queen Elizabeth National Park|-0.2000|29.9000
+A|-||Jinja|Jinja|natura|Źródła Nilu i rafting.|en:Jinja, Uganda|0.4244|33.2042
+A|-||Góry Ruwenzori|Kasese|gory|Księżycowe Góry z lodowcami na równiku.|en:Rwenzori Mountains|0.3833|29.8833
