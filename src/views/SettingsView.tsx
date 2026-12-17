@@ -1,32 +1,15 @@
 import { useState } from 'preact/hooks';
 import { Icon } from '../components/Icon';
 import { TabBar } from '../components/TabBar';
-import { backupFileName, BackupError, buildBackup, parseBackup } from '../lib/backup';
+import { BackupError, parseBackup } from '../lib/backup';
+import { agoText, daysSince, lastBackupAt, saveBackup } from '../lib/saveBackup';
 import { hrefs } from '../lib/router';
-import { collections, replaceAllData, statuses, trips } from '../lib/store';
+import { replaceAllData } from '../lib/store';
 
 export function SettingsView() {
   const [message, setMessage] = useState('');
-
-  async function exportBackup() {
-    const text = buildBackup({ statuses: Object.values(statuses.value), trips: trips.value, collections: collections.value });
-    const file = new File([text], backupFileName(), { type: 'application/json' });
-    const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
-    if (nav.canShare?.({ files: [file] })) {
-      try {
-        await nav.share({ files: [file], title: 'Kopia Traveleo' });
-        return;
-      } catch (e) {
-        if ((e as Error).name === 'AbortError') return;
-      }
-    }
-    const url = URL.createObjectURL(file);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = file.name;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 5000);
-  }
+  const days = daysSince(lastBackupAt.value);
+  const lastCopy = days === null ? 'jeszcze nie zapisana' : agoText(days);
 
   async function importBackup(e: Event) {
     const input = e.target as HTMLInputElement;
@@ -61,8 +44,11 @@ export function SettingsView() {
 
       <section class="settings-card">
         <h2>Kopia zapasowa</h2>
-        <p>Dane są tylko na tym telefonie. Zrób kopię, zanim usuniesz aplikację albo zmienisz telefon.</p>
-        <button class="btn primary" type="button" onClick={() => void exportBackup()}>
+        <p>
+          Dane są tylko na tym telefonie. Zapisz kopię w Plikach albo na iCloud Drive; co 30 dni aplikacja przypomni o nowej.
+        </p>
+        <p>Ostatnia kopia: {lastCopy}</p>
+        <button class="btn primary" type="button" onClick={() => void saveBackup()}>
           <Icon name="download" size={20} />
           Zapisz kopię (plik JSON)
         </button>

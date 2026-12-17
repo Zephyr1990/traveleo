@@ -2307,3 +2307,59 @@ input[type='date'].input {
 .stamp .c.xlong {
   font-size: 16px;
 }
+
+/* Backup reminder: a banner over the map and a row in the passport. */
+.backup-hint {
+  font: inherit;
+  cursor: pointer;
+}
+
+.backup-hint .backup-cta {
+  flex: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--wish);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.backup-row {
+  margin: 20px 16px 0;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 2px 0 var(--line);
+}
+
+.backup-row > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.backup-row b {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.backup-row > span > span {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.backup-row.due > span > span {
+  color: var(--stamp);
+  font-weight: 600;
+}
+
+.backup-row .btn {
+  min-height: 44px;
+  flex: none;
+}

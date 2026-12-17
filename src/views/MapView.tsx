@@ -3,6 +3,7 @@ import { select } from 'd3-selection';
 import { zoom, zoomIdentity, type ZoomTransform } from 'd3-zoom';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useWorld } from '../components/CountryOutline';
+import { BackupBanner } from '../components/BackupReminder';
 import { Icon } from '../components/Icon';
 import { TabBar } from '../components/TabBar';
 import { country, COUNTRIES, COUNTRY_COUNT } from '../lib/countries';
@@ -307,6 +308,7 @@ export function MapView() {
           <Icon name="next" size={18} stroke={2} />
         </a>
       )}
+      {!(showHint && shapes) && <BackupBanner />}
       <TabBar active="map" />
     </div>
   );
