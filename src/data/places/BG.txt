@@ -1,0 +1,21 @@
+# Bułgaria. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|morze|*|Nesebyr|Nesebyr|zabytek|Starożytne miasto na półwyspie z cerkwiami z cegły i kamienia.|pl:Nesebyr|42.6593|27.7360
+A|morze||Sozopol|Sozopol|miasto|Drewniane domy na cyplu i spokojniejsze plaże.|pl:Sozopol|42.4170|27.6960
+A|morze||Słoneczny Brzeg|Słoneczny Brzeg|plaza|Największy kurort Bułgarii z długą plażą.|pl:Słoneczny Brzeg|42.6950|27.7100
+A|morze||Pałac w Bałcziku|Bałczik|zabytek|Letnia rezydencja królowej Marii z ogrodem botanicznym.|en:Balchik Palace|43.4040|28.1630
+A|morze||Złote Piaski|Warna|plaza|Kurort z szeroką plażą u stóp zalesionych wzgórz.|pl:Złote Piaski|43.2850|28.0420
+A|sofia|*|Sobór Aleksandra Newskiego|Sofia|zabytek|Złote kopuły największej cerkwi Bałkanów.|pl:Sobór św. Aleksandra Newskiego w Sofii|42.6959|23.3328
+A|sofia|*|Monastyr Rylski|Riła|zabytek|Najważniejszy monastyr Bułgarii z malowanymi krużgankami.|pl:Monastyr Rylski|42.1335|23.3404
+A|sofia||Siedem Jezior Rylskich|Riła|gory|Kaskada polodowcowych jezior, wyciąg i szlak.|en:Seven Rila Lakes|42.2000|23.3200
+A|sofia||Bansko|Bansko|miasto|Kurort narciarski z kamiennymi domami pod Pirynem.|pl:Bansko|41.8383|23.4885
+A|sofia||Piramidy Melnickie|Melnik|natura|Piaskowe iglice nad najmniejszym miastem Bułgarii i jego winem.|en:Melnik Earth Pyramids|41.5300|23.4000
+A|plowdiw|*|Teatr rzymski w Płowdiwie|Płowdiw|zabytek|Antyczny teatr nad starówką z odrodzeniowymi domami.|en:Roman theatre of Philippopolis|42.1470|24.7510
+A|plowdiw||Monastyr Baczkowski|Baczkowo|zabytek|Drugi co do wielkości monastyr Bułgarii.|pl:Monastyr Baczkowski|41.9420|24.8490
+A|plowdiw||Grobowiec tracki w Kazanłyku|Kazanłyk|zabytek|Freski sprzed 2300 lat w Dolinie Róż.|pl:Grobowiec tracki w Kazanłyku|42.6250|25.3990
+A|plowdiw||Cudowne Mosty|Rodopy|natura|Skalne łuki wyrzeźbione przez rzekę w Rodopach.|pl:Cudowne Mosty|41.8200|24.5800
+A|polnoc|*|Carewec|Weliko Tyrnowo|zabytek|Twierdza carów bułgarskich nad zakolami Jantry.|pl:Carewec (twierdza)|43.0840|25.6520
+A|polnoc||Skansen Etyr|Gabrowo|muzeum|Rzemieślnicza wioska z warsztatami napędzanymi wodą.|en:Etar Architectural-Ethnographic Complex|42.7950|25.3500
+A|polnoc||Skały Belogradczika|Belogradczik|natura|Czerwone skalne iglice z twierdzą.|pl:Skały Bełogradczik|43.6230|22.6830
+A|polnoc||Arbanasi|Arbanasi|miasto|Wioska kupców z twierdzowymi domami i malowanymi cerkwiami.|pl:Arbanasi (Bułgaria)|43.1010|25.6680
+A|polnoc||Ruse|Ruse|miasto|Mały Wiedeń nad Dunajem.|pl:Ruse|43.8480|25.9540

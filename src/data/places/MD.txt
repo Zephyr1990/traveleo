@@ -1,0 +1,9 @@
+# Mołdawia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|kiszyniow|*|Orheiul Vechi|Trebujeni|zabytek|Monaster wykuty w skale nad zakolem rzeki Răut.|pl:Stary Orgiejów|47.3030|28.9670
+A|kiszyniow|*|Winnica Cricova|Cricova|muzeum|Ponad 100 km podziemnych korytarzy z winem.|en:Cricova (winery)|47.1380|28.8610
+A|kiszyniow||Mileștii Mici|Mileștii Mici|muzeum|Największa kolekcja win na świecie wg Księgi Guinnessa.|en:Mileștii Mici (winery)|46.9100|28.8300
+A|kiszyniow||Sobór w Kiszyniowie|Kiszyniów|zabytek|Klasycystyczny sobór w parku katedralnym.|pl:Sobór Narodzenia Pańskiego w Kiszyniowie|47.0250|28.8320
+A|polnoc|*|Twierdza w Sorokach|Soroki|zabytek|Okrągła twierdza nad Dniestrem.|pl:Twierdza w Sorokach|48.1560|28.3000
+A|polnoc||Monaster Saharna|Saharna|zabytek|Monaster w wąwozie z wodospadami.|pl:Monaster Saharna|47.6930|28.9690
+A|polnoc||Monaster Țipova|Țipova|zabytek|Skalny monaster nad Dniestrem.|pl:Monaster Țipova|47.6260|28.9980

@@ -1,0 +1,21 @@
+# Węgry. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|budapeszt|*|Parlament|Budapeszt|zabytek|Neogotycki gmach nad Dunajem, symbol Budapesztu.|pl:Budynek parlamentu w Budapeszcie|47.5071|19.0456
+A|budapeszt|*|Baszta Rybacka|Budapeszt|zabytek|Tarasy z widokiem na Dunaj obok kościoła Macieja.|pl:Baszta Rybacka|47.5022|19.0348
+A|budapeszt||Łaźnie Széchenyi|Budapeszt|zabytek|Termalne baseny w neobarokowym pałacu.|pl:Termy Széchenyiego|47.5186|19.0817
+A|budapeszt||Szentendre|Szentendre|miasto|Miasteczko artystów nad Dunajem z serbskimi cerkwiami.|pl:Szentendre|47.6694|19.0756
+A|budapeszt||Bazylika w Ostrzyhomiu|Esztergom|zabytek|Największy kościół Węgier nad Dunajem.|pl:Bazylika Ostrzyhomska|47.7983|18.7353
+A|balaton|*|Opactwo w Tihany|Tihany|zabytek|Opactwo na półwyspie z widokiem na Balaton.|pl:Opactwo benedyktynów w Tihany|46.9137|17.8893
+A|balaton|*|Jezioro Hévíz|Hévíz|natura|Największe termalne jezioro Europy, kąpiel przez cały rok.|pl:Hévíz (jezioro)|46.7900|17.1900
+A|balaton||Pałac Festeticsów|Keszthely|zabytek|Barokowy pałac z biblioteką nad Balatonem.|pl:Pałac Festeticsów w Keszthely|46.7700|17.2420
+A|balaton||Sopron|Sopron|miasto|Średniowieczne miasto z Wieżą Ogniową przy granicy z Austrią.|pl:Sopron|47.6817|16.5845
+A|balaton||Opactwo Pannonhalma|Pannonhalma|zabytek|Tysiącletni klasztor benedyktynów na wzgórzu.|pl:Opactwo benedyktyńskie Pannonhalma|47.5530|17.7560
+A|polnoc|*|Zamek w Egerze|Eger|zabytek|Twierdza obroniona przed Turkami i winiarnie Doliny Pięknej Pani.|pl:Zamek w Egerze|47.9046|20.3780
+A|polnoc||Tokaj|Tokaj|natura|Winnice słodkiego tokaju i piwnice w skałach.|pl:Tokajski region winiarski|48.1200|21.4000
+A|polnoc||Miskolctapolca|Miszkolc|natura|Termalne kąpielisko w naturalnej jaskini.|pl:Miskolctapolca|48.0600|20.7500
+A|polnoc||Hortobágy|Hortobágy|natura|Puszta z szarym bydłem i Mostem Dziewięciu Łuków.|pl:Park Narodowy Hortobágy|47.5800|21.1500
+A|polnoc||Hollókő|Hollókő|zabytek|Wieś połowiecka z bielonymi chatami.|pl:Hollókő|47.9970|19.5900
+A|poludnie||Nekropolia w Peczu|Pecz|zabytek|Wczesnochrześcijańskie grobowce pod placem katedralnym.|pl:Cmentarz wczesnochrześcijański w Peczu|46.0763|18.2280
+A|poludnie||Kościół Wotywny w Segedynie|Segedyn|zabytek|Dwuwieżowa katedra na placu Dómu.|pl:Katedra w Segedynie|46.2468|20.1494
+A|poludnie||Villány|Villány|natura|Najcieplejszy region winiarski Węgier z czerwonymi winami.|pl:Villány (miasto)|45.8690|18.4540
+A|poludnie||Puszta Bugac|Bugac|natura|Pokazy jeździeckie csikósów w Parku Narodowym Kiskunság.|pl:Park Narodowy Małej Kumanii|46.6500|19.6000

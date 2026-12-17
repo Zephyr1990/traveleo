@@ -1,0 +1,18 @@
+# Łotwa. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|ryga|*|Stare Miasto w Rydze|Ryga|zabytek|Dom Bractwa Czarnogłowych, katedra i wąskie uliczki.|pl:Stara Ryga|56.9480|24.1060
+A|ryga||Ryska secesja|Ryga|zabytek|Kamienice przy ulicy Alberta z bajecznymi fasadami.|en:Art Nouveau architecture in Riga|56.9590|24.1080
+A|ryga||Jurmała|Jurmała|plaza|Kurort z drewnianymi willami i 30 km plaży.|pl:Jurmała|56.9680|23.7700
+A|ryga|*|Zamek Turaida|Sigulda|zabytek|Ceglany zamek nad doliną Gauji.|pl:Zamek Turaida|57.1830|24.8500
+A|ryga||Rynek Centralny|Ryga|miasto|Targ w hangarach dla sterowców.|pl:Targ Centralny|56.9440|24.1160
+A|vidzeme||Zamek w Cēsis|Cēsis|zabytek|Ruiny zamku Kawalerów Mieczowych ze zwiedzaniem przy świecach.|pl:Zamek w Kiesi|57.3120|25.2700
+A|vidzeme||Park Narodowy Gauja|Līgatne|natura|Piaskowcowe skały i szlaki nad rzeką.|pl:Park Narodowy „Gauja”|57.2500|25.0000
+A|vidzeme||Valmiera|Valmiera|miasto|Miasto nad Gauja z kościołem św. Szymona.|pl:Valmiera|57.5380|25.4260
+A|kurzeme|*|Wodospad na Wencie|Kuldīga|natura|Najszerszy wodospad Europy w urokliwej Kuldīdze.|pl:Ventas rumba|56.9680|21.9770
+A|kurzeme||Karosta|Lipawa|zabytek|Dawna baza marynarki z cerkwią i więzieniem.|pl:Karosta|56.5500|21.0200
+A|kurzeme||Przylądek Kolka|Kolka|natura|Miejsce spotkania Bałtyku z Zatoką Ryską.|pl:Przylądek Kolka|57.7570|22.5930
+A|kurzeme||Windawa|Ventspils|miasto|Zamek krzyżacki, port i czyste plaże.|pl:Windawa (miasto)|57.3940|21.5640
+A|zemgale|*|Pałac Rundāle|Rundāle|zabytek|Łotewski Wersal projektu Rastrellego.|pl:Pałac w Rundāle|56.4140|24.0250
+A|zemgale||Zamek w Bausce|Bauska|zabytek|Zamek nad zbiegiem dwóch rzek.|pl:Zamek w Bausce|56.4070|24.1940
+A|zemgale||Twierdza Dyneburg|Dyneburg|zabytek|Carska twierdza z centrum sztuki Rothko.|pl:Twierdza Dyneburg|55.8910|26.4800
+A|zemgale||Bazylika w Agłonie|Agłona|zabytek|Najważniejsze sanktuarium maryjne Łotwy.|pl:Bazylika Wniebowzięcia Najświętszej Marii Panny w Agłonie|56.1310|27.0060
