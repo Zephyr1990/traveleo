@@ -21,6 +21,17 @@ for (const file of (await readdir(DIR)).filter((f) => f.endsWith('.txt')).sort()
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/** GET with patience: Wikipedia answers 429 when runners share an IP, so wait as long as it asks. */
+async function get(url) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (res.ok) return res.json();
+    if (attempt >= 6) throw new Error(`${new URL(url).hostname} answered ${res.status}`);
+    const retryAfter = Number(res.headers?.get?.('retry-after')) || 0;
+    await sleep(Math.max(retryAfter * 1000, 5000 * 2 ** attempt));
+  }
+}
+
 async function query(lang, titles) {
   const params = new URLSearchParams({
     action: 'query',
@@ -33,12 +44,7 @@ async function query(lang, titles) {
     lllimit: 'max',
     titles: titles.join('|'),
   });
-  for (let attempt = 0; ; attempt++) {
-    const res = await fetch(`https://${lang}.wikipedia.org/w/api.php?${params}`, { headers: { 'User-Agent': UA } });
-    if (res.ok) return res.json();
-    if (attempt >= 4) throw new Error(`${lang}.wikipedia.org answered ${res.status}`);
-    await sleep(2000 * 2 ** attempt);
-  }
+  return get(`https://${lang}.wikipedia.org/w/api.php?${params}`);
 }
 
 /** title as written -> { page, missing, disambiguation, pl } */
@@ -64,18 +70,13 @@ for (const lang of ['pl', 'en']) {
         pl: lang === 'en' ? p?.langlinks?.find((l) => l.lang === 'pl')?.title : undefined,
       });
     }
-    await sleep(300);
+    await sleep(1000);
   }
 }
 
 async function api(lang, params) {
   const qs = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', ...params });
-  for (let attempt = 0; ; attempt++) {
-    const res = await fetch(`https://${lang}.wikipedia.org/w/api.php?${qs}`, { headers: { 'User-Agent': UA } });
-    if (res.ok) return res.json();
-    if (attempt >= 4) return {};
-    await sleep(2000 * 2 ** attempt);
-  }
+  return get(`https://${lang}.wikipedia.org/w/api.php?${qs}`).catch(() => ({}));
 }
 
 /** Titles worth trying instead of a broken one: the disambiguation page's own links and search hits. */
@@ -91,7 +92,7 @@ async function candidates(e, r) {
   for (const [lang, term] of [['pl', e.name], ['en', e.title]]) {
     const data = await api(lang, { list: 'search', srsearch: term, srlimit: '5', srprop: '' });
     for (const s of data.query?.search ?? []) found.push(`${lang}:${s.title}`);
-    await sleep(300);
+    await sleep(1000);
   }
   return [...new Set(found)].slice(0, 20);
 }
