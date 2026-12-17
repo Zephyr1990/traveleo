@@ -64,3 +64,18 @@ test('a backup can be restored', async ({ page }) => {
   await page.goto('./#/passport');
   await expect(page.getByRole('link', { name: /Grecja.*Kreta/ })).toBeVisible();
 });
+
+test('a backup reminder appears on the map and one tap saves the file', async ({ page }) => {
+  await mockNetwork(page);
+  await page.addInitScript(() => localStorage.setItem('traveleo.mapHintSeen', '1'));
+  await seed(page, { trips: [{ id: 't1', iso: 'PT', region: 'Lizbona', from: '2023-09-09', to: '2023-09-15' }] });
+  await page.goto('./#/');
+  const banner = page.getByRole('button', { name: /Czas na kopię danych/ });
+  await expect(banner).toBeVisible();
+  const download = page.waitForEvent('download');
+  await banner.click();
+  expect((await download).suggestedFilename()).toMatch(/^traveleo-\d{4}-\d{2}-\d{2}\.json$/);
+  await expect(banner).toBeHidden();
+  await page.goto('./#/passport');
+  await expect(page.getByLabel('Kopia zapasowa')).toContainText('ostatnia dziś');
+});

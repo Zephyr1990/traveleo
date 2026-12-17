@@ -22,6 +22,7 @@ export async function mockNetwork(page: Page, opts: { place?: { lat: string; lon
   await page.route(/archive-api\.open-meteo\.com/, (r) => r.abort());
   const place = opts.place === undefined ? { lat: '28.29', lon: '-16.63', display_name: 'Teneryfa, Wyspy Kanaryjskie, Hiszpania' } : opts.place;
   await page.route(/nominatim\.openstreetmap\.org/, (r) => r.fulfill({ json: place ? [place] : [] }));
+  await page.route(/geocoding-api\.open-meteo\.com/, (r) => r.fulfill({ json: {} }));
 }
 
 export interface Seed {

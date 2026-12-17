@@ -1,3 +1,4 @@
+import { BackupRow } from '../components/BackupReminder';
 import { Icon } from '../components/Icon';
 import { Stamp } from '../components/Stamp';
 import { TabBar } from '../components/TabBar';
@@ -78,6 +79,7 @@ export function PassportView() {
           </div>
         </section>
       )}
+      <BackupRow />
       <TabBar active="passport" />
     </div>
   );
