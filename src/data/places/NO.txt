@@ -1,0 +1,22 @@
+# Norwegia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|oslo|*|Opera w Oslo|Oslo|zabytek|Biały gmach, po którego dachu można spacerować.|en:Oslo Opera House|59.9075|10.7531
+A|oslo||Park Vigelanda|Oslo|zabytek|Ponad 200 rzeźb Gustava Vigelanda w parku Frogner.|en:Frogner Park|59.9270|10.7005
+A|oslo||Muzeum Fram|Oslo|muzeum|Polarny statek Nansena i Amundsena.|en:Fram Museum|59.9030|10.6925
+A|oslo||Kanał Telemarku|Telemark|natura|Rejs przez kamienne śluzy wśród lasów.|en:Telemark Canal|59.3000|9.1000
+A|oslo||Skocznia Holmenkollen|Oslo|zabytek|Słynna skocznia z widokiem na fiord.|en:Holmenkollbakken|59.9636|10.6674
+A|fiordy|*|Geirangerfjord|Geiranger|natura|Fiord z wodospadami Siedmiu Sióstr, z listy UNESCO.|en:Geirangerfjord|62.1100|7.0940
+A|fiordy|*|Preikestolen|Stavanger|gory|Skalna ambona 604 m nad Lysefjordem.|en:Preikestolen|58.9864|6.1904
+A|fiordy||Bryggen|Bergen|zabytek|Kolorowe hanzeatyckie domy nad portem.|en:Bryggen|60.3975|5.3245
+A|fiordy||Kolej Flåm|Flåm|zabytek|Jedna z najbardziej stromych kolei świata.|en:Flåm Line|60.8630|7.1140
+A|fiordy||Trolltunga|Odda|gory|Skalny język nad jeziorem, całodniowa wędrówka.|en:Trolltunga|60.1242|6.7400
+A|gory|*|Jotunheimen|Lom|gory|Najwyższe szczyty Norwegii i grań Besseggen.|en:Jotunheimen|61.6000|8.3000
+A|gory||Røros|Røros|miasto|Drewniane górnicze miasteczko z listy UNESCO.|en:Røros|62.5747|11.3842
+A|gory||Katedra Nidaros|Trondheim|zabytek|Gotycka katedra, od wieków cel pielgrzymek.|en:Nidaros Cathedral|63.4269|10.3969
+A|gory||Lillehammer|Lillehammer|miasto|Olimpijskie miasto i skansen Maihaugen.|en:Lillehammer|61.1153|10.4662
+A|gory||Kościół klepkowy w Lom|Lom|zabytek|Średniowieczny kościół z drewna.|en:Lom Stave Church|61.8380|8.5680
+A|polnoc|*|Lofoty|Reine|natura|Czerwone domki rybackie pod ostrymi szczytami.|en:Lofoten|67.9300|13.0900
+A|polnoc||Nordkapp|Honningsvåg|natura|Klif na północnym krańcu Europy.|en:North Cape|71.1690|25.7830
+A|polnoc||Katedra Arktyczna|Tromsø|zabytek|Biały kościół jak lodowa góra, miasto zorzy polarnej.|en:Arctic Cathedral|69.6481|18.9871
+A|polnoc||Senja|Senja|natura|Wyspa z ostrymi szczytami i fiordami.|en:Senja|69.3000|17.6000
+A|polnoc||Saltstraumen|Bodø|natura|Najsilniejszy prąd pływowy świata.|en:Saltstraumen|67.2340|14.6200

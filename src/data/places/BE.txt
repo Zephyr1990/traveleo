@@ -1,0 +1,17 @@
+# Belgia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|bruksela|*|Grand-Place|Bruksela|zabytek|Jeden z najpiękniejszych rynków Europy z ratuszem i domami cechowymi.|en:Grand-Place|50.8467|4.3525
+A|bruksela|*|Atomium|Bruksela|zabytek|Gigantyczny model kryształu żelaza z wystawy światowej 1958.|en:Atomium|50.8949|4.3415
+A|bruksela||Manneken Pis|Bruksela|zabytek|Mały posąg z setkami strojów na każdą okazję.|en:Manneken Pis|50.8450|4.3500
+A|bruksela||Leuven|Leuven|miasto|Gotycki ratusz i jeden z najstarszych uniwersytetów Europy.|en:Leuven|50.8798|4.7005
+A|bruksela||Pole bitwy pod Waterloo|Waterloo|muzeum|Wzgórze Lwa i panorama bitwy z 1815 roku.|en:Lion's Mound|50.6788|4.4044
+A|flandria|*|Brugia|Brugia|miasto|Średniowieczne kanały, dzwonnica Belfort i czekolada.|en:Bruges|51.2093|3.2247
+A|flandria|*|Ołtarz Gandawski|Gandawa|muzeum|Arcydzieło van Eycków w katedrze św. Bawona, obok zamek Gravensteen.|en:Ghent Altarpiece|51.0530|3.7270
+A|flandria||Katedra NMP w Antwerpii|Antwerpia|zabytek|Gotycka katedra z obrazami Rubensa.|en:Cathedral of Our Lady (Antwerp)|51.2203|4.4015
+A|flandria||Museum aan de Stroom|Antwerpia|muzeum|Muzeum miasta i portu z tarasem widokowym na dachu.|en:Museum aan de Stroom|51.2289|4.4048
+A|flandria||Ostenda|Ostenda|plaza|Promenada i szerokie plaże nad Morzem Północnym.|en:Ostend|51.2300|2.9200
+A|walonia|*|Dinant|Dinant|miasto|Cytadela na skale nad Mozą i kolorowe domy.|en:Dinant|50.2610|4.9120
+A|walonia||Zamek w Bouillon|Bouillon|zabytek|Średniowieczna twierdza Gotfryda z Bouillon.|en:Bouillon Castle|49.7940|5.0640
+A|walonia||Jaskinie Han|Han-sur-Lesse|natura|Ogromna jaskinia, do której dojeżdża się zabytkowym tramwajem.|en:Caves of Han-sur-Lesse|50.1240|5.1890
+A|walonia||Durbuy|Durbuy|miasto|Malutkie średniowieczne miasteczko wśród Ardenów.|en:Durbuy|50.3530|5.4560
+A|walonia||Spa|Spa|miasto|Uzdrowisko, które dało nazwę wszystkim spa.|en:Spa, Belgium|50.4920|5.8650
