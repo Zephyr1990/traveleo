@@ -115,11 +115,13 @@ describe('regions of trips', () => {
       { ...(await saveTrip({ iso: 'ES', region: 'Costa Adeje', from: '2025-04-12', to: null, lat: 28.08, lon: -16.73 })) },
       { ...(await saveTrip({ iso: 'US', region: 'Chicago', from: '2025-05-12', to: null, lat: 41.88, lon: -87.63 })) },
       { ...(await saveTrip({ iso: 'PL', region: 'Kraków', from: '2025-06-12', to: null, lat: 50.06, lon: 19.94 })) },
+      { ...(await saveTrip({ iso: 'MT', region: 'Valletta', from: '2025-07-12', to: null, lat: 35.9, lon: 14.51 })) },
     ];
     const map = await computeTripRegions(list);
     expect(map[list[0].id]).toBe('ES/kanary');
     expect(map[list[1].id]).toBe('ES/kanary');
     expect(map[list[2].id]).toBeUndefined();
-    expect(map[list[3].id]).toBeUndefined();
+    expect(map[list[3].id]).toBe('PL/krakow');
+    expect(map[list[4].id]).toBeUndefined(); // Malta has no regions
   });
 });

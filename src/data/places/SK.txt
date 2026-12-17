@@ -1,0 +1,16 @@
+# Słowacja. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|bratyslawa|*|Zamek w Bratysławie|Bratysława|zabytek|Biały zamek z czterema wieżami nad Dunajem.|en:Bratislava Castle|48.1424|17.1000
+A|bratyslawa||Zamek Devín|Devín|zabytek|Ruiny na skale u ujścia Morawy do Dunaju.|en:Devín Castle|48.1737|16.9784
+A|bratyslawa||Zamek Bojnice|Bojnice|zabytek|Romantyczny zamek jak z bajki z festiwalem duchów.|en:Bojnice Castle|48.7802|18.5775
+A|bratyslawa||Zamek Trenczyn|Trenczyn|zabytek|Warownia Mateusza Czaka nad Wagiem.|en:Trenčín Castle|48.8945|18.0445
+A|fatra|*|Zamek Orawski|Oravský Podzámok|zabytek|Zamek na skale nad Orawą, plan filmowy Nosferatu.|en:Orava Castle|49.2617|19.3586
+A|fatra||Janosikowe Dziury|Terchová|gory|Wąwozy z drabinami i kładkami w Małej Fatrze.|en:Jánošíkove diery|49.2380|19.0450
+A|fatra|*|Bańska Szczawnica|Banská Štiavnica|miasto|Górnicze miasto srebra na zboczach wygasłego wulkanu.|en:Banská Štiavnica|48.4588|18.8931
+A|fatra||Vlkolínec|Ružomberok|zabytek|Wioska drewnianych chałup pod Wielką Fatrą.|en:Vlkolínec|49.0390|19.2770
+A|fatra||Demianowska Jaskinia Lodowa|Liptowski Mikułasz|natura|Lodowe nacieki w Dolinie Demianowskiej.|en:Demänovská Ice Cave|49.0170|19.5830
+A|tatry|*|Szczyrbskie Jezioro|Wysokie Tatry|gory|Górskie jezioro i kurort u stóp Tatr.|en:Štrbské Pleso|49.1194|20.0610
+A|tatry|*|Zamek Spiski|Spišské Podhradie|zabytek|Jeden z największych zamków Europy Środkowej.|en:Spiš Castle|48.9997|20.7681
+A|tatry||Słowacki Raj|Hrabušice|natura|Wąwozy z drabinami nad wodospadami.|en:Slovak Paradise National Park|48.9400|20.3900
+A|tatry||Lewocza|Lewocza|miasto|Ołtarz Mistrza Pawła, najwyższy gotycki ołtarz świata.|en:Levoča|49.0256|20.5880
+A|tatry||Bardejów|Bardejów|miasto|Gotycko-renesansowy rynek wpisany na listę UNESCO.|en:Bardejov|49.2918|21.2727

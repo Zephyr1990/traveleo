@@ -1,0 +1,14 @@
+# Bośnia i Hercegowina. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|hercegowina|*|Stary Most|Mostar|zabytek|Kamienny most nad Neretwą i skoki do rzeki.|en:Stari Most|43.3373|17.8150
+A|hercegowina|*|Wodospady Kravica|Ljubuški|natura|Półkole wodospadów z kąpieliskiem pod spodem.|en:Kravica Waterfall|43.1563|17.6081
+A|hercegowina||Tekija w Blagaju|Blagaj|zabytek|Klasztor derwiszów u źródła rzeki Buny.|en:Blagaj Tekke|43.2570|17.9030
+A|hercegowina||Počitelj|Počitelj|zabytek|Kamienne osmańskie miasteczko na zboczu nad Neretwą.|en:Počitelj|43.1350|17.7320
+A|hercegowina||Trebinje|Trebinje|miasto|Spokojne miasto z platanami i winnicami.|en:Trebinje|42.7110|18.3440
+A|sarajewo|*|Baščaršija|Sarajewo|miasto|Stary bazar z ćevapami, kawą i meczetem Gazi Husrev-bega.|en:Baščaršija|43.8597|18.4313
+A|sarajewo||Wodospad w Jajcach|Jajce|natura|Wodospad Plivy w samym środku miasteczka.|en:Pliva Waterfall|44.3420|17.2700
+A|sarajewo||Most w Wyszegradzie|Wyszegrad|zabytek|Osmański most z powieści Ivo Andricia.|en:Mehmed Paša Sokolović Bridge|43.7820|19.2880
+A|sarajewo||Travnik|Travnik|miasto|Twierdza, kolorowy meczet i źródła Plavej Vody.|en:Travnik|44.2260|17.6650
+A|krajina|*|Park Narodowy Una|Bihać|natura|Kaskady rzeki Una i wodospad Štrbački buk.|en:Una National Park|44.5000|16.1000
+A|krajina||Banja Luka|Banja Luka|miasto|Twierdza Kastel nad Vrbasem i rafting.|en:Banja Luka|44.7722|17.1910
+A|krajina||Tuzla|Tuzla|miasto|Słone jeziora w centrum miasta.|en:Tuzla|44.5384|18.6734

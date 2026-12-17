@@ -1,0 +1,36 @@
+# Polska. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|krakow|*|Wawel|Kraków|zabytek|Zamek królewski i katedra na wzgórzu nad Wisłą.|pl:Wawel|50.0540|19.9354
+A|krakow||Rynek Główny w Krakowie|Kraków|miasto|Największy średniowieczny rynek Europy z Sukiennicami i Kościołem Mariackim.|pl:Rynek Główny w Krakowie|50.0617|19.9373
+A|krakow||Kopalnia Soli Wieliczka|Wieliczka|zabytek|Podziemne komory i kaplice wykute w soli.|pl:Kopalnia Soli „Wieliczka”|49.9833|20.0550
+A|krakow|*|Morskie Oko|Tatry|gory|Największe jezioro Tatr pod ścianą Mięguszowieckich Szczytów.|pl:Morskie Oko|49.2013|20.0710
+A|krakow||Pieniny i spływ Dunajcem|Szczawnica|natura|Przełom Dunajca pod Trzema Koronami, spływ tratwami.|pl:Pieniński Park Narodowy|49.4130|20.4100
+A|warszawa|*|Stare Miasto w Warszawie|Warszawa|zabytek|Odbudowana po wojnie starówka z Zamkiem Królewskim.|pl:Stare Miasto w Warszawie|52.2497|21.0122
+A|warszawa||Łazienki Królewskie|Warszawa|zabytek|Park z Pałacem na Wyspie i koncertami chopinowskimi.|pl:Łazienki Królewskie w Warszawie|52.2149|21.0355
+A|warszawa||Pałac w Wilanowie|Warszawa|zabytek|Barokowa rezydencja Jana III Sobieskiego z ogrodami.|pl:Pałac w Wilanowie|52.1651|21.0904
+A|warszawa||Muzeum Powstania Warszawskiego|Warszawa|muzeum|Poruszająca opowieść o powstaniu 1944 roku.|pl:Muzeum Powstania Warszawskiego|52.2325|20.9810
+A|warszawa||Ulica Piotrkowska|Łódź|miasto|Najdłuższy deptak Polski wśród fabrykanckich kamienic.|pl:Ulica Piotrkowska w Łodzi|51.7650|19.4570
+A|pomorze||Długi Targ|Gdańsk|miasto|Serce Gdańska z Fontanną Neptuna i Dworem Artusa.|pl:Długi Targ w Gdańsku|54.3486|18.6537
+A|pomorze|*|Zamek w Malborku|Malbork|zabytek|Największy ceglany zamek świata, siedziba Krzyżaków.|pl:Zamek w Malborku|54.0398|19.0275
+A|pomorze||Toruń|Toruń|zabytek|Gotyckie Stare Miasto, dom Kopernika i pierniki.|pl:Zespół Staromiejski w Toruniu|53.0100|18.6060
+A|pomorze||Molo w Sopocie|Sopot|plaza|Najdłuższe drewniane molo w Europie.|pl:Molo w Sopocie|54.4470|18.5700
+A|pomorze||Ruchome wydmy w Łebie|Łeba|natura|Wędrujące wydmy Słowińskiego Parku Narodowego.|pl:Słowiński Park Narodowy|54.7280|17.4120
+A|mazury|*|Wielkie Jeziora Mazurskie|Mikołajki|natura|Szlak jezior połączonych kanałami, żeglarstwo i rejsy.|pl:Kraina Wielkich Jezior Mazurskich|53.8000|21.6000
+A|mazury||Wilczy Szaniec|Gierłoż|zabytek|Ruiny kwatery Hitlera w mazurskim lesie.|pl:Wilczy Szaniec|54.0790|21.4930
+A|mazury||Puszcza Białowieska|Białowieża|natura|Ostatni pierwotny las niziny europejskiej i żubry.|pl:Białowieski Park Narodowy|52.7580|23.8600
+A|mazury||Kanał Augustowski|Augustów|natura|Zabytkowy kanał ze śluzami wśród lasów, rejsy i kajaki.|pl:Kanał Augustowski|53.8650|23.1500
+A|mazury||Jezioro Wigry|Suwałki|natura|Jezioro z klasztorem kamedułów na półwyspie.|pl:Wigierski Park Narodowy|54.0500|23.0800
+A|dolny-slask||Rynek we Wrocławiu|Wrocław|miasto|Gotycki ratusz, kolorowe kamienice i krasnale.|pl:Rynek we Wrocławiu|51.1100|17.0320
+A|dolny-slask||Zamek Książ|Wałbrzych|zabytek|Trzeci co do wielkości zamek Polski z tarasami ogrodów.|pl:Zamek Książ|50.8420|16.2920
+A|dolny-slask||Góry Stołowe|Kudowa-Zdrój|gory|Skalne labirynty Błędnych Skał i Szczelińca.|pl:Park Narodowy Gór Stołowych|50.4500|16.3400
+A|dolny-slask||Śnieżka|Karpacz|gory|Najwyższy szczyt Karkonoszy z widokiem na Czechy.|pl:Śnieżka|50.7360|15.7400
+A|dolny-slask||Kościół Pokoju w Świdnicy|Świdnica|zabytek|Największy drewniany kościół Europy, wpisany na listę UNESCO.|pl:Kościół Pokoju w Świdnicy|50.8470|16.4800
+A|wielkopolska||Stary Rynek w Poznaniu|Poznań|miasto|Renesansowy ratusz i trykające się koziołki w południe.|pl:Stary Rynek w Poznaniu|52.4083|16.9339
+A|wielkopolska||Katedra w Gnieźnie|Gniezno|zabytek|Pierwsza stolica Polski i słynne Drzwi Gnieźnieńskie.|en:Gniezno Cathedral|52.5410|17.5930
+A|wielkopolska||Zamek w Kórniku|Kórnik|zabytek|Neogotycki zamek z biblioteką i arboretum.|pl:Zamek w Kórniku|52.2440|17.0880
+A|wielkopolska||Pałac w Rogalinie|Rogalin|zabytek|Rokokowy pałac i najstarsze dęby Polski.|pl:Pałac w Rogalinie|52.2370|16.9380
+A|wschod||Zamość|Zamość|zabytek|Renesansowe miasto idealne z ormiańskimi kamienicami.|pl:Stare Miasto w Zamościu|50.7170|23.2530
+A|wschod||Kazimierz Dolny|Kazimierz Dolny|miasto|Malownicze miasteczko nad Wisłą i wąwozy lessowe.|pl:Kazimierz Dolny|51.3220|21.9480
+A|wschod||Zamek w Łańcucie|Łańcut|zabytek|Rezydencja magnacka z kolekcją powozów.|pl:Zamek w Łańcucie|50.0680|22.2300
+A|wschod||Bieszczady|Ustrzyki Górne|gory|Połoniny i dzika przyroda na krańcu Polski.|pl:Bieszczadzki Park Narodowy|49.0900|22.6300
+A|wschod||Stare Miasto w Lublinie|Lublin|miasto|Zamek z kaplicą bizantyjską i klimatyczne zaułki.|pl:Stare Miasto w Lublinie|51.2480|22.5680

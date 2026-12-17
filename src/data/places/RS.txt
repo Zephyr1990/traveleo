@@ -1,0 +1,16 @@
+# Serbia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|belgrad|*|Twierdza Belgradzka|Belgrad|zabytek|Kalemegdan nad ujściem Sawy do Dunaju.|en:Belgrade Fortress|44.8230|20.4500
+A|belgrad|*|Twierdza Petrovaradin|Nowy Sad|zabytek|Gibraltar nad Dunajem, miejsce festiwalu EXIT.|en:Petrovaradin Fortress|45.2530|19.8620
+A|belgrad||Cerkiew św. Sawy|Belgrad|zabytek|Jedna z największych cerkwi świata, mozaiki w kopule.|en:Church of Saint Sava|44.7981|20.4688
+A|belgrad||Fruška Gora|Sremski Karlovci|natura|Wzgórza z monasterami i winnicami.|en:Fruška Gora National Park|45.1500|19.7500
+A|belgrad||Ratusz w Suboticy|Subotica|zabytek|Secesyjny ratusz z kolorowymi ceramicznymi zdobieniami.|en:Subotica City Hall|46.1000|19.6660
+A|zachod|*|Drvengrad|Mokra Gora|zabytek|Drewniane miasteczko zbudowane przez Emira Kusturicę.|en:Drvengrad|43.7700|19.5200
+A|zachod||Szargańska Ósemka|Mokra Gora|zabytek|Wąskotorowa kolejka po pętli w kształcie ósemki.|en:Šargan Eight|43.7800|19.5000
+A|zachod||Park Narodowy Tara|Bajina Bašta|natura|Lasy, kanion Driny i dom na skale na rzece.|en:Tara National Park|43.9000|19.4000
+A|zachod||Monaster Studenica|Studenica|zabytek|Biały marmurowy monaster z XII wieku.|en:Studenica Monastery|43.4860|20.5310
+A|zachod||Zlatibor|Zlatibor|gory|Górski kurort z kolejką gondolową.|en:Zlatibor|43.7280|19.7000
+A|wschod|*|Twierdza Golubac|Golubac|zabytek|Baszty nad Dunajem u wejścia do Żelaznej Bramy.|en:Golubac Fortress|44.6610|21.6820
+A|wschod||Żelazna Brama|Donji Milanovac|natura|Najdłuższy przełom Dunaju w Europie.|en:Đerdap National Park|44.5500|22.0000
+A|wschod||Wieża Czaszek|Nisz|zabytek|Pomnik z czaszek powstańców z 1809 roku.|en:Skull Tower|43.3120|21.9230
+A|wschod||Felix Romuliana|Zaječar|zabytek|Pałac rzymskiego cesarza Galeriusza.|en:Felix Romuliana|43.8970|22.1870

@@ -187,7 +187,8 @@ describe('finding the region of a trip', () => {
 
   it('knows which countries have regions', () => {
     expect(hasRegions('ES')).toBe(true);
-    expect(hasRegions('PL')).toBe(false);
+    expect(hasRegions('PL')).toBe(true);
+    expect(hasRegions('MT')).toBe(false);
     expect(regionsOf('US').every((r) => r.area)).toBe(true);
     for (const iso of ['TH', 'VN', 'ID', 'PH', 'MY', 'KH']) expect(regionsOf(iso).every((r) => r.area && r.days === '14'), iso).toBe(true);
   });
@@ -205,6 +206,20 @@ describe('finding the region of a trip', () => {
     expect(regionAt(th, 102.0, 16.4)).toBeNull(); // Khon Kaen, Isan: in no area
     const ph = (await loadRegionMap('PH'))!.shapes as RegionShape[];
     expect(regionAt(ph, 119.41, 11.2)).toBe('palawan'); // El Nido
+  });
+
+  it('splits Central Europe and the Balkans', async () => {
+    expect(regionFromText(regionsOf('PL'), 'Zakopane')).toBe('krakow');
+    expect(regionFromText(regionsOf('SI'), 'Bled')).toBe('alpy');
+    expect(regionFromText(regionsOf('HU'), 'Balaton')).toBe('balaton');
+    const at = async (iso: string, lon: number, lat: number, toleranceKm?: number) =>
+      regionAt((await loadRegionMap(iso))!.shapes as RegionShape[], lon, lat, toleranceKm);
+    expect(await at('PL', 18.65, 54.35)).toBe('pomorze'); // Gdańsk
+    expect(await at('CZ', 14.32, 48.81)).toBe('poludnie'); // Český Krumlov
+    expect(await at('BA', 17.81, 43.34)).toBe('hercegowina'); // Mostar
+    expect(await at('AL', 20.0, 39.77)).toBe('riwiera'); // Ksamil
+    expect(await at('MD', 29.63, 46.84, 0)).toBeNull(); // Tiraspol: Transnistria is left out
+    expect(await at('LT', 21.0, 55.3)).toBe('wybrzeze'); // Nida
   });
 });
 
