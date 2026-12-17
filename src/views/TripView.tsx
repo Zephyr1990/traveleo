@@ -3,12 +3,15 @@ import { Icon } from '../components/Icon';
 import { Stamp } from '../components/Stamp';
 import { TabBar } from '../components/TabBar';
 import { country, flagUrl, searchCountries } from '../lib/countries';
-import { todayKey } from '../lib/dates';
+import { addDays, isDateKey, todayKey } from '../lib/dates';
 import { geocodeRegion, type Place } from '../lib/geocode';
 import { hrefs, navigate } from '../lib/router';
 import { deleteTrip, saveTrip, setStatus, trips, visited } from '../lib/store';
 
 type Lookup = { state: 'idle' } | { state: 'searching' } | { state: 'found'; place: Place } | { state: 'missing' };
+
+/** Default trip length: the return date starts a week after arrival. */
+const TRIP_DAYS = 7;
 
 export function TripView({ id, iso: presetIso }: { id: string | null; iso: string | null }) {
   const existing = id ? trips.value.find((t) => t.id === id) : undefined;
@@ -17,7 +20,9 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
   const [suggestOpen, setSuggestOpen] = useState(false);
   const [region, setRegion] = useState(existing?.region ?? '');
   const [from, setFrom] = useState(existing?.from ?? todayKey());
-  const [to, setTo] = useState(existing?.to ?? '');
+  const [to, setTo] = useState(existing ? (existing.to ?? '') : addDays(todayKey(), TRIP_DAYS));
+  // The return date follows the arrival date until it is picked by hand, so old trips need no scrolling.
+  const toFollows = useRef(!existing);
   const [lookup, setLookup] = useState<Lookup>(() =>
     existing?.lat != null && existing.lon != null
       ? { state: 'found', place: { lat: existing.lat, lon: existing.lon, name: existing.region } }
@@ -28,6 +33,14 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
   const request = useRef(0);
   const pending = useRef<Promise<Lookup> | null>(null);
   const initialKey = useRef(existing ? `${existing.iso}|${existing.region}` : '');
+
+  function changeFrom(value: string) {
+    setFrom(value);
+    if (isDateKey(value) && (toFollows.current || !to)) {
+      toFollows.current = true;
+      setTo(addDays(value, TRIP_DAYS));
+    }
+  }
 
   function runLookup(isoNow: string | null, regionNow: string): Promise<Lookup> {
     const n = ++request.current;
@@ -187,11 +200,21 @@ export function TripView({ id, iso: presetIso }: { id: string | null; iso: strin
           <div class="two-cols">
             <div class="field">
               <label for="f-from">3 · PRZYLOT</label>
-              <input id="f-from" class="input mono" type="date" value={from} onInput={(e) => setFrom((e.target as HTMLInputElement).value)} />
+              <input id="f-from" class="input mono" type="date" value={from} onInput={(e) => changeFrom((e.target as HTMLInputElement).value)} />
             </div>
             <div class="field">
               <label for="f-to">POWRÓT</label>
-              <input id="f-to" class="input mono" type="date" value={to} min={from} onInput={(e) => setTo((e.target as HTMLInputElement).value)} />
+              <input
+                id="f-to"
+                class="input mono"
+                type="date"
+                value={to}
+                min={from}
+                onInput={(e) => {
+                  toFollows.current = false;
+                  setTo((e.target as HTMLInputElement).value);
+                }}
+              />
             </div>
           </div>
 

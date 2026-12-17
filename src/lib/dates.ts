@@ -9,6 +9,13 @@ export function todayKey(now = new Date()): string {
   return `${y}-${m}-${d}`;
 }
 
+/** Moves a date key by whole days: addDays("2025-03-12", 7) is "2025-03-19". */
+export function addDays(key: string, days: number): string {
+  const d = new Date(`${key}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
 /** "2025-03-12" to "12.03". */
 export function dayMonth(key: string): string {
   return `${key.slice(8, 10)}.${key.slice(5, 7)}`;

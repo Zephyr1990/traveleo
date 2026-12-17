@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { hrefs, parseHash } from '../src/lib/router';
 import { plural, population, signedPercent } from '../src/lib/format';
 import { monthlyMeans } from '../src/lib/climate';
+import { addDays } from '../src/lib/dates';
 
 describe('router', () => {
   it('round-trips every link', () => {
@@ -67,5 +68,13 @@ describe('climate', () => {
     const time = Array.from({ length: 12 }, (_, i) => `2020-${String(i + 1).padStart(2, '0')}-01`);
     expect(monthlyMeans(time, time.map((_, i) => i * 2 + 0.4))).toEqual([0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]);
     expect(monthlyMeans(time.slice(0, 11), time.slice(0, 11).map(() => 1))).toBeNull();
+  });
+});
+
+describe('dates', () => {
+  it('moves a date by whole days across months and years', () => {
+    expect(addDays('2025-03-12', 7)).toBe('2025-03-19');
+    expect(addDays('2024-02-25', 7)).toBe('2024-03-03');
+    expect(addDays('2025-12-28', 7)).toBe('2026-01-04');
   });
 });

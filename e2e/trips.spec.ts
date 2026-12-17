@@ -69,3 +69,13 @@ test('an island is still found when OpenStreetMap refuses the search', async ({ 
   await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
   await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
 });
+
+test('the return date follows the arrival date until it is picked by hand', async ({ page }) => {
+  await mockNetwork(page);
+  await page.goto('./#/trip/new/IT');
+  await page.getByLabel('3 · PRZYLOT').fill('2019-08-03');
+  await expect(page.getByLabel('POWRÓT')).toHaveValue('2019-08-10');
+  await page.getByLabel('POWRÓT').fill('2019-08-14');
+  await page.getByLabel('3 · PRZYLOT').fill('2019-08-05');
+  await expect(page.getByLabel('POWRÓT')).toHaveValue('2019-08-14');
+});
