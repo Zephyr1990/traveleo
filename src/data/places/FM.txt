@@ -1,6 +1,6 @@
 # Mikronezja. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Nan Madol|Pohnpei|zabytek|Bazaltowe ruiny na sztucznych wysepkach.|en:Nan Madol|6.8440|158.3350
-A|-||Laguna Chuuk|Weno|natura|Wraki japońskiej floty, raj dla nurków.|en:Chuuk Lagoon|7.4170|151.7830
-A|-||Kamienne pieniądze|Yap|zabytek|Ogromne kamienne krążki rai.|en:Rai stones|9.5140|138.1290
-A|-||Kosrae|Tofol|natura|Zielona wyspa z ruinami Lelu.|en:Kosrae|5.3200|162.9800
+A|-||Nan Madol|Pohnpei|zabytek|Bazaltowe ruiny na sztucznych wysepkach.|pl:Nan Madol|6.8440|158.3350
+A|-||Laguna Chuuk|Weno|natura|Wraki japońskiej floty, raj dla nurków.|pl:Chuuk (atol)|7.4170|151.7830
+A|-||Kamienne pieniądze|Yap|zabytek|Ogromne kamienne krążki rai.|pl:Kamienie rai|9.5140|138.1290
+A|-||Kosrae|Tofol|natura|Zielona wyspa z ruinami Lelu.|pl:Kosrae|5.3200|162.9800

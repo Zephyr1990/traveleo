@@ -1,7 +1,7 @@
 # Meksyk. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Chichén Itzá|Pisté|zabytek|Piramida Kukulkana.|en:Chichen Itza|20.6843|-88.5678
-A|-||Tulum|Tulum|plaza|Ruiny Majów nad karaibską plażą.|en:Tulum|20.2150|-87.4290
-A|-||Teotihuacán|San Juan Teotihuacán|zabytek|Piramidy Słońca i Księżyca.|en:Teotihuacan|19.6925|-98.8438
+A|-||Chichén Itzá|Pisté|zabytek|Piramida Kukulkana.|pl:Chichén Itzá|20.6843|-88.5678
+A|-||Tulum|Tulum|plaza|Ruiny Majów nad karaibską plażą.|pl:Park Narodowy Tulum|20.2150|-87.4290
+A|-||Teotihuacán|San Juan Teotihuacán|zabytek|Piramidy Słońca i Księżyca.|pl:Teotihuacán|19.6925|-98.8438
 A|-||Centrum Meksyku|Meksyk|miasto|Zócalo, katedra i murale Diego Rivery.|en:Historic center of Mexico City|19.4326|-99.1332
-A|-||Oaxaca|Oaxaca|miasto|Kuchnia, mezcal i Monte Albán.|en:Oaxaca City|17.0606|-96.7253
+A|-||Oaxaca|Oaxaca|miasto|Kuchnia, mezcal i Monte Albán.|pl:Oaxaca de Juárez|17.0606|-96.7253

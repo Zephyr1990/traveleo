@@ -1,6 +1,6 @@
 # Palau. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Rock Islands|Koror|plaza|Grzybowate wysepki z listy UNESCO.|en:Rock Islands|7.1700|134.3700
-A|-||Jezioro Meduz|Eil Malk|natura|Pływanie wśród niekłujących meduz.|en:Jellyfish Lake|7.1610|134.3760
-A|-||Babeldaob|Melekeok|natura|Największa wyspa z kamiennymi monolitami Badrulchau.|en:Babeldaob|7.5000|134.5800
-A|-||Peleliu|Peleliu|zabytek|Pola bitwy z II wojny światowej.|en:Peleliu|7.0000|134.2500
+A|-||Jezioro Meduz|Eil Malk|natura|Pływanie wśród niekłujących meduz.|pl:Jellyfish Lake|7.1610|134.3760
+A|-||Babeldaob|Melekeok|natura|Największa wyspa z kamiennymi monolitami Badrulchau.|pl:Babeldaob|7.5000|134.5800
+A|-||Peleliu|Peleliu|zabytek|Pola bitwy z II wojny światowej.|pl:Peleliu|7.0000|134.2500

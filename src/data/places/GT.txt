@@ -1,7 +1,7 @@
 # Gwatemala. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Tikal|Flores|zabytek|Piramidy Majów w dżungli.|en:Tikal|17.2220|-89.6237
-A|-||Antigua Guatemala|Antigua|miasto|Kolonialne miasto pod wulkanami.|en:Antigua Guatemala|14.5586|-90.7295
-A|-||Jezioro Atitlán|Panajachel|natura|Jezioro otoczone wulkanami.|en:Lake Atitlán|14.6900|-91.2000
+A|-||Tikal|Flores|zabytek|Piramidy Majów w dżungli.|pl:Tikál|17.2220|-89.6237
+A|-||Antigua Guatemala|Antigua|miasto|Kolonialne miasto pod wulkanami.|pl:Antigua Guatemala|14.5586|-90.7295
+A|-||Jezioro Atitlán|Panajachel|natura|Jezioro otoczone wulkanami.|pl:Atitlán (jezioro)|14.6900|-91.2000
 A|-||Semuc Champey|Lanquín|natura|Turkusowe baseny wapienne.|en:Semuc Champey|15.5333|-89.9600
-A|-||Chichicastenango|Chichicastenango|miasto|Kolorowy targ Majów.|en:Chichicastenango|14.9442|-91.1110
+A|-||Chichicastenango|Chichicastenango|miasto|Kolorowy targ Majów.|pl:Chichicastenango|14.9442|-91.1110

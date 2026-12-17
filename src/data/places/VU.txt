@@ -1,6 +1,6 @@
 # Vanuatu. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Wulkan Yasur|Tanna|gory|Czynny wulkan, do którego krateru się podchodzi.|en:Mount Yasur|-19.5320|169.4420
-A|-||Champagne Beach|Espiritu Santo|plaza|Biały piasek i turkusowa woda.|en:Champagne Beach|-15.1400|167.1200
-A|-||SS President Coolidge|Luganville|natura|Jeden z najlepszych wraków do nurkowania.|en:SS President Coolidge|-15.5300|167.2200
-A|-||Port Vila|Efate|miasto|Stolica z targiem i kaskadami Mele.|en:Port Vila|-17.7333|168.3167
+A|-||Wulkan Yasur|Tanna|gory|Czynny wulkan, do którego krateru się podchodzi.|pl:Mount Yasur|-19.5320|169.4420
+A|-||Champagne Beach|Espiritu Santo|plaza|Biały piasek i turkusowa woda.|en:Champagne Beach (Vanuatu)|-15.1400|167.1200
+A|-||SS President Coolidge|Luganville|natura|Jeden z najlepszych wraków do nurkowania.|pl:SS President Coolidge|-15.5300|167.2200
+A|-||Port Vila|Efate|miasto|Stolica z targiem i kaskadami Mele.|pl:Port Vila|-17.7333|168.3167

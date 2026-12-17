@@ -1,7 +1,7 @@
 # Saint Kitts i Nevis. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Twierdza Brimstone Hill|Sandy Point|zabytek|Forteca z listy UNESCO.|en:Brimstone Hill Fortress National Park|17.3470|-62.8370
-A|-||Nevis Peak|Nevis|gory|Wulkan w chmurach.|en:Nevis Peak|17.1530|-62.5790
-A|-||Basseterre|Basseterre|miasto|Kolonialna stolica.|en:Basseterre|17.3000|-62.7170
-A|-||Kolej St. Kitts|Basseterre|zabytek|Malownicza kolej cukrowa dookoła wyspy.|en:St. Kitts Scenic Railway|17.3000|-62.7300
+A|-||Twierdza Brimstone Hill|Sandy Point|zabytek|Forteca z listy UNESCO.|pl:Park Narodowy Brimstone Hill Fortress|17.3470|-62.8370
+A|-||Nevis Peak|Nevis|gory|Wulkan w chmurach.|pl:Nevis Peak|17.1530|-62.5790
+A|-||Basseterre|Basseterre|miasto|Kolonialna stolica.|pl:Basseterre|17.3000|-62.7170
+A|-||Kolej St. Kitts|Basseterre|zabytek|Malownicza kolej cukrowa dookoła wyspy.|pl:St. Kitts Scenic Railway|17.3000|-62.7300
 A|-||Pinney's Beach|Charlestown|plaza|Długa plaża na Nevis.|en:Pinney's Beach|17.1540|-62.6300

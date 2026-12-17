@@ -1,6 +1,6 @@
 # Honduras. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Copán|Copán Ruinas|zabytek|Ruiny Majów słynące z rzeźbionych stel.|en:Copán|14.8400|-89.1420
-A|-||Roatán|West End|plaza|Rafy koralowe na wyspach Bay.|en:Roatán|16.3200|-86.5300
+A|-||Copán|Copán Ruinas|zabytek|Ruiny Majów słynące z rzeźbionych stel.|pl:Copán|14.8400|-89.1420
+A|-||Roatán|West End|plaza|Rafy koralowe na wyspach Bay.|pl:Roatán|16.3200|-86.5300
 A|-||Utila|Utila|plaza|Tanie nurkowanie i rekiny wielorybie.|en:Utila|16.1000|-86.9300
-A|-||Pico Bonito|La Ceiba|natura|Park narodowy z lasem deszczowym.|en:Pico Bonito National Park|15.6500|-86.8700
+A|-||Pico Bonito|La Ceiba|natura|Park narodowy z lasem deszczowym.|pl:Park Narodowy Pico Bonito|15.6500|-86.8700

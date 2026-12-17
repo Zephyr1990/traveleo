@@ -1,7 +1,7 @@
 # Brazylia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Chrystus Odkupiciel|Rio de Janeiro|zabytek|Posąg nad Rio i widok na Głowę Cukru.|en:Christ the Redeemer (statue)|-22.9519|-43.2105
-A|-||Park Narodowy Iguaçu|Foz do Iguaçu|natura|Panorama wodospadów od strony brazylijskiej.|en:Iguaçu National Park|-25.6000|-54.3000
-A|-||Lençóis Maranhenses|Barreirinhas|natura|Wydmy z turkusowymi jeziorkami.|en:Lençóis Maranhenses National Park|-2.5000|-43.1000
-A|-||Pantanal|Poconé|natura|Mokradła z jaguarami.|en:Pantanal|-17.0000|-56.5000
+A|-||Chrystus Odkupiciel|Rio de Janeiro|zabytek|Posąg nad Rio i widok na Głowę Cukru.|pl:Statua Chrystusa Zbawiciela w Rio de Janeiro|-22.9519|-43.2105
+A|-||Park Narodowy Iguaçu|Foz do Iguaçu|natura|Panorama wodospadów od strony brazylijskiej.|pl:Park Narodowy Iguaçu|-25.6000|-54.3000
+A|-||Lençóis Maranhenses|Barreirinhas|natura|Wydmy z turkusowymi jeziorkami.|pl:Park Narodowy Lençóis Maranhenses|-2.5000|-43.1000
+A|-||Pantanal|Poconé|natura|Mokradła z jaguarami.|pl:Pantanal|-17.0000|-56.5000
 A|-||Pelourinho|Salvador|miasto|Kolonialne centrum i kultura afrobrazylijska.|en:Pelourinho|-12.9714|-38.5124

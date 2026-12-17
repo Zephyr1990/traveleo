@@ -1,7 +1,7 @@
 # Papua-Nowa Gwinea. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Rzeka Sepik|Ambunti|natura|Wioski z domami duchów nad wielką rzeką.|en:Sepik|-4.2200|142.8300
-A|-||Szlak Kokoda|Kokoda|gory|Trudny trekking śladami walk z 1942 roku.|en:Kokoda Track|-8.8800|147.7400
-A|-||Rabaul|Rabaul|natura|Wulkan Tavurvur i miasto zasypane popiołem.|en:Rabaul|-4.2000|152.1833
-A|-||Wyspy Trobriandzkie|Losuia|plaza|Wyspy opisane przez Bronisława Malinowskiego.|en:Trobriand Islands|-8.6000|151.0500
-A|-||Mount Hagen|Mount Hagen|miasto|Doroczny festiwal plemion górskich.|en:Mount Hagen|-5.8600|144.2300
+A|-||Rzeka Sepik|Ambunti|natura|Wioski z domami duchów nad wielką rzeką.|pl:Sepik|-4.2200|142.8300
+A|-||Szlak Kokoda|Kokoda|gory|Trudny trekking śladami walk z 1942 roku.|pl:Szlak Kokoda|-8.8800|147.7400
+A|-||Rabaul|Rabaul|natura|Wulkan Tavurvur i miasto zasypane popiołem.|pl:Rabaul|-4.2000|152.1833
+A|-||Wyspy Trobriandzkie|Losuia|plaza|Wyspy opisane przez Bronisława Malinowskiego.|pl:Wyspy Trobrianda|-8.6000|151.0500
+A|-||Mount Hagen|Mount Hagen|miasto|Doroczny festiwal plemion górskich.|pl:Mount Hagen|-5.8600|144.2300

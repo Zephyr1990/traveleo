@@ -1,7 +1,7 @@
 # Antigua i Barbuda. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Nelson's Dockyard|English Harbour|zabytek|Georgiańska stocznia Royal Navy z listy UNESCO.|en:Nelson's Dockyard|17.0070|-61.7630
-A|-||Shirley Heights|English Harbour|gory|Punkt widokowy i niedzielne grille z muzyką.|en:Shirley Heights|17.0030|-61.7500
-A|-||Barbuda|Codrington|plaza|Różowe plaże i kolonia fregat.|en:Barbuda|17.6266|-61.7713
+A|-||Nelson's Dockyard|English Harbour|zabytek|Georgiańska stocznia Royal Navy z listy UNESCO.|pl:Nelson’s Dockyard|17.0070|-61.7630
+A|-||Shirley Heights|English Harbour|gory|Punkt widokowy i niedzielne grille z muzyką.|en:Shirley Heights, Antigua and Barbuda|17.0030|-61.7500
+A|-||Barbuda|Codrington|plaza|Różowe plaże i kolonia fregat.|pl:Barbuda|17.6266|-61.7713
 A|-||Dickenson Bay|St. John's|plaza|Spokojna plaża z hotelami.|en:Dickenson Bay|17.1500|-61.8450
-A|-||St. John's|St. John's|miasto|Kolorowa stolica z katedrą na wzgórzu.|en:St. John's, Antigua and Barbuda|17.1210|-61.8450
+A|-||St. John's|St. John's|miasto|Kolorowa stolica z katedrą na wzgórzu.|pl:Saint John’s|17.1210|-61.8450

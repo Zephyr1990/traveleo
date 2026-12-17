@@ -1,6 +1,6 @@
 # Grenada. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Grand Anse|St. George's|plaza|Trzy kilometry białego piasku.|en:Grand Anse Beach|12.0200|-61.7600
-A|-||St. George's|St. George's|miasto|Kolorowy port w kształcie podkowy.|en:St. George's, Grenada|12.0561|-61.7486
+A|-||Grand Anse|St. George's|plaza|Trzy kilometry białego piasku.|pl:Saint George (Grenada)|12.0200|-61.7600
+A|-||St. George's|St. George's|miasto|Kolorowy port w kształcie podkowy.|pl:Saint George’s|12.0561|-61.7486
 A|-||Podwodny Park Rzeźb|Molinere|natura|Rzeźby zatopione w zatoce.|en:Molinere Underwater Sculpture Park|12.0850|-61.7600
-A|-||Grand Etang|Grand Etang|natura|Jezioro w kraterze i las deszczowy.|en:Grand Etang Lake|12.0950|-61.6950
+A|-||Grand Etang|Grand Etang|natura|Jezioro w kraterze i las deszczowy.|en:Grand Etang and Annandale Forest Reserves|12.0950|-61.6950

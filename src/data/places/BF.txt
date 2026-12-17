@@ -2,5 +2,5 @@
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Wielki Meczet w Bobo-Dioulasso|Bobo-Dioulasso|zabytek|Gliniany meczet z XIX wieku.|pl:Wielki Meczet w Bobo-Dioulasso|11.1817|-4.2942
 A|-||Ruiny Loropéni|Loropéni|zabytek|Kamienne mury z listy UNESCO.|en:Ruins of Loropéni|10.3000|-3.5500
-A|-||Szczyty Sindou|Sindou|natura|Skalne iglice z piaskowca.|en:Sindou|10.6670|-5.1670
+A|-||Szczyty Sindou|Sindou|natura|Skalne iglice z piaskowca.|pl:Sindou|10.6670|-5.1670
 A|-||Tiébélé|Tiébélé|zabytek|Malowane domy ludu Kassena.|en:Tiébélé|11.0960|-0.9640
