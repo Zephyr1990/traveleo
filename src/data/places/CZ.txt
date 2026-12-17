@@ -1,24 +1,24 @@
 # Czechy. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|praga|*|Most Karola|Praga|zabytek|Gotycki most z rzeźbami świętych nad Wełtawą.|en:Charles Bridge|50.0865|14.4114
-A|praga|*|Zamek na Hradczanach|Praga|zabytek|Największy zamek świata z katedrą św. Wita.|en:Prague Castle|50.0911|14.4016
-A|praga||Orloj|Praga|zabytek|Średniowieczny zegar astronomiczny na Rynku Staromiejskim.|en:Prague astronomical clock|50.0870|14.4208
-A|praga||Kaplica Czaszek|Kutná Hora|zabytek|Kostnica w Sedlcu ozdobiona kośćmi tysięcy ludzi.|en:Sedlec Ossuary|49.9620|15.2885
-A|praga||Zamek Karlštejn|Karlštejn|zabytek|Zamek Karola IV, w którym przechowywano klejnoty koronne.|en:Karlštejn|49.9394|14.1882
-A|zachod|*|Karlowe Wary|Karlowe Wary|miasto|Kolumnady z gorącymi źródłami i gejzer Vřídlo.|en:Karlovy Vary|50.2310|12.8710
-A|zachod||Mariańskie Łaźnie|Mariánské Lázně|miasto|Eleganckie uzdrowisko w parku ze śpiewającą fontanną.|en:Mariánské Lázně|49.9646|12.7012
-A|zachod||Brama Pravčicka|Hřensko|natura|Największy skalny most Europy w Czeskiej Szwajcarii.|en:Pravčická brána|50.8840|14.2820
-A|zachod||Browar Pilsner Urquell|Pilzno|muzeum|Kolebka piwa typu pils, zwiedzanie piwnic.|en:Pilsner Urquell|49.7470|13.3860
-A|poludnie|*|Czeski Krumlow|Český Krumlov|miasto|Bajkowe miasteczko w zakolu Wełtawy z zamkiem.|en:Český Krumlov|48.8127|14.3175
-A|poludnie||Zamek Hluboká|Hluboká nad Vltavou|zabytek|Biały neogotycki zamek wzorowany na Windsorze.|en:Hluboká Castle|49.0518|14.4420
-A|poludnie||Telč|Telč|miasto|Rynek z renesansowymi kamienicami z podcieniami.|en:Telč|49.1842|15.4528
-A|poludnie||Szumawa|Szumawa|natura|Leśne góry, torfowiska i jezioro Lipno.|en:Šumava National Park|48.9800|13.5000
-A|polnoc||Skalne Miasto Adršpach|Adršpach|natura|Labirynt piaskowcowych wież i wąwozów.|en:Adršpach-Teplice Rocks|50.6150|16.1170
-A|polnoc||Czeski Raj|Turnov|natura|Skalne miasta i zamki na szczytach skał.|en:Bohemian Paradise|50.5500|15.1800
-A|polnoc||Ještěd|Liberec|gory|Futurystyczna wieża z hotelem na szczycie góry.|en:Ještěd Tower|50.7325|14.9846
-A|polnoc||Karkonosze|Szpindlerowy Młyn|gory|Szlaki grzbietowe latem i narty zimą.|en:Krkonoše National Park|50.7000|15.6000
+A|praga|*|Most Karola|Praga|zabytek|Gotycki most z rzeźbami świętych nad Wełtawą.|pl:Most Karola w Pradze|50.0865|14.4114
+A|praga|*|Zamek na Hradczanach|Praga|zabytek|Największy zamek świata z katedrą św. Wita.|pl:Zamek Praski|50.0911|14.4016
+A|praga||Orloj|Praga|zabytek|Średniowieczny zegar astronomiczny na Rynku Staromiejskim.|pl:Praski zegar astronomiczny|50.0870|14.4208
+A|praga||Kaplica Czaszek|Kutná Hora|zabytek|Kostnica w Sedlcu ozdobiona kośćmi tysięcy ludzi.|pl:Kościół cmentarny Wszystkich Świętych|49.9620|15.2885
+A|praga||Zamek Karlštejn|Karlštejn|zabytek|Zamek Karola IV, w którym przechowywano klejnoty koronne.|pl:Karlsztejn (zamek)|49.9394|14.1882
+A|zachod|*|Karlowe Wary|Karlowe Wary|miasto|Kolumnady z gorącymi źródłami i gejzer Vřídlo.|pl:Karlowe Wary|50.2310|12.8710
+A|zachod||Mariańskie Łaźnie|Mariánské Lázně|miasto|Eleganckie uzdrowisko w parku ze śpiewającą fontanną.|pl:Mariańskie Łaźnie|49.9646|12.7012
+A|zachod||Brama Pravčicka|Hřensko|natura|Największy skalny most Europy w Czeskiej Szwajcarii.|pl:Brama Pravčicka|50.8840|14.2820
+A|zachod||Browar Pilsner Urquell|Pilzno|muzeum|Kolebka piwa typu pils, zwiedzanie piwnic.|pl:Pilsner Urquell|49.7470|13.3860
+A|poludnie|*|Czeski Krumlow|Český Krumlov|miasto|Bajkowe miasteczko w zakolu Wełtawy z zamkiem.|pl:Český Krumlov|48.8127|14.3175
+A|poludnie||Zamek Hluboká|Hluboká nad Vltavou|zabytek|Biały neogotycki zamek wzorowany na Windsorze.|pl:Zamek Hluboká|49.0518|14.4420
+A|poludnie||Telč|Telč|miasto|Rynek z renesansowymi kamienicami z podcieniami.|pl:Telcz|49.1842|15.4528
+A|poludnie||Szumawa|Szumawa|natura|Leśne góry, torfowiska i jezioro Lipno.|pl:Park Narodowy Szumawa|48.9800|13.5000
+A|polnoc||Skalne Miasto Adršpach|Adršpach|natura|Labirynt piaskowcowych wież i wąwozów.|pl:Adršpašskoteplické skály|50.6150|16.1170
+A|polnoc||Czeski Raj|Turnov|natura|Skalne miasta i zamki na szczytach skał.|pl:Czeski Raj|50.5500|15.1800
+A|polnoc||Ještěd|Liberec|gory|Futurystyczna wieża z hotelem na szczycie góry.|pl:Hotel i nadajnik telewizyjny na górze Ještěd|50.7325|14.9846
+A|polnoc||Karkonosze|Szpindlerowy Młyn|gory|Szlaki grzbietowe latem i narty zimą.|pl:Karkonoski Park Narodowy (Czechy)|50.7000|15.6000
 A|morawy|*|Zamek w Lednicach|Lednice|zabytek|Neogotycki pałac wśród parków i winnic Lednic i Valtic.|en:Lednice Castle|48.8015|16.8053
-A|morawy||Kolumna Trójcy Świętej|Ołomuniec|zabytek|Barokowa kolumna wpisana na listę UNESCO.|en:Holy Trinity Column in Olomouc|49.5939|17.2509
-A|morawy||Przepaść Macocha|Morawski Kras|natura|Jaskinie Punkevní z rejsem łodzią i 138-metrowa przepaść.|en:Macocha Gorge|49.3730|16.7290
-A|morawy||Ogrody w Kroměříži|Kroměříž|zabytek|Pałac arcybiskupi i barokowe ogrody.|en:Gardens and Castle at Kroměříž|49.3000|17.3930
-A|morawy||Willa Tugendhat|Brno|zabytek|Modernistyczna willa Miesa van der Rohe.|en:Villa Tugendhat|49.2072|16.6160
+A|morawy||Kolumna Trójcy Świętej|Ołomuniec|zabytek|Barokowa kolumna wpisana na listę UNESCO.|pl:Kolumna Trójcy Świętej w Ołomuńcu|49.5939|17.2509
+A|morawy||Przepaść Macocha|Morawski Kras|natura|Jaskinie Punkevní z rejsem łodzią i 138-metrowa przepaść.|pl:Macocha (przepaść)|49.3730|16.7290
+A|morawy||Ogrody w Kroměříži|Kroměříž|zabytek|Pałac arcybiskupi i barokowe ogrody.|pl:Pałac Arcybiskupi w Kromieryżu|49.3000|17.3930
+A|morawy||Willa Tugendhat|Brno|zabytek|Modernistyczna willa Miesa van der Rohe.|pl:Willa Tugendhatów|49.2072|16.6160

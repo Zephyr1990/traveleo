@@ -1,12 +1,12 @@
 # Macedonia Północna. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|ochryda|*|Cerkiew św. Jana Kaneo|Ochryda|zabytek|Cerkiewka na skale nad Jeziorem Ochrydzkim.|en:Church of St. John at Kaneo|41.1110|20.7880
-A|ochryda|*|Jezioro Ochrydzkie|Ochryda|natura|Jedno z najstarszych jezior świata o krystalicznej wodzie.|en:Lake Ohrid|41.0000|20.7500
-A|ochryda||Monaster św. Nauma|Ljubaništa|zabytek|Monaster u źródeł Czarnego Drinu z pawiami.|en:Monastery of Saint Naum|40.9140|20.7400
-A|ochryda||Heraklea Lynkestis|Bitola|zabytek|Ruiny antycznego miasta z mozaikami.|en:Heraclea Lyncestis|41.0110|21.3420
-A|ochryda||Park Narodowy Galiczica|Ochryda|gory|Grzbiet między jeziorami Ochrydzkim i Prespa.|en:Galičica National Park|40.9500|20.8300
-A|skopje|*|Kanion Matka|Skopje|natura|Kanion z jeziorem, monasterami i jaskinią Vrelo.|en:Matka Canyon|41.9530|21.2970
-A|skopje||Twierdza Kale|Skopje|zabytek|Twierdza nad Wardarem z widokiem na miasto.|en:Skopje Fortress|42.0000|21.4330
-A|skopje||Stary Bazar w Skopje|Skopje|miasto|Osmański bazar z meczetami i hanami.|en:Old Bazaar, Skopje|42.0010|21.4370
+A|ochryda|*|Cerkiew św. Jana Kaneo|Ochryda|zabytek|Cerkiewka na skale nad Jeziorem Ochrydzkim.|pl:Cerkiew Świętego Jana Teologa w Kaneo|41.1110|20.7880
+A|ochryda|*|Jezioro Ochrydzkie|Ochryda|natura|Jedno z najstarszych jezior świata o krystalicznej wodzie.|pl:Jezioro Ochrydzkie|41.0000|20.7500
+A|ochryda||Monaster św. Nauma|Ljubaništa|zabytek|Monaster u źródeł Czarnego Drinu z pawiami.|pl:Monastyr Świętego Nauma|40.9140|20.7400
+A|ochryda||Heraklea Lynkestis|Bitola|zabytek|Ruiny antycznego miasta z mozaikami.|pl:Heraclea Lyncestis|41.0110|21.3420
+A|ochryda||Park Narodowy Galiczica|Ochryda|gory|Grzbiet między jeziorami Ochrydzkim i Prespa.|pl:Park Narodowy Galiczica|40.9500|20.8300
+A|skopje|*|Kanion Matka|Skopje|natura|Kanion z jeziorem, monasterami i jaskinią Vrelo.|pl:Matka (kanion)|41.9530|21.2970
+A|skopje||Twierdza Kale|Skopje|zabytek|Twierdza nad Wardarem z widokiem na miasto.|pl:Skopsko Kale|42.0000|21.4330
+A|skopje||Stary Bazar w Skopje|Skopje|miasto|Osmański bazar z meczetami i hanami.|pl:Stary Bazar w Skopju|42.0010|21.4370
 A|skopje||Stobi|Gradsko|zabytek|Ruiny antycznego miasta z mozaikami.|en:Stobi|41.5530|21.9750
-A|skopje||Park Narodowy Mavrovo|Mavrovo|natura|Góry, jezioro z zatopionym kościołem i monaster Bigorski.|en:Mavrovo National Park|41.7000|20.7500
+A|skopje||Park Narodowy Mavrovo|Mavrovo|natura|Góry, jezioro z zatopionym kościołem i monaster Bigorski.|pl:Park Narodowy Mawrowo|41.7000|20.7500

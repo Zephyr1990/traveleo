@@ -1,20 +1,20 @@
 # Słowenia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|lublana|*|Zamek w Lublanie|Lublana|zabytek|Zamek nad starówką, kolejka i widok na Alpy.|en:Ljubljana Castle|46.0490|14.5083
-A|lublana||Potrójny Most|Lublana|zabytek|Trzy mosty Plečnika nad Lublanicą.|en:Triple Bridge|46.0511|14.5061
-A|lublana||Velika Planina|Kamnik|gory|Płaskowyż z osadą pasterskich chat.|en:Velika Planina|46.2950|14.6400
+A|lublana||Potrójny Most|Lublana|zabytek|Trzy mosty Plečnika nad Lublanicą.|pl:Potrójny Most|46.0511|14.5061
+A|lublana||Velika Planina|Kamnik|gory|Płaskowyż z osadą pasterskich chat.|pl:Velika Planina|46.2950|14.6400
 A|lublana||Park Tivoli|Lublana|natura|Największy park Lublany z aleją fotografii.|en:Tivoli Park (Ljubljana)|46.0550|14.4950
-A|alpy|*|Jezioro Bled|Bled|natura|Jezioro z kościółkiem na wyspie i zamkiem na skale.|en:Lake Bled|46.3636|14.0938
-A|alpy|*|Jezioro Bohinj|Bohinj|natura|Największe jezioro Słowenii w sercu Parku Triglavskiego.|en:Lake Bohinj|46.2833|13.8667
-A|alpy||Wąwóz Vintgar|Bled|natura|Drewniane kładki nad turkusową Radovną.|en:Vintgar Gorge|46.3940|14.0850
-A|alpy||Przełęcz Vršič|Kranjska Gora|gory|Najwyższa przełęcz drogowa Słowenii, 50 serpentyn.|en:Vršič Pass|46.4330|13.7430
-A|alpy||Rzeka Soča|Bovec|natura|Szmaragdowa rzeka, rafting i kajaki.|en:Soča|46.3350|13.5530
-A|wybrzeze|*|Piran|Piran|miasto|Weneckie miasteczko na cyplu z placem Tartiniego.|en:Piran|45.5283|13.5683
-A|wybrzeze|*|Jaskinia Postojna|Postojna|natura|Kilometry nacieków zwiedzane kolejką.|en:Postojna Cave|45.7826|14.2036
-A|wybrzeze||Zamek Predjama|Predjama|zabytek|Zamek wbudowany w wejście do jaskini.|en:Predjama Castle|45.8156|14.1270
-A|wybrzeze||Jaskinie Škocjan|Divača|natura|Podziemny kanion rzeki Reki, wpisany na listę UNESCO.|en:Škocjan Caves|45.6637|13.9893
-A|wybrzeze||Stadnina Lipica|Lipica|zabytek|Kolebka białych koni lipicańskich.|en:Lipica Stud Farm|45.6680|13.8820
-A|wschod||Maribor|Maribor|miasto|Miasto nad Drawą z najstarszą winoroślą świata.|en:Maribor|46.5547|15.6459
-A|wschod||Zamek w Ptuju|Ptuj|zabytek|Najstarsze miasto Słowenii i zamek nad Drawą.|en:Ptuj Castle|46.4210|15.8690
-A|wschod||Dolina Logarska|Solčava|gory|Lodowcowa dolina z wodospadem Rinka.|en:Logar Valley|46.3800|14.6300
-A|wschod||Rogaška Slatina|Rogaška Slatina|miasto|Uzdrowisko z wodą mineralną i hutami kryształu.|en:Rogaška Slatina|46.2380|15.6390
+A|alpy|*|Jezioro Bled|Bled|natura|Jezioro z kościółkiem na wyspie i zamkiem na skale.|pl:Jezioro Bledzkie|46.3636|14.0938
+A|alpy|*|Jezioro Bohinj|Bohinj|natura|Największe jezioro Słowenii w sercu Parku Triglavskiego.|pl:Bohinjsko|46.2833|13.8667
+A|alpy||Wąwóz Vintgar|Bled|natura|Drewniane kładki nad turkusową Radovną.|pl:Wąwóz Vintgar|46.3940|14.0850
+A|alpy||Przełęcz Vršič|Kranjska Gora|gory|Najwyższa przełęcz drogowa Słowenii, 50 serpentyn.|pl:Vršič|46.4330|13.7430
+A|alpy||Rzeka Soča|Bovec|natura|Szmaragdowa rzeka, rafting i kajaki.|pl:Socza|46.3350|13.5530
+A|wybrzeze|*|Piran|Piran|miasto|Weneckie miasteczko na cyplu z placem Tartiniego.|pl:Piran (miasto)|45.5283|13.5683
+A|wybrzeze|*|Jaskinia Postojna|Postojna|natura|Kilometry nacieków zwiedzane kolejką.|pl:Postojna (jaskinia)|45.7826|14.2036
+A|wybrzeze||Zamek Predjama|Predjama|zabytek|Zamek wbudowany w wejście do jaskini.|pl:Predjamski Grad|45.8156|14.1270
+A|wybrzeze||Jaskinie Škocjan|Divača|natura|Podziemny kanion rzeki Reki, wpisany na listę UNESCO.|pl:Jaskinie Szkocjańskie|45.6637|13.9893
+A|wybrzeze||Stadnina Lipica|Lipica|zabytek|Kolebka białych koni lipicańskich.|pl:Lipica (gmina Sežana)|45.6680|13.8820
+A|wschod||Maribor|Maribor|miasto|Miasto nad Drawą z najstarszą winoroślą świata.|pl:Maribor|46.5547|15.6459
+A|wschod||Zamek w Ptuju|Ptuj|zabytek|Najstarsze miasto Słowenii i zamek nad Drawą.|pl:Zamek w Ptuju|46.4210|15.8690
+A|wschod||Dolina Logarska|Solčava|gory|Lodowcowa dolina z wodospadem Rinka.|pl:Dolina Logarska|46.3800|14.6300
+A|wschod||Rogaška Slatina|Rogaška Slatina|miasto|Uzdrowisko z wodą mineralną i hutami kryształu.|pl:Rogaška Slatina|46.2380|15.6390

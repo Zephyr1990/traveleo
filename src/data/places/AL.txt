@@ -1,15 +1,15 @@
 # Albania. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|riwiera|*|Butrint|Saranda|zabytek|Ruiny greckie, rzymskie i weneckie nad laguną.|en:Butrint|39.7460|20.0200
-A|riwiera|*|Ksamil|Ksamil|plaza|Turkusowe zatoczki z wysepkami naprzeciw Korfu.|en:Ksamil|39.7660|19.9990
-A|riwiera|*|Gjirokastra|Gjirokastra|miasto|Kamienne miasto z ogromnym zamkiem.|en:Gjirokastër|40.0758|20.1389
-A|riwiera||Błękitne Oko|Muzinë|natura|Krasowe źródło o intensywnie niebieskiej wodzie.|en:Blue Eye (Albania)|39.9240|20.1920
+A|riwiera|*|Butrint|Saranda|zabytek|Ruiny greckie, rzymskie i weneckie nad laguną.|pl:Butrint|39.7460|20.0200
+A|riwiera|*|Ksamil|Ksamil|plaza|Turkusowe zatoczki z wysepkami naprzeciw Korfu.|pl:Ksamil|39.7660|19.9990
+A|riwiera|*|Gjirokastra|Gjirokastra|miasto|Kamienne miasto z ogromnym zamkiem.|pl:Gjirokastër|40.0758|20.1389
+A|riwiera||Błękitne Oko|Muzinë|natura|Krasowe źródło o intensywnie niebieskiej wodzie.|en:Blue Eye, Albania|39.9240|20.1920
 A|riwiera||Dhërmi|Dhërmi|plaza|Plaża pod przełęczą Llogara i biała wioska na zboczu.|en:Dhërmi|40.1530|19.6380
-A|tirana||Plac Skanderbega|Tirana|miasto|Główny plac stolicy z meczetem Et'hem Beja.|en:Skanderbeg Square|41.3275|19.8187
-A|tirana||Zamek w Krui|Kruja|zabytek|Twierdza Skanderbega i stary bazar.|en:Krujë Castle|41.5090|19.7930
-A|tirana|*|Theth|Theth|gory|Wioska w Alpach Albańskich, start szlaku do Valbony.|en:Theth|42.3950|19.7750
+A|tirana||Plac Skanderbega|Tirana|miasto|Główny plac stolicy z meczetem Et'hem Beja.|pl:Plac Skanderbega w Tiranie|41.3275|19.8187
+A|tirana||Zamek w Krui|Kruja|zabytek|Twierdza Skanderbega i stary bazar.|pl:Zamek w Krui|41.5090|19.7930
+A|tirana|*|Theth|Theth|gory|Wioska w Alpach Albańskich, start szlaku do Valbony.|pl:Theth|42.3950|19.7750
 A|tirana||Jezioro Koman|Koman|natura|Rejs promem przez fiord wśród gór.|en:Lake Koman|42.1000|19.8200
-A|tirana||Twierdza Rozafa|Szkodra|zabytek|Zamek na wzgórzu nad Jeziorem Szkoderskim.|en:Rozafa Castle|42.0470|19.4940
-A|srodek|*|Berat|Berat|miasto|Miasto tysiąca okien z twierdzą na wzgórzu.|en:Berat|40.7058|19.9522
-A|srodek||Korcza|Korcza|miasto|Bulwary, katedra i bazar w górach na wschodzie.|en:Korçë|40.6186|20.7808
+A|tirana||Twierdza Rozafa|Szkodra|zabytek|Zamek na wzgórzu nad Jeziorem Szkoderskim.|pl:Zamek Rozafy|42.0470|19.4940
+A|srodek|*|Berat|Berat|miasto|Miasto tysiąca okien z twierdzą na wzgórzu.|pl:Berat|40.7058|19.9522
+A|srodek||Korcza|Korcza|miasto|Bulwary, katedra i bazar w górach na wschodzie.|pl:Korcza|40.6186|20.7808
 A|srodek||Kanion Osum|Çorovodë|natura|Kanion z raftingiem wiosną.|en:Osum Canyon|40.5530|20.1800

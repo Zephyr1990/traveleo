@@ -1,17 +1,17 @@
 # Estonia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|tallinn|*|Stare Miasto w Tallinnie|Tallinn|zabytek|Średniowieczne mury, baszty i ratusz w jednej z najlepiej zachowanych starówek Europy.|en:Tallinn Old Town|59.4370|24.7450
-A|tallinn||Pałac Kadriorg|Tallinn|zabytek|Barokowy pałac Piotra Wielkiego z parkiem nad morzem.|en:Kadriorg Palace|59.4380|24.7910
-A|tallinn|*|Park Narodowy Lahemaa|Palmse|natura|Dwory, lasy, głazy narzutowe i rybackie wioski.|en:Lahemaa National Park|59.5000|25.8000
-A|tallinn||Twierdza w Narwie|Narwa|zabytek|Zamek Hermana naprzeciw rosyjskiej twierdzy Iwangorod.|en:Narva Castle|59.3760|28.1990
-A|tallinn||Port hydroplanów|Tallinn|muzeum|Muzeum morskie z łodzią podwodną w hangarach z betonu.|en:Seaplane Harbour|59.4510|24.7390
-A|zachod|*|Zamek w Kuressaare|Kuressaare|zabytek|Najlepiej zachowany średniowieczny zamek krajów bałtyckich.|en:Kuressaare Castle|58.2470|22.4790
-A|zachod||Parnawa|Parnawa|plaza|Letnia stolica Estonii z szeroką plażą.|en:Pärnu|58.3859|24.4971
-A|zachod||Zamek w Haapsalu|Haapsalu|zabytek|Ruiny zamku biskupiego w nadmorskim kurorcie.|en:Haapsalu Castle|58.9470|23.5370
-A|zachod||Park Narodowy Soomaa|Soomaa|natura|Torfowiska i wiosenna piąta pora roku z powodzią.|en:Soomaa National Park|58.4300|25.0300
-A|zachod||Krater Kaali|Sarema|natura|Krater po meteorycie sprzed kilku tysięcy lat.|en:Kaali crater|58.3730|22.6690
-A|poludnie|*|Tartu|Tartu|miasto|Uniwersyteckie miasto z pochylonym domem i ruinami katedry.|en:Tartu|58.3780|26.7290
-A|poludnie||Estońskie Muzeum Narodowe|Tartu|muzeum|Nowoczesne muzeum na pasie dawnego lotniska.|en:Estonian National Museum|58.3960|26.7470
-A|poludnie||Otepää|Otepää|natura|Zimowa stolica Estonii wśród jezior i wzgórz.|en:Otepää|58.0580|26.4950
+A|tallinn|*|Stare Miasto w Tallinnie|Tallinn|zabytek|Średniowieczne mury, baszty i ratusz w jednej z najlepiej zachowanych starówek Europy.|pl:Stare Miasto w Tallinnie|59.4370|24.7450
+A|tallinn||Pałac Kadriorg|Tallinn|zabytek|Barokowy pałac Piotra Wielkiego z parkiem nad morzem.|pl:Pałac Kadriorg|59.4380|24.7910
+A|tallinn|*|Park Narodowy Lahemaa|Palmse|natura|Dwory, lasy, głazy narzutowe i rybackie wioski.|pl:Park Narodowy Lahemaa|59.5000|25.8000
+A|tallinn||Twierdza w Narwie|Narwa|zabytek|Zamek Hermana naprzeciw rosyjskiej twierdzy Iwangorod.|pl:Zamek Hermana|59.3760|28.1990
+A|tallinn||Port hydroplanów|Tallinn|muzeum|Muzeum morskie z łodzią podwodną w hangarach z betonu.|pl:Lennusadam|59.4510|24.7390
+A|zachod|*|Zamek w Kuressaare|Kuressaare|zabytek|Najlepiej zachowany średniowieczny zamek krajów bałtyckich.|pl:Zamek Kuressaare|58.2470|22.4790
+A|zachod||Parnawa|Parnawa|plaza|Letnia stolica Estonii z szeroką plażą.|pl:Parnawa|58.3859|24.4971
+A|zachod||Zamek w Haapsalu|Haapsalu|zabytek|Ruiny zamku biskupiego w nadmorskim kurorcie.|pl:Zamek w Haapsalu|58.9470|23.5370
+A|zachod||Park Narodowy Soomaa|Soomaa|natura|Torfowiska i wiosenna piąta pora roku z powodzią.|pl:Park Narodowy Soomaa|58.4300|25.0300
+A|zachod||Krater Kaali|Sarema|natura|Krater po meteorycie sprzed kilku tysięcy lat.|pl:Kaali kraater|58.3730|22.6690
+A|poludnie|*|Tartu|Tartu|miasto|Uniwersyteckie miasto z pochylonym domem i ruinami katedry.|pl:Tartu|58.3780|26.7290
+A|poludnie||Estońskie Muzeum Narodowe|Tartu|muzeum|Nowoczesne muzeum na pasie dawnego lotniska.|pl:Estońskie Muzeum Narodowe|58.3960|26.7470
+A|poludnie||Otepää|Otepää|natura|Zimowa stolica Estonii wśród jezior i wzgórz.|pl:Otepää|58.0580|26.4950
 A|poludnie||Zamek w Viljandi|Viljandi|zabytek|Ruiny zamku krzyżackiego nad jeziorem.|en:Viljandi Castle|58.3630|25.5960
-A|poludnie||Suur Munamägi|Haanja|gory|Najwyższy szczyt krajów bałtyckich z wieżą widokową.|en:Suur Munamägi|57.7140|27.0590
+A|poludnie||Suur Munamägi|Haanja|gory|Najwyższy szczyt krajów bałtyckich z wieżą widokową.|pl:Suur Munamägi|57.7140|27.0590

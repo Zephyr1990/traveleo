@@ -1,25 +1,25 @@
 # Rumunia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|siedmiogrod|*|Zamek Bran|Bran|zabytek|Zamek na skale kojarzony z legendą Drakuli.|en:Bran Castle|45.5149|25.3672
-A|siedmiogrod|*|Zamek Peleș|Sinaia|zabytek|Neorenesansowa rezydencja królów Rumunii w Karpatach.|en:Peleș Castle|45.3599|25.5427
-A|siedmiogrod|*|Sighișoara|Sighișoara|zabytek|Średniowieczne miasto z wieżą zegarową i domem Włada Palownika.|en:Historic Centre of Sighișoara|46.2197|24.7920
-A|siedmiogrod||Braszów|Braszów|miasto|Saskie miasto z Czarnym Kościołem pod górą Tâmpa.|en:Brașov|45.6427|25.5887
-A|siedmiogrod||Trasa Transfogaraska|Bâlea Lac|gory|Widowiskowa droga przez Góry Fogaraskie.|en:Transfăgărășan|45.6030|24.6170
-A|bukareszt|*|Pałac Parlamentu|Bukareszt|zabytek|Jeden z największych budynków świata, pomnik epoki Ceaușescu.|en:Palace of the Parliament|44.4275|26.0875
-A|bukareszt||Stare Miasto|Bukareszt|miasto|Uliczki Lipscani z kawiarniami i karczmą Caru' cu Bere.|en:Lipscani|44.4310|26.1010
-A|bukareszt||Katedra w Curtea de Argeș|Curtea de Argeș|zabytek|Bogato zdobiona cerkiew, nekropolia królów Rumunii.|en:Curtea de Argeș Cathedral|45.1503|24.6760
-A|bukareszt||Monaster Horezu|Horezu|zabytek|Klasztor w stylu brynkowiańskim, wpisany na listę UNESCO.|en:Horezu Monastery|45.1650|24.0110
-A|bukareszt||Twierdza Poenari|Arefu|zabytek|Ruiny prawdziwego zamku Włada Palownika, 1480 schodów.|en:Poenari Castle|45.3530|24.6350
-A|polnoc|*|Wesoły Cmentarz|Săpânța|zabytek|Kolorowe nagrobki z wierszami o zmarłych.|en:Merry Cemetery|47.9706|23.6950
-A|polnoc||Monaster Voroneț|Voroneț|zabytek|Malowana cerkiew z niebieskim Sądem Ostatecznym.|en:Voroneț Monastery|47.5172|25.8636
-A|polnoc||Drewniane cerkwie Maramureșu|Bârsana|zabytek|Smukłe drewniane cerkwie z wysokimi wieżami.|en:Wooden Churches of Maramureș|47.7900|24.0600
-A|polnoc||Wąwóz Bicaz|Bicaz|natura|Pionowe ściany wąwozu i Jezioro Czerwone obok.|en:Bicaz Gorge|46.8130|25.8270
-A|polnoc||Pałac Kultury w Jassach|Jassy|zabytek|Neogotycki pałac z muzeami w dawnej stolicy Mołdawii.|en:Palace of Culture (Iași)|47.1570|27.5870
-A|morze||Delta Dunaju|Tulcza|natura|Rejsy wśród trzcin, pelikany i setki gatunków ptaków.|en:Danube Delta|45.1000|29.2000
-A|morze||Kasyno w Konstancy|Konstanca|zabytek|Secesyjne kasyno nad morzem, symbol miasta.|en:Constanța Casino|44.1700|28.6620
-A|morze||Mamaia|Mamaia|plaza|Najpopularniejszy kurort na piaszczystej mierzei.|en:Mamaia|44.2500|28.6200
-A|morze||Histria|Istria|zabytek|Ruiny najstarszego greckiego miasta w Rumunii.|en:Histria (ancient city)|44.5470|28.7740
-A|banat||Oradea|Oradea|miasto|Secesyjne kamienice i twierdza nad Crișul Repede.|en:Oradea|47.0570|21.9290
-A|banat||Timișoara|Timișoara|miasto|Barokowe place i secesja w mieście, gdzie zaczęła się rewolucja 1989.|en:Timișoara|45.7537|21.2257
+A|siedmiogrod|*|Zamek Bran|Bran|zabytek|Zamek na skale kojarzony z legendą Drakuli.|pl:Zamek w Branie|45.5149|25.3672
+A|siedmiogrod|*|Zamek Peleș|Sinaia|zabytek|Neorenesansowa rezydencja królów Rumunii w Karpatach.|pl:Pałac Peleș|45.3599|25.5427
+A|siedmiogrod|*|Sighișoara|Sighișoara|zabytek|Średniowieczne miasto z wieżą zegarową i domem Włada Palownika.|pl:Stare miasto Sighișoary|46.2197|24.7920
+A|siedmiogrod||Braszów|Braszów|miasto|Saskie miasto z Czarnym Kościołem pod górą Tâmpa.|pl:Braszów|45.6427|25.5887
+A|siedmiogrod||Trasa Transfogaraska|Bâlea Lac|gory|Widowiskowa droga przez Góry Fogaraskie.|pl:Droga Transfogaraska|45.6030|24.6170
+A|bukareszt|*|Pałac Parlamentu|Bukareszt|zabytek|Jeden z największych budynków świata, pomnik epoki Ceaușescu.|pl:Pałac Parlamentu|44.4275|26.0875
+A|bukareszt||Stare Miasto|Bukareszt|miasto|Uliczki Lipscani z kawiarniami i karczmą Caru' cu Bere.|pl:Lipscani|44.4310|26.1010
+A|bukareszt||Katedra w Curtea de Argeș|Curtea de Argeș|zabytek|Bogato zdobiona cerkiew, nekropolia królów Rumunii.|pl:Cerkiew Zaśnięcia Matki Bożej w Curtea de Argeș|45.1503|24.6760
+A|bukareszt||Monaster Horezu|Horezu|zabytek|Klasztor w stylu brynkowiańskim, wpisany na listę UNESCO.|pl:Monastyr w Horezu|45.1650|24.0110
+A|bukareszt||Twierdza Poenari|Arefu|zabytek|Ruiny prawdziwego zamku Włada Palownika, 1480 schodów.|pl:Zamek Poenari|45.3530|24.6350
+A|polnoc|*|Wesoły Cmentarz|Săpânța|zabytek|Kolorowe nagrobki z wierszami o zmarłych.|pl:Wesoły Cmentarz|47.9706|23.6950
+A|polnoc||Monaster Voroneț|Voroneț|zabytek|Malowana cerkiew z niebieskim Sądem Ostatecznym.|pl:Monastyr Voroneț|47.5172|25.8636
+A|polnoc||Drewniane cerkwie Maramureșu|Bârsana|zabytek|Smukłe drewniane cerkwie z wysokimi wieżami.|pl:Drewniane cerkwie Marmaroszu|47.7900|24.0600
+A|polnoc||Wąwóz Bicaz|Bicaz|natura|Pionowe ściany wąwozu i Jezioro Czerwone obok.|pl:Przełom Bicaz|46.8130|25.8270
+A|polnoc||Pałac Kultury w Jassach|Jassy|zabytek|Neogotycki pałac z muzeami w dawnej stolicy Mołdawii.|pl:Pałac Kultury w Jassach|47.1570|27.5870
+A|morze||Delta Dunaju|Tulcza|natura|Rejsy wśród trzcin, pelikany i setki gatunków ptaków.|pl:Delta Dunaju|45.1000|29.2000
+A|morze||Kasyno w Konstancy|Konstanca|zabytek|Secesyjne kasyno nad morzem, symbol miasta.|pl:Kasyno w Konstancy|44.1700|28.6620
+A|morze||Mamaia|Mamaia|plaza|Najpopularniejszy kurort na piaszczystej mierzei.|pl:Mamaja|44.2500|28.6200
+A|morze||Histria|Istria|zabytek|Ruiny najstarszego greckiego miasta w Rumunii.|pl:Histria|44.5470|28.7740
+A|banat||Oradea|Oradea|miasto|Secesyjne kamienice i twierdza nad Crișul Repede.|pl:Oradea|47.0570|21.9290
+A|banat||Timișoara|Timișoara|miasto|Barokowe place i secesja w mieście, gdzie zaczęła się rewolucja 1989.|pl:Timișoara|45.7537|21.2257
 A|banat||Wodospad Bigăr|Bozovici|natura|Wodospad spływający po omszałej skale.|en:Bigăr Waterfall|44.9970|21.9220
-A|banat||Băile Herculane|Băile Herculane|miasto|Uzdrowisko z czasów rzymskich w dolinie Cerny.|en:Băile Herculane|44.8800|22.4130
+A|banat||Băile Herculane|Băile Herculane|miasto|Uzdrowisko z czasów rzymskich w dolinie Cerny.|pl:Băile Herculane|44.8800|22.4130

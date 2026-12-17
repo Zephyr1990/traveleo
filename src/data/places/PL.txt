@@ -12,7 +12,7 @@ A|warszawa||Muzeum Powstania Warszawskiego|Warszawa|muzeum|Poruszająca opowieś
 A|warszawa||Ulica Piotrkowska|Łódź|miasto|Najdłuższy deptak Polski wśród fabrykanckich kamienic.|pl:Ulica Piotrkowska w Łodzi|51.7650|19.4570
 A|pomorze||Długi Targ|Gdańsk|miasto|Serce Gdańska z Fontanną Neptuna i Dworem Artusa.|pl:Długi Targ w Gdańsku|54.3486|18.6537
 A|pomorze|*|Zamek w Malborku|Malbork|zabytek|Największy ceglany zamek świata, siedziba Krzyżaków.|pl:Zamek w Malborku|54.0398|19.0275
-A|pomorze||Toruń|Toruń|zabytek|Gotyckie Stare Miasto, dom Kopernika i pierniki.|pl:Zespół Staromiejski w Toruniu|53.0100|18.6060
+A|pomorze||Toruń|Toruń|zabytek|Gotyckie Stare Miasto, dom Kopernika i pierniki.|pl:Toruń|53.0100|18.6060
 A|pomorze||Molo w Sopocie|Sopot|plaza|Najdłuższe drewniane molo w Europie.|pl:Molo w Sopocie|54.4470|18.5700
 A|pomorze||Ruchome wydmy w Łebie|Łeba|natura|Wędrujące wydmy Słowińskiego Parku Narodowego.|pl:Słowiński Park Narodowy|54.7280|17.4120
 A|mazury|*|Wielkie Jeziora Mazurskie|Mikołajki|natura|Szlak jezior połączonych kanałami, żeglarstwo i rejsy.|pl:Kraina Wielkich Jezior Mazurskich|53.8000|21.6000
@@ -26,10 +26,10 @@ A|dolny-slask||Góry Stołowe|Kudowa-Zdrój|gory|Skalne labirynty Błędnych Ska
 A|dolny-slask||Śnieżka|Karpacz|gory|Najwyższy szczyt Karkonoszy z widokiem na Czechy.|pl:Śnieżka|50.7360|15.7400
 A|dolny-slask||Kościół Pokoju w Świdnicy|Świdnica|zabytek|Największy drewniany kościół Europy, wpisany na listę UNESCO.|pl:Kościół Pokoju w Świdnicy|50.8470|16.4800
 A|wielkopolska||Stary Rynek w Poznaniu|Poznań|miasto|Renesansowy ratusz i trykające się koziołki w południe.|pl:Stary Rynek w Poznaniu|52.4083|16.9339
-A|wielkopolska||Katedra w Gnieźnie|Gniezno|zabytek|Pierwsza stolica Polski i słynne Drzwi Gnieźnieńskie.|en:Gniezno Cathedral|52.5410|17.5930
+A|wielkopolska||Katedra w Gnieźnie|Gniezno|zabytek|Pierwsza stolica Polski i słynne Drzwi Gnieźnieńskie.|pl:Bazylika Prymasowska Wniebowzięcia Najświętszej Maryi Panny w Gnieźnie|52.5410|17.5930
 A|wielkopolska||Zamek w Kórniku|Kórnik|zabytek|Neogotycki zamek z biblioteką i arboretum.|pl:Zamek w Kórniku|52.2440|17.0880
 A|wielkopolska||Pałac w Rogalinie|Rogalin|zabytek|Rokokowy pałac i najstarsze dęby Polski.|pl:Pałac w Rogalinie|52.2370|16.9380
-A|wschod||Zamość|Zamość|zabytek|Renesansowe miasto idealne z ormiańskimi kamienicami.|pl:Stare Miasto w Zamościu|50.7170|23.2530
+A|wschod||Zamość|Zamość|zabytek|Renesansowe miasto idealne z ormiańskimi kamienicami.|pl:Zamość|50.7170|23.2530
 A|wschod||Kazimierz Dolny|Kazimierz Dolny|miasto|Malownicze miasteczko nad Wisłą i wąwozy lessowe.|pl:Kazimierz Dolny|51.3220|21.9480
 A|wschod||Zamek w Łańcucie|Łańcut|zabytek|Rezydencja magnacka z kolekcją powozów.|pl:Zamek w Łańcucie|50.0680|22.2300
 A|wschod||Bieszczady|Ustrzyki Górne|gory|Połoniny i dzika przyroda na krańcu Polski.|pl:Bieszczadzki Park Narodowy|49.0900|22.6300
