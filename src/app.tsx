@@ -9,6 +9,7 @@ import { CountriesView } from './views/CountriesView';
 import { CountryView } from './views/CountryView';
 import { DetailsView } from './views/DetailsView';
 import { DiscoverView } from './views/DiscoverView';
+import { FlightView } from './views/FlightView';
 import { MapView } from './views/MapView';
 import { PassportView } from './views/PassportView';
 import { RegionView } from './views/RegionView';
@@ -43,6 +44,8 @@ function Screen() {
       return <PassportView />;
     case 'trip':
       return <TripView key={`${r.id}-${r.iso}-${r.region ?? ''}`} id={r.id} iso={r.iso} region={r.region ?? null} />;
+    case 'flight':
+      return <FlightView key={r.id} id={r.id} fresh={r.fresh} />;
     case 'stats':
       return <StatsView />;
     case 'collections':

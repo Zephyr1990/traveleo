@@ -39,7 +39,7 @@ test('a trip added from a region card marks the region as visited', async ({ pag
   await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
   await expect(page.getByRole('button', { name: 'Wyspy Kanaryjskie' })).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
-  await expect(page).toHaveURL(/#\/passport$/);
+  await expect(page).toHaveURL(/#\/flight\/[^/]+\/new$/);
 
   await page.goto('./#/country/ES/region/kanary');
   await expect(page.getByText('✓ BYŁEŚ TU')).toBeVisible();
@@ -107,7 +107,7 @@ test('a region name that the map search does not know still gets a pin in that r
   await expect(page.getByLabel('2 · REGION (WPISZ DOWOLNIE)')).toHaveValue('Azory');
   await expect(page.getByText('pinezka trafi na środek regionu: Azory')).toBeVisible();
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
-  await expect(page).toHaveURL(/#\/passport$/);
+  await expect(page).toHaveURL(/#\/flight\/[^/]+\/new$/);
   const trip = await page.evaluate(
     () =>
       new Promise<{ lat: number | null; lon: number | null }>((resolve) => {

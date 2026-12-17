@@ -2,7 +2,7 @@ import { BackupRow } from '../components/BackupReminder';
 import { Icon } from '../components/Icon';
 import { Stamp } from '../components/Stamp';
 import { TabBar } from '../components/TabBar';
-import { COUNTRIES } from '../lib/countries';
+import { COUNTRIES, country } from '../lib/countries';
 import { plural, TRIP_FORMS, COUNTRY_FORMS } from '../lib/format';
 import { hrefs } from '../lib/router';
 import { tripsByYear } from '../lib/stats';
@@ -57,7 +57,12 @@ export function PassportView() {
           </div>
           <div class="stamps">
             {y.trips.map((t) => (
-              <Stamp key={t.id} trip={t} href={hrefs.trip(t.id)} />
+              <div key={t.id} class="stamp-slot">
+                <Stamp trip={t} href={hrefs.trip(t.id)} />
+                <a class="fly-again" href={hrefs.flight(t.id)} aria-label={`Leć jeszcze raz: ${country(t.iso)?.name ?? t.iso}${t.region ? `, ${t.region}` : ''}`}>
+                  <Icon name="plane" size={16} stroke={2} />
+                </a>
+              </div>
             ))}
           </div>
         </section>

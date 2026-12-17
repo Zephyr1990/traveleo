@@ -2761,3 +2761,405 @@ input[type='date'].input {
   background: var(--ink);
   color: var(--paper);
 }
+
+/* ---------- Globe flight ---------- */
+
+.flight-screen {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 50%, #12304a 0%, var(--ink) 45%, #081520 100%);
+  color: var(--paper);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.flight-screen.landed {
+  background: var(--ink);
+}
+
+.flight-globe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+}
+
+.flight-top,
+.flight-route,
+.flight-bottom,
+.flight-land {
+  z-index: 2;
+}
+
+/* Keeps the text readable when the camera is close and land fills the screen. */
+.flight-screen::before,
+.flight-screen::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.flight-screen::before {
+  top: 0;
+  height: calc(var(--safe-top) + 190px);
+  background: linear-gradient(rgba(14, 34, 51, 0.92) 55%, rgba(14, 34, 51, 0));
+}
+
+.flight-screen::after {
+  bottom: 0;
+  height: calc(var(--safe-bottom) + 200px);
+  background: linear-gradient(rgba(14, 34, 51, 0), rgba(14, 34, 51, 0.92) 45%);
+}
+
+.flight-screen.landed::before {
+  height: calc(var(--safe-top) + 80px);
+  background: linear-gradient(rgba(14, 34, 51, 0.7), rgba(14, 34, 51, 0));
+}
+
+.flight-screen.landed::after {
+  display: none;
+}
+
+.flight-top {
+  position: absolute;
+  left: 20px;
+  right: 16px;
+  top: calc(var(--safe-top) + 12px);
+  min-height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.flight-kicker {
+  font: 600 11px var(--mono);
+  letter-spacing: 2px;
+  color: var(--wish);
+}
+
+.flight-landed {
+  font: 600 11px var(--mono);
+  letter-spacing: 2px;
+  color: var(--ink);
+  background: var(--wish);
+  padding: 4px 8px;
+  border-radius: 4px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flight-skip {
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 22px;
+  border: 1px solid #35546e;
+  background: rgba(14, 34, 51, 0.6);
+  color: var(--paper);
+  font: 600 14px var(--sans);
+  flex: none;
+}
+
+.flight-route {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: calc(var(--safe-top) + 68px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.flight-board {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flight-codes {
+  display: flex;
+  gap: 3px;
+}
+
+.flight-codes span {
+  width: 34px;
+  height: 48px;
+  border-radius: 5px;
+  background: var(--tab) linear-gradient(#050d14, #050d14) no-repeat 0 50% / 100% 1px;
+  border: 1px solid var(--tab-line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 800 34px var(--display);
+  color: var(--paper);
+}
+
+.flight-codes.gold span {
+  color: var(--wish);
+}
+
+.flight-arrow {
+  font: 600 24px var(--sans);
+  color: var(--visited);
+}
+
+.flight-sub {
+  font: 500 12px var(--mono);
+  color: var(--pale);
+  overflow-wrap: anywhere;
+}
+
+.flight-bottom {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: calc(var(--safe-bottom) + 20px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  pointer-events: none;
+}
+
+.flight-meter {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.flight-km {
+  font: 800 40px var(--display);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.flight-km small {
+  font-size: 20px;
+  color: var(--tab-muted);
+}
+
+.flight-status {
+  font: 500 11px var(--mono);
+  letter-spacing: 1.5px;
+  color: var(--tab-muted);
+}
+
+.flight-phases {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.flight-phases div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.flight-phases span {
+  height: 4px;
+  border-radius: 2px;
+}
+
+.flight-phases small {
+  font-size: 11px;
+  color: var(--tab-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flight-phases .on small {
+  color: var(--paper);
+}
+
+.flight-hint {
+  text-align: center;
+  font-size: 13px;
+  color: var(--tab-muted);
+}
+
+.flight-land {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: calc(var(--safe-bottom) + 16px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.flight-stamp {
+  width: min(280px, calc(100% - 52px));
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 253, 248, 0.94);
+  border: 3px solid currentColor;
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 4px rgba(255, 253, 248, 0.94),
+    inset 0 0 0 5.5px currentColor,
+    0 14px 34px rgba(0, 0, 0, 0.45);
+  transform: rotate(-6deg);
+  animation: stamp-drop 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  text-align: center;
+}
+
+.flight-stamp .k,
+.flight-stamp .n {
+  font: 600 11px var(--mono);
+  letter-spacing: 3px;
+}
+
+.flight-stamp .n {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.flight-stamp .c {
+  font: 800 36px var(--display);
+  line-height: 1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.flight-stamp .c.long {
+  font-size: 30px;
+}
+
+.flight-stamp .r {
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.flight-stamp i {
+  align-self: stretch;
+  border-top: 1.5px dashed currentColor;
+  margin: 6px 0 4px;
+}
+
+.flight-stamp .d {
+  font: 600 15px var(--mono);
+  letter-spacing: 2px;
+}
+
+@keyframes stamp-drop {
+  0% {
+    opacity: 0;
+    transform: rotate(-14deg) scale(1.9);
+  }
+  60% {
+    opacity: 1;
+    transform: rotate(-5deg) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-6deg) scale(1);
+  }
+}
+
+.flight-card {
+  align-self: stretch;
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  padding: 16px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: card-up 0.35s 0.25s ease-out both;
+}
+
+@keyframes card-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+.flight-facts,
+.flight-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.flight-facts div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 4px;
+  min-width: 0;
+}
+
+.flight-facts div + div {
+  border-left: 2px dashed var(--line);
+  padding-left: 12px;
+}
+
+.flight-facts span {
+  font: 500 11px var(--mono);
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+
+.flight-facts b {
+  font: 800 28px var(--display);
+  line-height: 1;
+}
+
+.flight-facts small {
+  font-size: 16px;
+  color: var(--muted);
+}
+
+/* Passport: fly to a trip again. */
+.stamp-slot {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.stamp-slot > .stamp {
+  flex: 1;
+}
+
+.fly-again {
+  position: absolute;
+  right: -6px;
+  bottom: -8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 17px;
+  background: var(--ink);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(14, 34, 51, 0.3);
+}
+
+.fly-again::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+}
