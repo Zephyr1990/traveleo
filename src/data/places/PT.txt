@@ -31,7 +31,7 @@ A|madera||Porto Moniz|Porto Moniz|plaza|Naturalne baseny w czarnej lawie na pó�
 A|madera||Cabo Girão|Câmara de Lobos|natura|Szklany taras na jednym z najwyższych klifów Europy.|en:Cabo Girão|32.6560|-17.0050
 A|madera||Funchal i Monte|Funchal|miasto|Targ owocowy, kolejka do Monte i zjazd koszami po ulicy.|pl:Funchal|32.6760|-16.9020
 A|azory||Sete Cidades|São Miguel|natura|Bliźniacze jeziora, zielone i niebieskie, w ogromnym kraterze.|en:Sete Cidades Massif|37.8550|-25.7900
-A|azory||Furnas|São Miguel|natura|Gorące źródła, baseny termalne i gulasz gotowany w ziemi.|pl:Furnas|37.7720|-25.3100
+A|azory||Furnas|São Miguel|natura|Gorące źródła, baseny termalne i gulasz gotowany w ziemi.|pl:Furnas (São Miguel)|37.7720|-25.3100
 A|azory||Wulkan Pico|Pico|gory|Najwyższy szczyt Portugalii, wejście z przewodnikiem.|pl:Pico (góra)|38.4686|-28.3994
 A|azory||Lagoa do Fogo|São Miguel|natura|Jezioro w kraterze otoczone dziką roślinnością.|pl:Lagoa do Fogo|37.7650|-25.4750
 A|azory||Angra do Heroísmo|Terceira|miasto|Kolorowe miasto portowe z listy UNESCO.|pl:Angra do Heroísmo|38.6550|-27.2190

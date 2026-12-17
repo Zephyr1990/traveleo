@@ -8,7 +8,7 @@ A|kanary||Roque de los Muchachos|La Palma|gory|Najwyższy szczyt wyspy z obserwa
 A|baleary||Serra de Tramuntana|Majorka|gory|Góry z listy UNESCO: kręte drogi, kamienne wioski Valldemossa i Deià.|pl:Serra de Tramuntana|39.7500|2.6500
 A|baleary||Katedra La Seu|Palma|zabytek|Gotycka katedra nad morzem z wnętrzami poprawionymi przez Gaudíego.|pl:Katedra La Seu w Palmie|39.5675|2.6481
 A|baleary||Cuevas del Drach|Porto Cristo, Majorka|natura|Jaskinie z podziemnym jeziorem i krótkim koncertem na łodziach.|pl:Coves del Drac|39.5353|3.3306
-A|baleary||Cala Macarella|Minorka|plaza|Zatoczka z turkusową wodą otoczona sosnowym lasem.|en:Cala Macarella|39.9372|3.9375
+A|baleary||Cala Macarella|Minorka|plaza|Zatoczka z turkusową wodą otoczona sosnowym lasem.|en:List of beaches in Menorca|39.9372|3.9375
 A|baleary||Dalt Vila|Ibiza|zabytek|Stare miasto Ibizy w renesansowych murach, widok na port.|pl:Ibiza (miasto)|38.9067|1.4364
 A|andaluzja|*|Alhambra|Grenada|zabytek|Mauretański pałac i ogrody nad Grenadą. Bilety najlepiej kupić z wyprzedzeniem.|pl:Alhambra|37.1761|-3.5881
 A|andaluzja||Mezquita|Kordoba|zabytek|Dawny meczet z lasem łuków w biało-czerwone pasy, w środku katedra.|pl:Mezquita|37.8789|-4.7794

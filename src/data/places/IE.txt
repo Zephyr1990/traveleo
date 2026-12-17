@@ -19,4 +19,4 @@ A|donegal|*|Klify Slieve League|Teelin|natura|Jedne z najwyższych klifów morsk
 A|donegal||Park Narodowy Glenveagh|Churchill|natura|Zamek nad jeziorem w górach Donegalu.|pl:Park Narodowy Glenveagh|55.0500|-7.9400
 A|donegal||Benbulbin|Sligo|gory|Stołowa góra nad Sligo opiewana przez Yeatsa.|pl:Ben Bulben|54.3667|-8.4719
 A|donegal||Malin Head|Inishowen|natura|Najdalej na północ wysunięty punkt Irlandii.|pl:Malin Head|55.3820|-7.3740
-A|donegal||Fanad Head|Fanad|natura|Latarnia morska na krańcu półwyspu.|en:Fanad Head|55.2760|-7.6330
+A|donegal||Fanad Head|Fanad|natura|Latarnia morska na krańcu półwyspu.|en:Fanad|55.2760|-7.6330

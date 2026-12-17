@@ -3,7 +3,7 @@
 A|reykjavik|*|Błękitna Laguna|Grindavík|natura|Geotermalne kąpielisko w polu lawy.|pl:Bláa Lónið|63.8804|-22.4495
 A|reykjavik||Hallgrímskirkja|Reykjavík|zabytek|Kościół jak bazaltowe kolumny z widokiem na miasto.|pl:Kościół Hallgrímura|64.1417|-21.9266
 A|reykjavik||Harpa|Reykjavík|zabytek|Szklana sala koncertowa nad portem.|pl:Harpa|64.1504|-21.9327
-A|reykjavik||Most między kontynentami|Reykjanes|natura|Kładka nad szczeliną między płytami tektonicznymi.|en:Bridge Between Continents|63.8682|-22.6750
+A|reykjavik||Most między kontynentami|Reykjanes|natura|Kładka nad szczeliną między płytami tektonicznymi.|en:Southern Peninsula (Iceland)|63.8682|-22.6750
 A|reykjavik||Fagradalsfjall|Reykjanes|gory|Świeże pola lawy po ostatnich erupcjach.|pl:Fagradalsfjall|63.9000|-22.2700
 A|poludnie|*|Gullfoss|Złoty Krąg|natura|Dwustopniowy wodospad w kanionie rzeki Hvítá.|pl:Gullfoss|64.3271|-20.1199
 A|poludnie||Strokkur|Haukadalur|natura|Gejzer, który wybucha co kilka minut.|pl:Strokkur|64.3127|-20.3006
