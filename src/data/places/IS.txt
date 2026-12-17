@@ -1,22 +1,22 @@
 # Islandia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|reykjavik|*|Błękitna Laguna|Grindavík|natura|Geotermalne kąpielisko w polu lawy.|en:Blue Lagoon (geothermal spa)|63.8804|-22.4495
-A|reykjavik||Hallgrímskirkja|Reykjavík|zabytek|Kościół jak bazaltowe kolumny z widokiem na miasto.|en:Hallgrímskirkja|64.1417|-21.9266
-A|reykjavik||Harpa|Reykjavík|zabytek|Szklana sala koncertowa nad portem.|en:Harpa (concert hall)|64.1504|-21.9327
+A|reykjavik|*|Błękitna Laguna|Grindavík|natura|Geotermalne kąpielisko w polu lawy.|pl:Bláa Lónið|63.8804|-22.4495
+A|reykjavik||Hallgrímskirkja|Reykjavík|zabytek|Kościół jak bazaltowe kolumny z widokiem na miasto.|pl:Kościół Hallgrímura|64.1417|-21.9266
+A|reykjavik||Harpa|Reykjavík|zabytek|Szklana sala koncertowa nad portem.|pl:Harpa|64.1504|-21.9327
 A|reykjavik||Most między kontynentami|Reykjanes|natura|Kładka nad szczeliną między płytami tektonicznymi.|en:Bridge Between Continents|63.8682|-22.6750
-A|reykjavik||Fagradalsfjall|Reykjanes|gory|Świeże pola lawy po ostatnich erupcjach.|en:Fagradalsfjall|63.9000|-22.2700
-A|poludnie|*|Gullfoss|Złoty Krąg|natura|Dwustopniowy wodospad w kanionie rzeki Hvítá.|en:Gullfoss|64.3271|-20.1199
-A|poludnie||Strokkur|Haukadalur|natura|Gejzer, który wybucha co kilka minut.|en:Strokkur|64.3127|-20.3006
-A|poludnie||Þingvellir|Þingvellir|natura|Rozpadlina między kontynentami i miejsce dawnego parlamentu.|en:Þingvellir|64.2559|-21.1299
-A|poludnie||Skógafoss|Skógar|natura|60-metrowa ściana wody na południowym wybrzeżu.|en:Skógafoss|63.5321|-19.5114
+A|reykjavik||Fagradalsfjall|Reykjanes|gory|Świeże pola lawy po ostatnich erupcjach.|pl:Fagradalsfjall|63.9000|-22.2700
+A|poludnie|*|Gullfoss|Złoty Krąg|natura|Dwustopniowy wodospad w kanionie rzeki Hvítá.|pl:Gullfoss|64.3271|-20.1199
+A|poludnie||Strokkur|Haukadalur|natura|Gejzer, który wybucha co kilka minut.|pl:Strokkur|64.3127|-20.3006
+A|poludnie||Þingvellir|Þingvellir|natura|Rozpadlina między kontynentami i miejsce dawnego parlamentu.|pl:Þingvellir|64.2559|-21.1299
+A|poludnie||Skógafoss|Skógar|natura|60-metrowa ściana wody na południowym wybrzeżu.|pl:Skógafoss|63.5321|-19.5114
 A|poludnie||Reynisfjara|Vík|plaza|Czarna plaża z bazaltowymi kolumnami.|en:Reynisfjara|63.4044|-19.0450
-A|zachod|*|Kirkjufell|Grundarfjörður|gory|Najczęściej fotografowana góra Islandii.|en:Kirkjufell|64.9420|-23.3070
-A|zachod||Park Narodowy Snæfellsjökull|Snæfellsnes|natura|Lodowiec na wulkanie i wybrzeże z lawy.|en:Snæfellsjökull National Park|64.8000|-23.7800
-A|zachod||Dynjandi|Fiordy Zachodnie|natura|Kaskadowy wodospad rozlany jak welon.|en:Dynjandi|65.7330|-23.2000
-A|zachod||Hraunfossar|Húsafell|natura|Wodospady wypływające spod pola lawy.|en:Hraunfossar|64.7030|-20.9780
-A|zachod||Látrabjarg|Fiordy Zachodnie|natura|Klify z maskonurami na zachodnim krańcu Europy.|en:Látrabjarg|65.5000|-24.5300
-A|polnoc|*|Jökulsárlón|Jökulsárlón|natura|Laguna z górami lodowymi i diamentowa plaża obok.|en:Jökulsárlón|64.0480|-16.1790
-A|polnoc||Mývatn|Mývatn|natura|Kratery, pola lawy i naturalne łaźnie.|en:Mývatn|65.6000|-16.9960
-A|polnoc||Dettifoss|Vatnajökull|natura|Najpotężniejszy wodospad Europy.|en:Dettifoss|65.8146|-16.3846
-A|polnoc||Goðafoss|Akureyri|natura|Wodospad bogów na rzece Skjálfandafljót.|en:Goðafoss|65.6828|-17.5502
-A|polnoc||Húsavík|Húsavík|miasto|Rejsy na obserwację wielorybów.|en:Húsavík|66.0449|-17.3389
+A|zachod|*|Kirkjufell|Grundarfjörður|gory|Najczęściej fotografowana góra Islandii.|pl:Kirkjufell|64.9420|-23.3070
+A|zachod||Park Narodowy Snæfellsjökull|Snæfellsnes|natura|Lodowiec na wulkanie i wybrzeże z lawy.|pl:Snæfellsjökull|64.8000|-23.7800
+A|zachod||Dynjandi|Fiordy Zachodnie|natura|Kaskadowy wodospad rozlany jak welon.|pl:Dynjandi|65.7330|-23.2000
+A|zachod||Hraunfossar|Húsafell|natura|Wodospady wypływające spod pola lawy.|pl:Hraunfossar|64.7030|-20.9780
+A|zachod||Látrabjarg|Fiordy Zachodnie|natura|Klify z maskonurami na zachodnim krańcu Europy.|pl:Látrabjarg|65.5000|-24.5300
+A|polnoc|*|Jökulsárlón|Jökulsárlón|natura|Laguna z górami lodowymi i diamentowa plaża obok.|pl:Jökulsárlón|64.0480|-16.1790
+A|polnoc||Mývatn|Mývatn|natura|Kratery, pola lawy i naturalne łaźnie.|pl:Mývatn|65.6000|-16.9960
+A|polnoc||Dettifoss|Vatnajökull|natura|Najpotężniejszy wodospad Europy.|pl:Dettifoss|65.8146|-16.3846
+A|polnoc||Goðafoss|Akureyri|natura|Wodospad bogów na rzece Skjálfandafljót.|pl:Goðafoss|65.6828|-17.5502
+A|polnoc||Húsavík|Húsavík|miasto|Rejsy na obserwację wielorybów.|pl:Húsavík|66.0449|-17.3389

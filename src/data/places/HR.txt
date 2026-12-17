@@ -24,4 +24,4 @@ A|zagrzeb||Górne Miasto|Zagrzeb|miasto|Kościół św. Marka z kolorowym dachem
 A|zagrzeb||Varaždin|Varaždin|miasto|Barokowe miasto z zamkiem i ogrodowym cmentarzem.|pl:Varaždin|46.3080|16.3380
 A|zagrzeb||Zamek Trakošćan|Trakošćan|zabytek|Bajkowy zamek na wzgórzu nad jeziorem.|pl:Zamek Trakošćan|46.2600|15.9400
 A|zagrzeb||Kopački rit|Osijek|natura|Rozlewiska Dunaju z tysiącami ptaków, rejsy łodzią.|pl:Kopački rit|45.6000|18.8500
-A|zagrzeb||Rastoke|Slunj|natura|Wioska z młynami wśród wodospadów, jak małe Plitwice.|en:Rastoke|45.1170|15.5850
+A|zagrzeb||Rastoke|Slunj|natura|Wioska z młynami wśród wodospadów, jak małe Plitwice.|pl:Rastoke|45.1170|15.5850

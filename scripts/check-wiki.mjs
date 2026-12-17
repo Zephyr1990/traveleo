@@ -68,14 +68,44 @@ for (const lang of ['pl', 'en']) {
   }
 }
 
+async function api(lang, params) {
+  const qs = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', ...params });
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(`https://${lang}.wikipedia.org/w/api.php?${qs}`, { headers: { 'User-Agent': UA } });
+    if (res.ok) return res.json();
+    if (attempt >= 4) return {};
+    await sleep(2000 * 2 ** attempt);
+  }
+}
+
+/** Titles worth trying instead of a broken one: the disambiguation page's own links and search hits. */
+async function candidates(e, r) {
+  const found = [];
+  if (r.disambiguation) {
+    const data = await api(e.lang, { prop: 'links', plnamespace: '0', pllimit: 'max', titles: r.page });
+    const base = r.page.replace(/ \(.*\)$/, '').toLowerCase();
+    for (const l of data.query?.pages?.[0]?.links ?? []) {
+      if (l.title.toLowerCase().includes(base)) found.push(`${e.lang}:${l.title}`);
+    }
+  }
+  for (const [lang, term] of [['pl', e.name], ['en', e.title]]) {
+    const data = await api(lang, { list: 'search', srsearch: term, srlimit: '5', srprop: '' });
+    for (const s of data.query?.search ?? []) found.push(`${lang}:${s.title}`);
+    await sleep(300);
+  }
+  return [...new Set(found)].slice(0, 20);
+}
+
 const problems = [];
 const suggestions = [];
 for (const e of entries) {
   const r = results.get(`${e.lang}:${e.title}`);
   const where = `${e.file}:${e.line} ${e.name}`;
-  if (r.missing) problems.push(`${where}: no article "${e.lang}:${e.title}"`);
-  else if (r.disambiguation) problems.push(`${where}: "${e.lang}:${e.title}" is a disambiguation page`);
+  let problem;
+  if (r.missing) problem = `${where}: no article "${e.lang}:${e.title}"`;
+  else if (r.disambiguation) problem = `${where}: "${e.lang}:${e.title}" is a disambiguation page`;
   else if (r.pl) suggestions.push(`${where}: en:${e.title} -> pl:${r.pl}`);
+  if (problem) problems.push(`${problem}; try: ${(await candidates(e, r)).join(' | ')}`);
 }
 
 console.log(`Checked ${entries.length} attractions (${results.size} titles).`);

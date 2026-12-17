@@ -1,22 +1,22 @@
 # Irlandia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|dublin|*|Księga z Kells|Dublin|muzeum|Średniowieczny rękopis i Długa Sala biblioteki Trinity College.|en:Book of Kells|53.3438|-6.2546
+A|dublin|*|Księga z Kells|Dublin|muzeum|Średniowieczny rękopis i Długa Sala biblioteki Trinity College.|pl:Księga z Kells|53.3438|-6.2546
 A|dublin||Guinness Storehouse|Dublin|muzeum|Dawny browar z barem widokowym nad miastem.|en:Guinness Storehouse|53.3419|-6.2867
-A|dublin|*|Glendalough|Wicklow|natura|Średniowieczny klasztor z okrągłą wieżą w dolinie dwóch jezior.|en:Glendalough|53.0110|-6.3290
-A|dublin||Newgrange|Meath|zabytek|Grobowiec starszy od piramid, oświetlany słońcem w przesilenie zimowe.|en:Newgrange|53.6947|-6.4755
-A|dublin||Howth|Howth|natura|Ścieżka po klifach i rybacki port pod Dublinem.|en:Howth|53.3786|-6.0657
-A|poludnie|*|Ring of Kerry|Killarney|natura|Widokowa pętla wokół półwyspu Iveragh.|en:Ring of Kerry|51.9500|-9.9000
-A|poludnie||Park Narodowy Killarney|Killarney|natura|Jeziora, wodospad Torc i rezydencja Muckross.|en:Killarney National Park|52.0000|-9.5300
-A|poludnie||Półwysep Dingle|Dingle|natura|Droga Slea Head i kolorowe miasteczko Dingle.|en:Dingle Peninsula|52.1400|-10.2700
-A|poludnie||Skała Cashel|Cashel|zabytek|Średniowieczna twierdza królów Munsteru na skale.|en:Rock of Cashel|52.5200|-7.8900
-A|poludnie||Zamek Blarney|Blarney|zabytek|Kamień elokwencji całowany głową w dół.|en:Blarney Castle|51.9291|-8.5709
-A|zachod|*|Klify Moher|Liscannor|natura|200-metrowe klify nad Atlantykiem.|en:Cliffs of Moher|52.9715|-9.4309
-A|zachod||Burren|Clare|natura|Wapienny płaskowyż z dolmenem Poulnabrone.|en:The Burren|53.0000|-9.0000
-A|zachod||Opactwo Kylemore|Connemara|zabytek|Neogotycki zamek nad jeziorem w górach Connemary.|en:Kylemore Abbey|53.5617|-9.8890
-A|zachod||Wyspy Aran|Inishmore|natura|Kamienne murki i fort Dún Aonghasa nad klifem.|en:Aran Islands|53.1200|-9.7200
-A|zachod||Galway|Galway|miasto|Kolorowe uliczki z muzyką na żywo w pubach.|en:Galway|53.2707|-9.0568
-A|donegal|*|Klify Slieve League|Teelin|natura|Jedne z najwyższych klifów morskich Europy.|en:Slieve League|54.6500|-8.7000
-A|donegal||Park Narodowy Glenveagh|Churchill|natura|Zamek nad jeziorem w górach Donegalu.|en:Glenveagh National Park|55.0500|-7.9400
-A|donegal||Benbulbin|Sligo|gory|Stołowa góra nad Sligo opiewana przez Yeatsa.|en:Benbulbin|54.3667|-8.4719
-A|donegal||Malin Head|Inishowen|natura|Najdalej na północ wysunięty punkt Irlandii.|en:Malin Head|55.3820|-7.3740
+A|dublin|*|Glendalough|Wicklow|natura|Średniowieczny klasztor z okrągłą wieżą w dolinie dwóch jezior.|pl:Glendalough|53.0110|-6.3290
+A|dublin||Newgrange|Meath|zabytek|Grobowiec starszy od piramid, oświetlany słońcem w przesilenie zimowe.|pl:Newgrange|53.6947|-6.4755
+A|dublin||Howth|Howth|natura|Ścieżka po klifach i rybacki port pod Dublinem.|pl:Howth|53.3786|-6.0657
+A|poludnie|*|Ring of Kerry|Killarney|natura|Widokowa pętla wokół półwyspu Iveragh.|pl:Pierścień Kerry|51.9500|-9.9000
+A|poludnie||Park Narodowy Killarney|Killarney|natura|Jeziora, wodospad Torc i rezydencja Muckross.|pl:Killarney National Park|52.0000|-9.5300
+A|poludnie||Półwysep Dingle|Dingle|natura|Droga Slea Head i kolorowe miasteczko Dingle.|pl:Dingle (półwysep)|52.1400|-10.2700
+A|poludnie||Skała Cashel|Cashel|zabytek|Średniowieczna twierdza królów Munsteru na skale.|pl:Rock of Cashel|52.5200|-7.8900
+A|poludnie||Zamek Blarney|Blarney|zabytek|Kamień elokwencji całowany głową w dół.|pl:Zamek w Blarney|51.9291|-8.5709
+A|zachod|*|Klify Moher|Liscannor|natura|200-metrowe klify nad Atlantykiem.|pl:Klify Moheru|52.9715|-9.4309
+A|zachod||Burren|Clare|natura|Wapienny płaskowyż z dolmenem Poulnabrone.|pl:Burren|53.0000|-9.0000
+A|zachod||Opactwo Kylemore|Connemara|zabytek|Neogotycki zamek nad jeziorem w górach Connemary.|pl:Opactwo Kylemore|53.5617|-9.8890
+A|zachod||Wyspy Aran|Inishmore|natura|Kamienne murki i fort Dún Aonghasa nad klifem.|pl:Wyspy Aran|53.1200|-9.7200
+A|zachod||Galway|Galway|miasto|Kolorowe uliczki z muzyką na żywo w pubach.|pl:Galway|53.2707|-9.0568
+A|donegal|*|Klify Slieve League|Teelin|natura|Jedne z najwyższych klifów morskich Europy.|pl:Slieve League|54.6500|-8.7000
+A|donegal||Park Narodowy Glenveagh|Churchill|natura|Zamek nad jeziorem w górach Donegalu.|pl:Park Narodowy Glenveagh|55.0500|-7.9400
+A|donegal||Benbulbin|Sligo|gory|Stołowa góra nad Sligo opiewana przez Yeatsa.|pl:Ben Bulben|54.3667|-8.4719
+A|donegal||Malin Head|Inishowen|natura|Najdalej na północ wysunięty punkt Irlandii.|pl:Malin Head|55.3820|-7.3740
 A|donegal||Fanad Head|Fanad|natura|Latarnia morska na krańcu półwyspu.|en:Fanad Head|55.2760|-7.6330

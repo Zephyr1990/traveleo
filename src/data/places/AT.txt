@@ -1,22 +1,22 @@
 # Austria. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|wieden|*|Pałac Schönbrunn|Wiedeń|zabytek|Letnia rezydencja Habsburgów z ogrodami i najstarszym zoo świata.|en:Schönbrunn Palace|48.1845|16.3122
-A|wieden||Katedra św. Szczepana|Wiedeń|zabytek|Gotycka katedra z kolorowym dachem w sercu Wiednia.|en:St. Stephen's Cathedral, Vienna|48.2085|16.3731
-A|wieden||Belweder|Wiedeń|muzeum|Barokowy pałac z „Pocałunkiem” Klimta.|en:Belvedere, Vienna|48.1915|16.3809
-A|wieden||Opactwo Melk|Melk|zabytek|Barokowy klasztor nad Dunajem na początku doliny Wachau.|en:Melk Abbey|48.2283|15.3336
-A|wieden||Dolina Wachau|Dürnstein|natura|Winnice i miasteczka nad Dunajem, rejsy statkiem.|en:Wachau|48.3800|15.5200
-A|salzburg|*|Hallstatt|Hallstatt|miasto|Wioska nad jeziorem u stóp gór, najsłynniejszy widok Austrii.|en:Hallstatt|47.5622|13.6493
-A|salzburg|*|Twierdza Hohensalzburg|Salzburg|zabytek|Średniowieczna twierdza nad starym miastem Mozarta.|en:Hohensalzburg Fortress|47.7949|13.0477
-A|salzburg||Jaskinia Eisriesenwelt|Werfen|natura|Największa lodowa jaskinia świata.|en:Eisriesenwelt|47.5030|13.1900
-A|salzburg||Zell am See|Zell am See|natura|Jezioro u stóp lodowca Kitzsteinhorn.|en:Zell am See|47.3230|12.7960
-A|salzburg||Wodospady Krimml|Krimml|natura|Najwyższe wodospady Austrii, 380 m w trzech kaskadach.|en:Krimml Waterfalls|47.2087|12.1720
-A|tyrol|*|Złoty Daszek|Innsbruck|zabytek|Balkon z 2657 złoconymi dachówkami na starówce Innsbrucku.|en:Goldenes Dachl|47.2686|11.3933
-A|tyrol||Nordkette|Innsbruck|gory|Kolejka z centrum miasta na 2300 m.|en:Nordkette|47.3000|11.3800
-A|tyrol||Swarovski Kristallwelten|Wattens|muzeum|Kryształowe komnaty ukryte pod głową olbrzyma.|en:Swarovski Kristallwelten|47.2944|11.6014
-A|tyrol||Zillertal|Mayrhofen|gory|Dolina z kolejkami, szlakami i lodowcem Hintertux.|en:Zillertal|47.1670|11.8670
-A|tyrol||Achensee|Achenkirch|natura|Największe jezioro Tyrolu, zwane tyrolskim morzem.|en:Achensee|47.4500|11.7100
-A|karyntia|*|Droga pod Grossglockner|Heiligenblut|gory|Widokowa droga pod najwyższy szczyt Austrii i lodowiec Pasterze.|en:Grossglockner High Alpine Road|47.0800|12.8400
-A|karyntia||Wörthersee|Pörtschach|natura|Najcieplejsze alpejskie jezioro z kurortami.|en:Wörthersee|46.6230|14.1500
+A|wieden|*|Pałac Schönbrunn|Wiedeń|zabytek|Letnia rezydencja Habsburgów z ogrodami i najstarszym zoo świata.|pl:Pałac Schönbrunn|48.1845|16.3122
+A|wieden||Katedra św. Szczepana|Wiedeń|zabytek|Gotycka katedra z kolorowym dachem w sercu Wiednia.|pl:Katedra św. Szczepana w Wiedniu|48.2085|16.3731
+A|wieden||Belweder|Wiedeń|muzeum|Barokowy pałac z „Pocałunkiem” Klimta.|pl:Belweder w Wiedniu|48.1915|16.3809
+A|wieden||Opactwo Melk|Melk|zabytek|Barokowy klasztor nad Dunajem na początku doliny Wachau.|pl:Opactwo Benedyktynów w Melku|48.2283|15.3336
+A|wieden||Dolina Wachau|Dürnstein|natura|Winnice i miasteczka nad Dunajem, rejsy statkiem.|pl:Wachau|48.3800|15.5200
+A|salzburg|*|Hallstatt|Hallstatt|miasto|Wioska nad jeziorem u stóp gór, najsłynniejszy widok Austrii.|pl:Hallstatt|47.5622|13.6493
+A|salzburg|*|Twierdza Hohensalzburg|Salzburg|zabytek|Średniowieczna twierdza nad starym miastem Mozarta.|pl:Twierdza Hohensalzburg|47.7949|13.0477
+A|salzburg||Jaskinia Eisriesenwelt|Werfen|natura|Największa lodowa jaskinia świata.|pl:Eisriesenwelt|47.5030|13.1900
+A|salzburg||Zell am See|Zell am See|natura|Jezioro u stóp lodowca Kitzsteinhorn.|pl:Zell am See|47.3230|12.7960
+A|salzburg||Wodospady Krimml|Krimml|natura|Najwyższe wodospady Austrii, 380 m w trzech kaskadach.|pl:Krimmler Wasserfälle|47.2087|12.1720
+A|tyrol|*|Złoty Daszek|Innsbruck|zabytek|Balkon z 2657 złoconymi dachówkami na starówce Innsbrucku.|pl:Złoty Dach|47.2686|11.3933
+A|tyrol||Nordkette|Innsbruck|gory|Kolejka z centrum miasta na 2300 m.|pl:Nordkette|47.3000|11.3800
+A|tyrol||Swarovski Kristallwelten|Wattens|muzeum|Kryształowe komnaty ukryte pod głową olbrzyma.|pl:Swarovski Kristallwelten|47.2944|11.6014
+A|tyrol||Zillertal|Mayrhofen|gory|Dolina z kolejkami, szlakami i lodowcem Hintertux.|pl:Zillertal|47.1670|11.8670
+A|tyrol||Achensee|Achenkirch|natura|Największe jezioro Tyrolu, zwane tyrolskim morzem.|pl:Achensee|47.4500|11.7100
+A|karyntia|*|Droga pod Grossglockner|Heiligenblut|gory|Widokowa droga pod najwyższy szczyt Austrii i lodowiec Pasterze.|pl:Großglockner-Hochalpenstraße|47.0800|12.8400
+A|karyntia||Wörthersee|Pörtschach|natura|Najcieplejsze alpejskie jezioro z kurortami.|pl:Wörthersee|46.6230|14.1500
 A|karyntia||Wieża Pyramidenkogel|Keutschach|zabytek|Najwyższa drewniana wieża widokowa świata nad Wörthersee.|en:Pyramidenkogel|46.6090|14.1470
-A|karyntia||Stare miasto w Grazu|Graz|miasto|Dachy starówki z listy UNESCO i wieża zegarowa na Schlossbergu.|en:Graz|47.0707|15.4395
-A|karyntia||Zamek Hochosterwitz|Sankt Georgen am Längsee|zabytek|Zamek na skale z 14 bramami na drodze do szczytu.|en:Hochosterwitz Castle|46.7570|14.4510
+A|karyntia||Stare miasto w Grazu|Graz|miasto|Dachy starówki z listy UNESCO i wieża zegarowa na Schlossbergu.|pl:Graz|47.0707|15.4395
+A|karyntia||Zamek Hochosterwitz|Sankt Georgen am Längsee|zabytek|Zamek na skale z 14 bramami na drodze do szczytu.|pl:Zamek Hochosterwitz|46.7570|14.4510

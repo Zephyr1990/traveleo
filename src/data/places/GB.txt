@@ -1,46 +1,46 @@
 # Wielka Brytania. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|londyn|*|Tower of London|Londyn|zabytek|Średniowieczna twierdza z klejnotami koronnymi.|en:Tower of London|51.5081|-0.0759
-A|londyn||Muzeum Brytyjskie|Londyn|muzeum|Kamień z Rosetty i skarby całego świata, wstęp wolny.|en:British Museum|51.5194|-0.1270
-A|londyn||Pałac Westminsterski i Big Ben|Londyn|zabytek|Parlament nad Tamizą z wieżą zegarową.|en:Palace of Westminster|51.4995|-0.1248
-A|londyn||Opactwo Westminsterskie|Londyn|zabytek|Miejsce koronacji brytyjskich monarchów.|en:Westminster Abbey|51.4994|-0.1273
-A|londyn||Ogrody Kew|Londyn|natura|Królewski ogród botaniczny z wiktoriańską palmiarnią.|en:Kew Gardens|51.4787|-0.2956
-A|poludnie||Zamek Windsor|Windsor|zabytek|Najstarszy wciąż zamieszkany zamek świata.|en:Windsor Castle|51.4839|-0.6044
-A|poludnie||Oksford|Oksford|miasto|Kolegia uniwersytetu i Biblioteka Bodlejańska.|en:University of Oxford|51.7548|-1.2544
-A|poludnie||Cambridge|Cambridge|miasto|Kaplica King's College i pływanie łódką po rzece Cam.|en:King's College Chapel, Cambridge|52.2049|0.1162
-A|poludnie||Białe Klify Dover|Dover|natura|Kredowe klify nad kanałem La Manche.|en:White Cliffs of Dover|51.1340|1.3570
-A|poludnie||Katedra w Canterbury|Canterbury|zabytek|Siedziba prymasa Anglii i miejsce zabójstwa Tomasza Becketa.|en:Canterbury Cathedral|51.2798|1.0828
-A|poludniowy-zachod|*|Stonehenge|Amesbury|zabytek|Prehistoryczny krąg kamienny sprzed 4500 lat.|en:Stonehenge|51.1789|-1.8262
+A|londyn|*|Tower of London|Londyn|zabytek|Średniowieczna twierdza z klejnotami koronnymi.|pl:Tower of London|51.5081|-0.0759
+A|londyn||Muzeum Brytyjskie|Londyn|muzeum|Kamień z Rosetty i skarby całego świata, wstęp wolny.|pl:British Museum|51.5194|-0.1270
+A|londyn||Pałac Westminsterski i Big Ben|Londyn|zabytek|Parlament nad Tamizą z wieżą zegarową.|pl:Pałac Westminsterski|51.4995|-0.1248
+A|londyn||Opactwo Westminsterskie|Londyn|zabytek|Miejsce koronacji brytyjskich monarchów.|pl:Opactwo Westminsterskie|51.4994|-0.1273
+A|londyn||Ogrody Kew|Londyn|natura|Królewski ogród botaniczny z wiktoriańską palmiarnią.|pl:Kew Gardens|51.4787|-0.2956
+A|poludnie||Zamek Windsor|Windsor|zabytek|Najstarszy wciąż zamieszkany zamek świata.|pl:Zamek w Windsorze|51.4839|-0.6044
+A|poludnie||Oksford|Oksford|miasto|Kolegia uniwersytetu i Biblioteka Bodlejańska.|pl:Uniwersytet Oksfordzki|51.7548|-1.2544
+A|poludnie||Cambridge|Cambridge|miasto|Kaplica King's College i pływanie łódką po rzece Cam.|pl:King’s College Chapel|52.2049|0.1162
+A|poludnie||Białe Klify Dover|Dover|natura|Kredowe klify nad kanałem La Manche.|pl:Białe klify w Dover|51.1340|1.3570
+A|poludnie||Katedra w Canterbury|Canterbury|zabytek|Siedziba prymasa Anglii i miejsce zabójstwa Tomasza Becketa.|pl:Katedra Kanterberyjska|51.2798|1.0828
+A|poludniowy-zachod|*|Stonehenge|Amesbury|zabytek|Prehistoryczny krąg kamienny sprzed 4500 lat.|pl:Stonehenge|51.1789|-1.8262
 A|poludniowy-zachod||Łaźnie rzymskie w Bath|Bath|zabytek|Rzymskie termy w georgiańskim mieście z listy UNESCO.|en:Roman Baths (Bath)|51.3811|-2.3590
-A|poludniowy-zachod||Durdle Door|Lulworth|natura|Wapienny łuk nad morzem na Wybrzeżu Jurajskim.|en:Durdle Door|50.6212|-2.2766
-A|poludniowy-zachod||St Michael's Mount|Marazion|zabytek|Zamek na wyspie, do której w czasie odpływu dochodzi się groblą.|en:St Michael's Mount|50.1167|-5.4778
-A|poludniowy-zachod||Eden Project|St Austell|natura|Ogromne kopuły z tropikalnym lasem w dawnej kopalni gliny.|en:Eden Project|50.3600|-4.7448
-A|srodkowa||Zamek Warwick|Warwick|zabytek|Średniowieczny zamek z pokazami rycerskimi.|en:Warwick Castle|52.2795|-1.5849
+A|poludniowy-zachod||Durdle Door|Lulworth|natura|Wapienny łuk nad morzem na Wybrzeżu Jurajskim.|pl:Durdle Door|50.6212|-2.2766
+A|poludniowy-zachod||St Michael's Mount|Marazion|zabytek|Zamek na wyspie, do której w czasie odpływu dochodzi się groblą.|pl:St Michael’s Mount|50.1167|-5.4778
+A|poludniowy-zachod||Eden Project|St Austell|natura|Ogromne kopuły z tropikalnym lasem w dawnej kopalni gliny.|pl:Eden Project|50.3600|-4.7448
+A|srodkowa||Zamek Warwick|Warwick|zabytek|Średniowieczny zamek z pokazami rycerskimi.|pl:Zamek w Warwick|52.2795|-1.5849
 A|srodkowa||Dom Szekspira|Stratford-upon-Avon|muzeum|Dom narodzin Szekspira i teatr Royal Shakespeare.|en:Shakespeare's Birthplace|52.1942|-1.7080
-A|srodkowa||Park Narodowy Peak District|Derbyshire|natura|Wrzosowiska i wapienne doliny w sercu Anglii.|en:Peak District|53.3500|-1.8300
-A|srodkowa||Chatsworth House|Bakewell|zabytek|Jedna z najpiękniejszych rezydencji Anglii z wielkim parkiem.|en:Chatsworth House|53.2270|-1.6110
-A|srodkowa||Katedra w Lincoln|Lincoln|zabytek|Gotycka katedra, przez wieki najwyższa budowla świata.|en:Lincoln Cathedral|53.2344|-0.5361
-A|polnoc|*|Lake District|Windermere|natura|Jeziora i wzgórza ukochane przez poetów i Beatrix Potter.|en:Lake District|54.4609|-3.0886
-A|polnoc||York Minster|York|zabytek|Gotycka katedra i średniowieczna uliczka Shambles obok.|en:York Minster|53.9623|-1.0819
-A|polnoc||Mur Hadriana|Northumberland|zabytek|Rzymski mur w poprzek Anglii z fortem Housesteads.|en:Hadrian's Wall|55.0130|-2.3320
+A|srodkowa||Park Narodowy Peak District|Derbyshire|natura|Wrzosowiska i wapienne doliny w sercu Anglii.|pl:Peak District|53.3500|-1.8300
+A|srodkowa||Chatsworth House|Bakewell|zabytek|Jedna z najpiękniejszych rezydencji Anglii z wielkim parkiem.|pl:Chatsworth House|53.2270|-1.6110
+A|srodkowa||Katedra w Lincoln|Lincoln|zabytek|Gotycka katedra, przez wieki najwyższa budowla świata.|pl:Katedra w Lincoln|53.2344|-0.5361
+A|polnoc|*|Lake District|Windermere|natura|Jeziora i wzgórza ukochane przez poetów i Beatrix Potter.|pl:Lake District|54.4609|-3.0886
+A|polnoc||York Minster|York|zabytek|Gotycka katedra i średniowieczna uliczka Shambles obok.|pl:York Minster|53.9623|-1.0819
+A|polnoc||Mur Hadriana|Northumberland|zabytek|Rzymski mur w poprzek Anglii z fortem Housesteads.|pl:Wał Hadriana|55.0130|-2.3320
 A|polnoc||Royal Albert Dock|Liverpool|muzeum|Nabrzeże z muzeum Beatlesów.|en:Royal Albert Dock, Liverpool|53.4000|-2.9920
-A|polnoc||Zamek Alnwick|Alnwick|zabytek|Zamek znany z filmów o Harrym Potterze.|en:Alnwick Castle|55.4157|-1.7059
-A|walia||Snowdon|Snowdonia|gory|Najwyższy szczyt Walii, wjazd kolejką zębatą.|en:Snowdon|53.0685|-4.0763
-A|walia||Zamek Conwy|Conwy|zabytek|Średniowieczny zamek z zachowanymi murami miejskimi.|en:Conwy Castle|53.2801|-3.8257
-A|walia||Zamek Caernarfon|Caernarfon|zabytek|Zamek, w którym koronuje się książąt Walii.|en:Caernarfon Castle|53.1393|-4.2769
-A|walia||Wybrzeże Pembrokeshire|Pembrokeshire|natura|Klify, zatoki i maskonury na wyspie Skomer.|en:Pembrokeshire Coast National Park|51.8000|-5.1000
-A|walia||Portmeirion|Portmeirion|miasto|Kolorowa włoska wioska na walijskim wybrzeżu.|en:Portmeirion|52.9137|-4.0985
-A|szkocja|*|Zamek w Edynburgu|Edynburg|zabytek|Twierdza na wulkanicznej skale nad Royal Mile.|en:Edinburgh Castle|55.9486|-3.1999
-A|szkocja||Arthur's Seat|Edynburg|gory|Wygasły wulkan w środku miasta.|en:Arthur's Seat|55.9440|-3.1618
-A|szkocja||Zamek Stirling|Stirling|zabytek|Zamek szkockich królów na skale.|en:Stirling Castle|56.1238|-3.9470
-A|szkocja||St Andrews|St Andrews|miasto|Kolebka golfa i ruiny katedry nad morzem.|en:St Andrews|56.3398|-2.7967
-A|szkocja||Loch Lomond|Balloch|natura|Największe jezioro Wielkiej Brytanii.|en:Loch Lomond|56.0800|-4.6000
-A|highlands||Glencoe|Glencoe|gory|Dolina wśród surowych gór, filmowy obraz Szkocji.|en:Glen Coe|56.6730|-5.0000
-A|highlands|*|Wyspa Skye|Portree|natura|Old Man of Storr, Quiraing i kamienne baseny Fairy Pools.|en:Isle of Skye|57.4130|-6.1960
-A|highlands||Zamek Urquhart|Drumnadrochit|zabytek|Ruiny zamku nad jeziorem Loch Ness.|en:Urquhart Castle|57.3242|-4.4419
-A|highlands||Wiadukt Glenfinnan|Glenfinnan|zabytek|Wiadukt z pociągiem parowym znanym z Harry'ego Pottera.|en:Glenfinnan Viaduct|56.8762|-5.4316
-A|highlands||Zamek Eilean Donan|Dornie|zabytek|Zamek na wysepce u zbiegu trzech jezior.|en:Eilean Donan|57.2740|-5.5160
-A|irlandia-polnocna||Grobla Olbrzyma|Bushmills|natura|40 tysięcy bazaltowych kolumn nad morzem.|en:Giant's Causeway|55.2408|-6.5116
+A|polnoc||Zamek Alnwick|Alnwick|zabytek|Zamek znany z filmów o Harrym Potterze.|pl:Zamek Alnwick|55.4157|-1.7059
+A|walia||Snowdon|Snowdonia|gory|Najwyższy szczyt Walii, wjazd kolejką zębatą.|pl:Yr Wyddfa|53.0685|-4.0763
+A|walia||Zamek Conwy|Conwy|zabytek|Średniowieczny zamek z zachowanymi murami miejskimi.|pl:Zamek w Conwy|53.2801|-3.8257
+A|walia||Zamek Caernarfon|Caernarfon|zabytek|Zamek, w którym koronuje się książąt Walii.|pl:Zamek w Caernarfon|53.1393|-4.2769
+A|walia||Wybrzeże Pembrokeshire|Pembrokeshire|natura|Klify, zatoki i maskonury na wyspie Skomer.|pl:Park Narodowy Pembrokeshire Coast|51.8000|-5.1000
+A|walia||Portmeirion|Portmeirion|miasto|Kolorowa włoska wioska na walijskim wybrzeżu.|pl:Portmeirion|52.9137|-4.0985
+A|szkocja|*|Zamek w Edynburgu|Edynburg|zabytek|Twierdza na wulkanicznej skale nad Royal Mile.|pl:Zamek w Edynburgu|55.9486|-3.1999
+A|szkocja||Arthur's Seat|Edynburg|gory|Wygasły wulkan w środku miasta.|pl:Arthur’s Seat|55.9440|-3.1618
+A|szkocja||Zamek Stirling|Stirling|zabytek|Zamek szkockich królów na skale.|pl:Zamek w Stirling|56.1238|-3.9470
+A|szkocja||St Andrews|St Andrews|miasto|Kolebka golfa i ruiny katedry nad morzem.|pl:St Andrews|56.3398|-2.7967
+A|szkocja||Loch Lomond|Balloch|natura|Największe jezioro Wielkiej Brytanii.|pl:Loch Lomond|56.0800|-4.6000
+A|highlands||Glencoe|Glencoe|gory|Dolina wśród surowych gór, filmowy obraz Szkocji.|pl:Glen Coe|56.6730|-5.0000
+A|highlands|*|Wyspa Skye|Portree|natura|Old Man of Storr, Quiraing i kamienne baseny Fairy Pools.|pl:Skye|57.4130|-6.1960
+A|highlands||Zamek Urquhart|Drumnadrochit|zabytek|Ruiny zamku nad jeziorem Loch Ness.|pl:Zamek Urquhart|57.3242|-4.4419
+A|highlands||Wiadukt Glenfinnan|Glenfinnan|zabytek|Wiadukt z pociągiem parowym znanym z Harry'ego Pottera.|pl:Wiadukt Glenfinnan|56.8762|-5.4316
+A|highlands||Zamek Eilean Donan|Dornie|zabytek|Zamek na wysepce u zbiegu trzech jezior.|pl:Eilean Donan|57.2740|-5.5160
+A|irlandia-polnocna||Grobla Olbrzyma|Bushmills|natura|40 tysięcy bazaltowych kolumn nad morzem.|pl:Grobla Olbrzyma|55.2408|-6.5116
 A|irlandia-polnocna||Titanic Belfast|Belfast|muzeum|Muzeum Titanica w stoczni, w której go zbudowano.|en:Titanic Belfast|54.6081|-5.9099
 A|irlandia-polnocna||Most linowy Carrick-a-Rede|Ballintoy|natura|Chwiejny most na wysepkę nad przepaścią.|en:Carrick-a-Rede Rope Bridge|55.2394|-6.3322
 A|irlandia-polnocna||Dark Hedges|Ballymoney|natura|Aleja splecionych buków z „Gry o tron”.|en:Dark Hedges|55.1347|-6.3800
