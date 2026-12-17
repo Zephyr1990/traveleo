@@ -1,0 +1,37 @@
+# Portugalia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|lizbona|*|Klasztor Hieronimitów i Wieża Belém|Lizbona|zabytek|Manuelińskie arcydzieła nad Tagiem, a obok pastéis de Belém.|pl:Klasztor Hieronimitów|38.6916|-9.2160
+A|lizbona||Alfama i tramwaj 28|Lizbona|miasto|Najstarsza dzielnica Lizbony, punkty widokowe i żółty tramwaj.|pl:Alfama|38.7116|-9.1300
+A|lizbona|*|Pałac Pena|Sintra|zabytek|Kolorowy romantyczny pałac na szczycie wzgórza w lasach Sintry.|pl:Pałac Pena|38.7876|-9.3906
+A|lizbona||Cabo da Roca|Sintra|natura|Najdalej na zachód wysunięty punkt kontynentalnej Europy.|pl:Cabo da Roca|38.7804|-9.4989
+A|lizbona||Arrábida|Setúbal|plaza|Turkusowe zatoczki pod zielonymi wzgórzami Serra da Arrábida.|en:Arrábida Natural Park|38.4800|-8.9800
+A|porto|*|Ribeira|Porto|miasto|Kolorowe nabrzeże nad Douro, most Ludwika I i piwnice wina porto.|pl:Ribeira (Porto)|41.1405|-8.6110
+A|porto||Księgarnia Lello|Porto|zabytek|Neogotycka księgarnia z czerwonymi schodami, wejście z biletem.|en:Livraria Lello|41.1469|-8.6149
+A|porto||Dolina Douro|Pinhão|natura|Tarasowe winnice nad rzeką, rejsy łodzią i degustacje w quintach.|pl:Alto Douro|41.1900|-7.5460
+A|porto||Bom Jesus do Monte|Braga|zabytek|Barokowe schody sanktuarium i najstarsza kolejka wodna na świecie.|pl:Sanktuarium Bom Jesus do Monte w Bradze|41.5547|-8.3770
+A|porto||Peneda-Gerês|Gerês|gory|Jedyny park narodowy Portugalii: wodospady, jeziora i kamienne wioski.|pl:Park Narodowy Peneda-Gerês|41.7300|-8.1600
+A|centrum||Uniwersytet w Coimbrze|Coimbra|zabytek|Jeden z najstarszych uniwersytetów Europy z barokową biblioteką.|pl:Uniwersytet w Coimbrze|40.2073|-8.4260
+A|centrum||Nazaré|Nazaré|plaza|Szeroka plaża i zimą największe fale świata pod latarnią.|pl:Nazaré|39.6050|-9.0780
+A|centrum||Óbidos|Óbidos|miasto|Białe miasteczko w średniowiecznych murach, ginjinha w czekoladowym kubku.|pl:Óbidos (Portugalia)|39.3606|-9.1572
+A|centrum||Aveiro|Aveiro|miasto|Kanały z kolorowymi łodziami moliceiro i pasiaste domki Costa Nova.|pl:Aveiro|40.6405|-8.6538
+A|centrum||Serra da Estrela|Serra da Estrela|gory|Najwyższe góry kontynentalnej Portugalii i słynny ser owczy.|pl:Serra da Estrela|40.3217|-7.6114
+A|alentejo||Świątynia rzymska w Évorze|Évora|zabytek|Rzymskie kolumny na starówce z listy UNESCO, obok Kaplica Kości.|pl:Rzymska świątynia w Évorze|38.5725|-7.9073
+A|alentejo||Monsaraz|Monsaraz|miasto|Białe miasteczko w murach nad wielkim jeziorem Alqueva.|en:Monsaraz|38.4430|-7.3800
+A|alentejo||Marvão|Marvão|miasto|Zamek na granitowej skale z widokiem aż po Hiszpanię.|pl:Marvão|39.3940|-7.3770
+A|alentejo||Mértola|Mértola|miasto|Miasteczko nad rzeką Guadiana z meczetem przerobionym na kościół.|pl:Mértola|37.6400|-7.6600
+A|alentejo||Costa Vicentina|Zambujeira do Mar|plaza|Dzikie klify i puste plaże na Szlaku Rybaków.|en:Southwest Alentejo and Vicentine Coast Natural Park|37.5250|-8.7860
+A|algarve|*|Grota Benagil|Lagoa|natura|Morska jaskinia z otworem w sklepieniu, wpływa się kajakiem lub łodzią.|pl:Plaża Benagil|37.0874|-8.4258
+A|algarve||Ponta da Piedade|Lagos|natura|Złote skalne łuki i groty, schody do wody i rejsy łódką.|en:Ponta da Piedade|37.0806|-8.6690
+A|algarve||Przylądek Świętego Wincentego|Sagres|natura|Klify na końcu Europy i latarnia, zachody słońca nad Atlantykiem.|pl:Przylądek Świętego Wincentego|37.0230|-8.9960
+A|algarve||Tavira|Tavira|miasto|Spokojne miasteczko z rzymskim mostem i plażą na wyspie.|pl:Tavira|37.1270|-7.6480
+A|algarve||Ria Formosa|Faro|natura|Laguna z wyspami, flamingami i pustymi plażami.|en:Ria Formosa|37.0100|-7.9300
+A|madera|*|Lewada 25 Fontes|Rabaçal|natura|Szlak wzdłuż kanału wodnego do wodospadów w lesie wawrzynowym.|pl:Lewada|32.7600|-17.1300
+A|madera||Pico do Arieiro|Pico do Arieiro|gory|Szczyt ponad chmurami i grańka na Pico Ruivo.|pl:Pico do Arieiro|32.7357|-16.9286
+A|madera||Porto Moniz|Porto Moniz|plaza|Naturalne baseny w czarnej lawie na północy wyspy.|pl:Porto Moniz|32.8680|-17.1700
+A|madera||Cabo Girão|Câmara de Lobos|natura|Szklany taras na jednym z najwyższych klifów Europy.|en:Cabo Girão|32.6560|-17.0050
+A|madera||Funchal i Monte|Funchal|miasto|Targ owocowy, kolejka do Monte i zjazd koszami po ulicy.|pl:Funchal|32.6760|-16.9020
+A|azory||Sete Cidades|São Miguel|natura|Bliźniacze jeziora, zielone i niebieskie, w ogromnym kraterze.|en:Sete Cidades Massif|37.8550|-25.7900
+A|azory||Furnas|São Miguel|natura|Gorące źródła, baseny termalne i gulasz gotowany w ziemi.|pl:Furnas|37.7720|-25.3100
+A|azory||Wulkan Pico|Pico|gory|Najwyższy szczyt Portugalii, wejście z przewodnikiem.|pl:Pico (góra)|38.4686|-28.3994
+A|azory||Lagoa do Fogo|São Miguel|natura|Jezioro w kraterze otoczone dziką roślinnością.|pl:Lagoa do Fogo|37.7650|-25.4750
+A|azory||Angra do Heroísmo|Terceira|miasto|Kolorowe miasto portowe z listy UNESCO.|pl:Angra do Heroísmo|38.6550|-27.2190

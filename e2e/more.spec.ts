@@ -30,7 +30,7 @@ test('collections, a custom collection and badges', async ({ page }) => {
   await expect(page.getByLabel('odwiedzony')).toHaveCount(1);
   await page.goto('./#/badges');
   await expect(page.getByRole('button', { name: 'Pierwszy stempel: zdobyta' })).toBeVisible();
-  await expect(page.locator('.badge')).toHaveCount(26);
+  await expect(page.locator('.badge')).toHaveCount(27);
 });
 
 test('time replay steps through the years', async ({ page }) => {

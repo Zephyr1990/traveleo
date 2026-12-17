@@ -282,6 +282,6 @@ export function buildFacts(c: Country, input: FactInput): Fact[] {
 }
 
 /** Months worth going (best), fine (warm enough, not best) and the rest. */
-export function monthLook(c: Country, temps: number[]): ('best' | 'ok' | 'meh')[] {
+export function monthLook(c: { best: readonly number[] }, temps: readonly number[]): ('best' | 'ok' | 'meh')[] {
   return temps.map((t, i) => (c.best.includes(i + 1) ? 'best' : t >= 12 && t <= 30 ? 'ok' : 'meh'));
 }

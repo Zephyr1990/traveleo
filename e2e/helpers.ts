@@ -28,6 +28,8 @@ export async function mockNetwork(page: Page, opts: { place?: { lat: string; lon
 export interface Seed {
   statuses?: { iso: string; status: 'visited' | 'wish' | null; score: number | null }[];
   trips?: { id: string; iso: string; region: string; from: string; to?: string | null; lat?: number | null; lon?: number | null }[];
+  /** Attraction keys ticked as seen. */
+  seen?: string[];
 }
 
 /** Writes data straight into the app's database before it loads. */
@@ -35,7 +37,8 @@ export async function seed(page: Page, data: Seed): Promise<void> {
   await page.goto('./');
   await page.evaluate(async (d) => {
     await new Promise<void>((resolve, reject) => {
-      const req = indexedDB.open('traveleo', 1);
+      // No version: use whatever the app created; a fresh database starts at version 1 and the app upgrades it.
+      const req = indexedDB.open('traveleo');
       req.onupgradeneeded = () => {
         const db = req.result;
         if (!db.objectStoreNames.contains('statuses')) db.createObjectStore('statuses', { keyPath: 'iso' });
@@ -45,7 +48,13 @@ export async function seed(page: Page, data: Seed): Promise<void> {
       };
       req.onsuccess = () => {
         const db = req.result;
-        const tx = db.transaction(['statuses', 'trips'], 'readwrite');
+        if (d.seen?.length && !db.objectStoreNames.contains('seen')) {
+          db.close();
+          reject(new Error('seed: the app has not created the "seen" store yet'));
+          return;
+        }
+        const tx = db.transaction(d.seen?.length ? ['statuses', 'trips', 'seen'] : ['statuses', 'trips'], 'readwrite');
+        for (const key of d.seen ?? []) tx.objectStore('seen').put({ key, at: '2026-01-01T00:00:00Z' });
         for (const s of d.statuses ?? []) tx.objectStore('statuses').put({ ...s, updatedAt: '2026-01-01T00:00:00Z' });
         for (const t of d.trips ?? [])
           tx.objectStore('trips').put({ to: null, lat: null, lon: null, ...t, createdAt: '2026-01-01T00:00:00Z', updatedAt: '2026-01-01T00:00:00Z' });

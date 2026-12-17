@@ -4,10 +4,12 @@ import { Icon } from '../components/Icon';
 import { TabBar } from '../components/TabBar';
 import { evaluateBadges } from '../lib/badges';
 import { country, COUNTRY_COUNT } from '../lib/countries';
-import { decimal, thousands } from '../lib/format';
+import { COUNTRY_FORMS, decimal, plural, thousands } from '../lib/format';
 import { hrefs } from '../lib/router';
+import { REGIONS } from '../lib/regions';
+import { tripRegions, visitedRegions } from '../lib/tripRegions';
 import { continentRows, distanceStats, lastTrip } from '../lib/stats';
-import { markedOnly, nextGoals, scoreOf, statuses, trips, visited } from '../lib/store';
+import { markedOnly, nextGoals, scoreOf, seen, statuses, trips, visited } from '../lib/store';
 
 const SHORT: Record<string, string> = {
   'Ameryka Północna': 'AMERYKA PN.',
@@ -30,13 +32,17 @@ export function StatsView() {
   const dist = distanceStats(list);
   const rows = continentRows(v);
   const marked = markedOnly.value;
-  const badges = useMemo(() => evaluateBadges({ trips: list, markedOnly: marked }), [list, marked]);
+  const regionMap = tripRegions.value;
+  const badges = useMemo(() => evaluateBadges({ trips: list, markedOnly: marked, tripRegions: regionMap }), [list, marked, regionMap]);
   const earned = badges.filter((b) => b.done).length;
   const goals = nextGoals.value.slice(0, 5);
   const last = lastTrip(list);
   const years = list.map((t) => Number(t.from.slice(0, 4)));
   const pct = Math.round((v.size / COUNTRY_COUNT) * 100);
   const lastCountry = last ? country(last.iso) : undefined;
+  const regionCount = visitedRegions.value.size;
+  const seenCount = Object.keys(seen.value).length;
+  const complete = badges.find((b) => b.def.id === 'country-complete')?.have ?? 0;
 
   return (
     <div class="screen board">
@@ -132,6 +138,29 @@ export function StatsView() {
               <small>{years.length ? `${Math.min(...years)} → ${Math.max(...years)}` : 'dodaj podróże'}</small>
             </span>
           </a>
+        </div>
+      </section>
+
+      <section class="board-section" aria-label="Regiony i atrakcje">
+        <div class="board-cols">
+          <span>NA MIEJSCU</span>
+        </div>
+        <div class="board-tiles">
+          <div class="board-tile">
+            <span class="l">REGIONY</span>
+            <b>{regionCount}</b>
+            <span>z {REGIONS.length} w aplikacji</span>
+          </div>
+          <div class="board-tile">
+            <span class="l">ATRAKCJE</span>
+            <b>{seenCount}</b>
+            <span>widziane</span>
+          </div>
+          <div class="board-tile">
+            <span class="l">NA WYLOT</span>
+            <b>{complete}</b>
+            <span>{plural(complete, COUNTRY_FORMS)} ze wszystkimi regionami</span>
+          </div>
         </div>
       </section>
 

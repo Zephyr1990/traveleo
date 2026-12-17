@@ -5,9 +5,9 @@ import { trip } from './helpers';
 const byId = (states: ReturnType<typeof evaluateBadges>) => Object.fromEntries(states.map((s) => [s.def.id, s]));
 
 describe('badges', () => {
-  it('has the 26 approved badges in five groups', () => {
+  it('has the 27 approved badges in five groups (26 + "Kraj na wylot" from the regions plan)', () => {
     const states = evaluateBadges({ trips: [], markedOnly: new Set() });
-    expect(states).toHaveLength(26);
+    expect(states).toHaveLength(27);
     expect(new Set(states.map((s) => s.def.group))).toEqual(new Set(['count', 'continents', 'distance', 'rhythm', 'style']));
     expect(states.every((s) => !s.done)).toBe(true);
   });
@@ -105,5 +105,21 @@ describe('island trips', () => {
     expect(isIslandTrip(trip('MA', '2024-01-01', 'Rabat'))).toBe(false);
     expect(isIslandTrip(trip('PL', '2024-01-01', 'Kościelisko'))).toBe(false);
     expect(isIslandTrip(trip('IT', '2024-01-01', 'Toskania'))).toBe(false);
+  });
+});
+
+describe('country known inside out', () => {
+  it('needs a trip in every region of a country', async () => {
+    const { evaluateBadges } = await import('../src/lib/badges');
+    const { regionsOf } = await import('../src/lib/regions');
+    const hr = regionsOf('HR');
+    const list = hr.map((r, i) => trip('HR', `2024-0${i + 1}-01`, r.name));
+    const map = Object.fromEntries(list.map((t, i) => [t.id, hr[i].key]));
+    const done = evaluateBadges({ trips: list, markedOnly: new Set(), tripRegions: map }).find((b) => b.def.id === 'country-complete')!;
+    expect(done.done).toBe(true);
+    expect(done.earnedAt).toBe(list.at(-1)!.from);
+    const partial = { ...map };
+    delete partial[list[0].id];
+    expect(evaluateBadges({ trips: list, markedOnly: new Set(), tripRegions: partial }).find((b) => b.def.id === 'country-complete')!.done).toBe(false);
   });
 });

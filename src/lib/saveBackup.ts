@@ -1,6 +1,6 @@
 import { signal } from '@preact/signals';
 import { backupFileName, buildBackup } from './backup';
-import { collections, statuses, trips } from './store';
+import { collections, regionScores, seen, statuses, trips } from './store';
 
 /** The app reminds about a backup when the last one is this old. */
 export const BACKUP_EVERY_DAYS = 30;
@@ -54,7 +54,13 @@ export type SaveResult = 'shared' | 'downloaded' | 'cancelled';
  * the file on iCloud Drive; elsewhere the file downloads. Must run straight from a tap.
  */
 export async function saveBackup(): Promise<SaveResult> {
-  const text = buildBackup({ statuses: Object.values(statuses.value), trips: trips.value, collections: collections.value });
+  const text = buildBackup({
+    statuses: Object.values(statuses.value),
+    trips: trips.value,
+    collections: collections.value,
+    seen: Object.values(seen.value),
+    regionScores: Object.values(regionScores.value),
+  });
   const file = new File([text], backupFileName(), { type: 'application/json' });
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   if (nav.canShare?.({ files: [file] })) {

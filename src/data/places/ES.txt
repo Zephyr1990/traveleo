@@ -1,0 +1,37 @@
+# Hiszpania. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|kanary|*|Park Narodowy Teide|Teneryfa|gory|Najwyższy szczyt Hiszpanii i księżycowy krajobraz, kolejka linowa prawie na wierzchołek.|en:Teide National Park|28.2724|-16.6425
+A|kanary||Wydmy Maspalomas|Gran Canaria|plaza|Pustynne wydmy tuż przy plaży na południu wyspy.|pl:Maspalomas|27.7406|-15.5806
+A|kanary||Park Narodowy Timanfaya|Lanzarote|gory|Pola lawy i kratery, zwiedzanie trasą autobusową przez park.|pl:Park Narodowy Timanfaya|29.0167|-13.7500
+A|kanary||Park Narodowy Garajonay|La Gomera|natura|Wilgotny las wawrzynowy z listy UNESCO, szlaki przez całą wyspę.|pl:Park Narodowy Garajonay|28.1263|-17.2370
+A|kanary||Roque de los Muchachos|La Palma|gory|Najwyższy szczyt wyspy z obserwatorium i widokiem ponad chmurami.|en:Roque de los Muchachos|28.7543|-17.8851
+A|baleary||Serra de Tramuntana|Majorka|gory|Góry z listy UNESCO: kręte drogi, kamienne wioski Valldemossa i Deià.|pl:Serra de Tramuntana|39.7500|2.6500
+A|baleary||Katedra La Seu|Palma|zabytek|Gotycka katedra nad morzem z wnętrzami poprawionymi przez Gaudíego.|pl:Katedra La Seu w Palmie|39.5675|2.6481
+A|baleary||Cuevas del Drach|Porto Cristo, Majorka|natura|Jaskinie z podziemnym jeziorem i krótkim koncertem na łodziach.|pl:Coves del Drac|39.5353|3.3306
+A|baleary||Cala Macarella|Minorka|plaza|Zatoczka z turkusową wodą otoczona sosnowym lasem.|en:Cala Macarella|39.9372|3.9375
+A|baleary||Dalt Vila|Ibiza|zabytek|Stare miasto Ibizy w renesansowych murach, widok na port.|pl:Ibiza (miasto)|38.9067|1.4364
+A|andaluzja|*|Alhambra|Grenada|zabytek|Mauretański pałac i ogrody nad Grenadą. Bilety najlepiej kupić z wyprzedzeniem.|pl:Alhambra|37.1761|-3.5881
+A|andaluzja||Mezquita|Kordoba|zabytek|Dawny meczet z lasem łuków w biało-czerwone pasy, w środku katedra.|pl:Mezquita|37.8789|-4.7794
+A|andaluzja||Alkazar w Sewilli|Sewilla|zabytek|Królewski pałac w stylu mudéjar z ogrodami, obok katedra i Giralda.|pl:Alkazar w Sewilli|37.3831|-5.9903
+A|andaluzja||Ronda i most Puente Nuevo|Ronda|miasto|Miasteczko na krawędzi wąwozu, spięte kamiennym mostem.|pl:Ronda|36.7409|-5.1659
+A|andaluzja||Caminito del Rey|El Chorro|gory|Kładka przyklejona do ścian wąwozu Gaitanes, wejście na bilety.|pl:El Caminito del Rey|36.9180|-4.7600
+A|katalonia|*|Sagrada Família|Barcelona|zabytek|Niedokończona bazylika Gaudíego, najbardziej znany widok Barcelony.|pl:Sagrada Família|41.4036|2.1744
+A|katalonia||Park Güell|Barcelona|miasto|Ogród Gaudíego z mozaikami i widokiem na całe miasto.|pl:Park Güell|41.4145|2.1527
+A|katalonia||Montserrat|Montserrat|gory|Klasztor wśród poszarpanych skał, kolejka zębata i szlaki na szczyty.|pl:Montserrat (klasztor)|41.5933|1.8375
+A|katalonia||Tossa de Mar|Costa Brava|plaza|Średniowieczne mury nad zatoką z plażą, jedno z ładniejszych miejsc Costa Brava.|pl:Tossa de Mar|41.7167|2.9333
+A|katalonia||Teatr-Muzeum Dalego|Figueres|muzeum|Surrealistyczne muzeum zaprojektowane przez samego Salvadora Dalego.|en:Dalí Theatre and Museum|42.2681|2.9592
+A|walencja||Miasto Sztuki i Nauki|Walencja|muzeum|Futurystyczne budynki Calatravy: oceanarium, muzeum nauki i planetarium.|pl:Ciudad de las Artes y las Ciencias|39.4545|-0.3505
+A|walencja||Lonja de la Seda|Walencja|zabytek|Gotycka giełda jedwabiu z listy UNESCO w samym centrum.|pl:Giełda Jedwabiu|39.4744|-0.3784
+A|walencja||Peñón de Ifach|Calpe|natura|Skała wyrastająca z morza nad Calpe, szlak na szczyt i plaże obok.|en:Penyal d'Ifac Natural Park|38.6367|0.0753
+A|walencja||Guadalest|Guadalest|miasto|Górska wioska z zamkiem na skale i turkusowym zalewem poniżej.|pl:El Castell de Guadalest|38.6764|-0.1981
+A|walencja||Park Naturalny Albufera|Walencja|natura|Laguna wśród pól ryżowych, zachody słońca i paella w ojczyźnie.|en:Albufera Natural Park|39.3333|-0.3500
+A|kastylia|*|Muzeum Prado|Madryt|muzeum|Velázquez, Goya i El Greco w jednym z największych muzeów sztuki.|pl:Muzeum Prado|40.4138|-3.6921
+A|kastylia||Pałac Królewski|Madryt|zabytek|Ogromna barokowa rezydencja królów z bogatymi salami.|pl:Pałac Królewski w Madrycie|40.4180|-3.7143
+A|kastylia||Toledo|Toledo|miasto|Miasto trzech kultur na wzgórzu nad Tagiem, katedra i El Greco.|pl:Toledo (Hiszpania)|39.8628|-4.0273
+A|kastylia||Akwedukt w Segowii|Segowia|zabytek|Rzymski akwedukt bez zaprawy przecinający miasto, obok bajkowy Alkazar.|pl:Akwedukt w Segowii|40.9480|-4.1184
+A|kastylia||Plaza Mayor w Salamance|Salamanka|miasto|Jeden z najpiękniejszych placów Hiszpanii w złotym piaskowcu.|en:Plaza Mayor, Salamanca|40.9650|-5.6640
+A|polnoc|*|Plaża La Concha|San Sebastián|plaza|Miejska plaża w zatoce i bary z pintxos na starówce.|en:La Concha Bay|43.3180|-1.9860
+A|polnoc||Muzeum Guggenheima|Bilbao|muzeum|Tytanowy gmach Gehry'ego, który odmienił Bilbao.|pl:Muzeum Guggenheima w Bilbao|43.2687|-2.9340
+A|polnoc||Katedra w Santiago de Compostela|Santiago de Compostela|zabytek|Cel pielgrzymek Camino de Santiago, barokowa fasada nad placem Obradoiro.|pl:Katedra w Santiago de Compostela|42.8806|-8.5446
+A|polnoc||Picos de Europa|Asturia|gory|Wapienne szczyty, jeziora Covadonga i wąwóz Cares.|pl:Picos de Europa|43.2000|-4.8500
+A|polnoc||Plaża As Catedrais|Ribadeo|plaza|Skalne łuki jak katedralne sklepienia, widoczne przy odpływie.|pl:Plaża Katedr|43.5544|-7.1569

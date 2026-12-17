@@ -11,6 +11,7 @@ import { DetailsView } from './views/DetailsView';
 import { DiscoverView } from './views/DiscoverView';
 import { MapView } from './views/MapView';
 import { PassportView } from './views/PassportView';
+import { RegionView } from './views/RegionView';
 import { ReplayView } from './views/ReplayView';
 import { SettingsView } from './views/SettingsView';
 import { StatsView } from './views/StatsView';
@@ -34,12 +35,14 @@ function Screen() {
       return <CountryView key={r.iso} iso={r.iso} />;
     case 'details':
       return <DetailsView key={r.iso} iso={r.iso} />;
+    case 'region':
+      return <RegionView key={`${r.iso}/${r.id}`} iso={r.iso} id={r.id} />;
     case 'countries':
       return <CountriesView />;
     case 'passport':
       return <PassportView />;
     case 'trip':
-      return <TripView key={`${r.id}-${r.iso}`} id={r.id} iso={r.iso} />;
+      return <TripView key={`${r.id}-${r.iso}-${r.region ?? ''}`} id={r.id} iso={r.iso} region={r.region ?? null} />;
     case 'stats':
       return <StatsView />;
     case 'collections':

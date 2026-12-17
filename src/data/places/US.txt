@@ -1,0 +1,119 @@
+# USA: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|kalifornia|Los Angeles|3|Hollywood, Santa Monica i Getty Center|34.0522|-118.2437
+R|kalifornia|Santa Barbara|1|hiszpańska misja i plaże|34.4208|-119.6982
+R|kalifornia|Big Sur|2|droga nr 1 nad klifami Pacyfiku|36.2704|-121.8081
+R|kalifornia|Monterey i Carmel|1|akwarium i widokowa 17-Mile Drive|36.6002|-121.8947
+R|kalifornia|Yosemite|3|wodospady i ściana El Capitan|37.7456|-119.5936
+R|kalifornia|San Francisco|3|Golden Gate, tramwaje i Alcatraz|37.7749|-122.4194
+R|kalifornia|San Francisco|0|wylot z SFO|37.6213|-122.3790
+A|kalifornia|*|Most Golden Gate|San Francisco|zabytek|Czerwony most nad cieśniną, najlepszy widok z Battery Spencer.|pl:Golden Gate Bridge|37.8199|-122.4783
+A|kalifornia||Park Narodowy Yosemite|Yosemite|gory|Granitowe ściany El Capitan i Half Dome, wysokie wodospady.|pl:Park Narodowy Yosemite|37.7456|-119.5936
+A|kalifornia||Big Sur i most Bixby|Big Sur|natura|Klify nad Pacyfikiem na drodze nr 1, punkty widokowe co kilka kilometrów.|pl:Big Sur|36.3715|-121.9017
+A|kalifornia||Hollywood|Los Angeles|miasto|Napis na wzgórzach, Aleja Gwiazd i obserwatorium Griffith.|pl:Hollywood|34.1341|-118.3215
+A|kalifornia||Park Narodowy Sekwoi|Three Rivers|natura|Największe drzewa świata, z Generałem Shermanem na czele.|pl:Park Narodowy Sekwoi|36.5647|-118.7730
+R|poludniowy-zachod|Las Vegas|2|przylot i odbiór auta|36.1699|-115.1398
+R|poludniowy-zachod|Zion|2|The Narrows i Angels Landing|37.1980|-112.9870
+R|poludniowy-zachod|Bryce Canyon|1|wschód słońca nad amfiteatrem|37.6283|-112.1677
+R|poludniowy-zachod|Moab|3|parki Arches i Canyonlands|38.5733|-109.5498
+R|poludniowy-zachod|Monument Valley|1|pętla widokowa w dolinie|36.9980|-110.0985
+R|poludniowy-zachod|Page|2|Antelope Canyon i Horseshoe Bend|36.9147|-111.4558
+R|poludniowy-zachod|Wielki Kanion|2|South Rim i zachód słońca|36.0544|-112.1401
+R|poludniowy-zachod|Las Vegas|0|powrót i wylot|36.0840|-115.1537
+A|poludniowy-zachod|*|Wielki Kanion|Arizona|natura|Półtora kilometra głębokości, widoki z krawędzi South Rim.|pl:Wielki Kanion Kolorado|36.0544|-112.1401
+A|poludniowy-zachod||Park Narodowy Zion|Utah|gory|Czerwone ściany kanionu, brodzenie rzeką w The Narrows.|pl:Park Narodowy Zion|37.2982|-113.0263
+A|poludniowy-zachod||Park Narodowy Arches|Moab|natura|Ponad 2000 skalnych łuków, z Delicate Arch o zachodzie.|pl:Park Narodowy Arches|38.7331|-109.5925
+A|poludniowy-zachod||Monument Valley|Arizona i Utah|natura|Ostańce znane z westernów, pętla widokowa z ziemi Navajo.|pl:Monument Valley|36.9980|-110.0985
+A|poludniowy-zachod||Antelope Canyon|Page|natura|Wąski kanion z falującymi ścianami, tylko z przewodnikiem Navajo.|pl:Antelope Canyon|36.8619|-111.3743
+R|polnocny-zachod|Seattle|3|Pike Place, Space Needle i nabrzeże|47.6062|-122.3321
+R|polnocny-zachod|Olympic|3|las deszczowy Hoh i dzikie plaże Pacyfiku|47.9504|-124.3855
+R|polnocny-zachod|Cannon Beach|2|skała Haystack Rock i ujście Kolumbii|45.8918|-123.9615
+R|polnocny-zachod|Portland|2|wąwóz Kolumbii i wodospad Multnomah|45.5152|-122.6784
+R|polnocny-zachod|Mount Rainier|3|łąki Paradise pod lodowcami|46.7860|-121.7350
+R|polnocny-zachod|Seattle|0|wylot z SEA|47.4502|-122.3088
+A|polnocny-zachod||Park Narodowy Mount Rainier|Paradise|gory|Wulkan pokryty lodowcami i łąki pełne kwiatów latem.|pl:Park Narodowy Mount Rainier|46.8523|-121.7603
+A|polnocny-zachod||Park Narodowy Olympic|Hoh Rain Forest|natura|Omszały las deszczowy, góry i plaże z pniami wyrzuconymi przez ocean.|pl:Park Narodowy Olympic|47.8601|-123.9348
+A|polnocny-zachod||Pike Place Market|Seattle|miasto|Targ nad zatoką, latające ryby i pierwszy Starbucks.|pl:Pike Place Market|47.6097|-122.3422
+A|polnocny-zachod||Wodospad Multnomah|Columbia River Gorge|natura|Dwustopniowy wodospad z mostkiem, pół godziny od Portland.|pl:Multnomah Falls|45.5762|-122.1158
+A|polnocny-zachod||Jezioro Kraterowe|Oregon|natura|Najgłębsze jezioro USA w kraterze wulkanu, intensywnie niebieskie.|pl:Jezioro Kraterowe|42.9446|-122.1090
+R|yellowstone|Bozeman|1|przylot i odbiór auta|45.6770|-111.0429
+R|yellowstone|Gardiner|2|tarasy Mammoth Hot Springs|45.0319|-110.7055
+R|yellowstone|Cooke City|1|bizony i wilki w dolinie Lamar|45.0205|-109.9338
+R|yellowstone|Canyon Village|2|Wielki Kanion Yellowstone i wodospady|44.7350|-110.4890
+R|yellowstone|Old Faithful|3|gejzery i Grand Prismatic Spring|44.4605|-110.8281
+R|yellowstone|Jackson|4|Grand Teton, jeziora i szlaki|43.4799|-110.7624
+R|yellowstone|Jackson|0|wylot z JAC|43.6073|-110.7377
+A|yellowstone|*|Old Faithful|Yellowstone|natura|Gejzer wybuchający mniej więcej co półtorej godziny, wokół setki innych.|pl:Old Faithful|44.4605|-110.8281
+A|yellowstone||Grand Prismatic Spring|Yellowstone|natura|Tęczowe gorące źródło, najlepiej widoczne ze szlaku na wzgórze.|pl:Grand Prismatic Spring|44.5251|-110.8382
+A|yellowstone||Wielki Kanion Yellowstone|Canyon Village|natura|Żółte ściany kanionu i Lower Falls z punktu Artist Point.|pl:Wielki Kanion Yellowstone|44.7180|-110.4960
+A|yellowstone||Park Narodowy Grand Teton|Jackson|gory|Ostre szczyty nad jeziorami Jenny i Jackson, łosie przy drodze.|pl:Park Narodowy Grand Teton|43.7904|-110.6818
+A|yellowstone||Park Narodowy Glacier|West Glacier|gory|Droga Going-to-the-Sun przez lodowcowe doliny Montany.|pl:Park Narodowy Glacier|48.6967|-113.7183
+R|floryda|Miami Beach|3|Art Deco i Ocean Drive|25.7907|-80.1300
+R|floryda|Homestead|1|Everglades: łodzie ślizgowe i aligatory|25.4687|-80.4776
+R|floryda|Key Largo|2|rafa koralowa i snorkeling|25.0865|-80.4473
+R|floryda|Key West|3|zachody słońca na Mallory Square|24.5551|-81.7800
+R|floryda|Naples|2|plaże Zatoki Meksykańskiej|26.1420|-81.7948
+R|floryda|Orlando|2|parki rozrywki i Kennedy Space Center|28.5383|-81.3792
+R|floryda|Orlando|0|wylot z MCO|28.4312|-81.3081
+A|floryda||Key West|Key West|miasto|Najdalej na południe wysunięte miasto USA, dom Hemingwaya i zachody słońca.|pl:Key West|24.5551|-81.7800
+A|floryda||Park Narodowy Everglades|Everglades|natura|Trawiaste bagna z aligatorami, pelikanami i manatami.|pl:Park Narodowy Everglades|25.2866|-80.8987
+A|floryda||Kennedy Space Center|Cape Canaveral|muzeum|Rakiety Saturn V i Atlantis, czasem start na żywo.|pl:Centrum Lotów Kosmicznych imienia Johna F. Kennedy’ego|28.5729|-80.6490
+A|floryda||South Beach|Miami Beach|plaza|Szeroka plaża z kolorowymi budkami ratowników i hotelami Art Deco.|pl:South Beach|25.7826|-80.1341
+A|floryda||Seven Mile Bridge|Marathon|natura|Jedenaście kilometrów mostu nad turkusowym morzem na drodze do Key West.|pl:Seven Mile Bridge|24.7050|-81.1100
+R|nowa-anglia|Nowy Jork|4|Manhattan, Central Park i muzea|40.7128|-74.0060
+R|nowa-anglia|Stowe|2|góry Vermontu i farmy serowarskie|44.4654|-72.6874
+R|nowa-anglia|North Conway|2|Białe Góry i droga Kancamagus|44.0537|-71.1284
+R|nowa-anglia|Bar Harbor|2|park Acadia i homary|44.3876|-68.2039
+R|nowa-anglia|Boston|3|Szlak Wolności, Harvard i Cape Cod|42.3601|-71.0589
+R|nowa-anglia|Boston|0|wylot z BOS|42.3656|-71.0096
+A|nowa-anglia|*|Statua Wolności|Nowy Jork|zabytek|Prom na wyspę Liberty i Ellis Island z widokiem na Manhattan.|pl:Statua Wolności|40.6892|-74.0445
+A|nowa-anglia||Central Park|Nowy Jork|miasto|Zielone serce Manhattanu, obok Metropolitan Museum.|pl:Central Park|40.7829|-73.9654
+A|nowa-anglia||Szlak Wolności|Boston|zabytek|Czerwona linia przez 16 miejsc historii rewolucji amerykańskiej.|en:Freedom Trail|42.3580|-71.0636
+A|nowa-anglia||Park Narodowy Acadia|Bar Harbor|natura|Granitowe wybrzeże Maine i wschód słońca z Cadillac Mountain.|pl:Park Narodowy Acadia|44.3386|-68.2733
+A|nowa-anglia||Wodospad Niagara|Niagara Falls|natura|Wodospady na granicy z Kanadą, rejs łodzią pod kaskady.|pl:Wodospad Niagara|43.0870|-79.0680
+R|atlantyk|Filadelfia|2|Dzwon Wolności i Independence Hall|39.9526|-75.1652
+R|atlantyk|Waszyngton|3|National Mall i muzea Smithsonian|38.9072|-77.0369
+R|atlantyk|Luray|2|park Shenandoah i droga Skyline Drive|38.6654|-78.4594
+R|atlantyk|Asheville|2|Blue Ridge Parkway i posiadłość Biltmore|35.5951|-82.5515
+R|atlantyk|Savannah|2|aleje dębów i historyczne skwery|32.0809|-81.0912
+R|atlantyk|Charleston|2|kolorowe domy i plantacje|32.7765|-79.9311
+R|atlantyk|Charleston|0|wylot z CHS|32.8986|-80.0405
+A|atlantyk||National Mall|Waszyngton|zabytek|Kapitol, pomnik Lincolna i bezpłatne muzea Smithsonian.|pl:National Mall|38.8899|-77.0091
+A|atlantyk||Independence Hall|Filadelfia|zabytek|Sala, w której podpisano Deklarację Niepodległości, obok Dzwon Wolności.|pl:Independence Hall|39.9489|-75.1500
+A|atlantyk||Park Narodowy Shenandoah|Wirginia|gory|Droga widokowa po grzbiecie Blue Ridge, jesienią kolorowe lasy.|pl:Park Narodowy Shenandoah|38.5300|-78.4400
+A|atlantyk||Charleston|Charleston|miasto|Kolorowe kamienice Rainbow Row i kuchnia Południa.|pl:Charleston (Karolina Południowa)|32.7765|-79.9311
+A|atlantyk||Savannah|Savannah|miasto|Skwery w cieniu dębów obwieszonych oplątwą.|pl:Savannah (Georgia)|32.0809|-81.0912
+R|poludnie|Nowy Orlean|4|jazz, kuchnia kreolska i bagna|29.9511|-90.0715
+R|poludnie|Natchez|1|rezydencje nad Missisipi|31.5604|-91.4032
+R|poludnie|Memphis|2|Graceland i blues na Beale Street|35.1495|-90.0490
+R|poludnie|Nashville|3|muzyka country na Broadwayu|36.1627|-86.7816
+R|poludnie|Gatlinburg|3|park Great Smoky Mountains|35.7143|-83.5102
+R|poludnie|Nashville|0|wylot z BNA|36.1263|-86.6774
+A|poludnie||Dzielnica Francuska|Nowy Orlean|miasto|Balkony z kutego żelaza, jazz na Frenchmen Street i beignets.|pl:French Quarter|29.9584|-90.0644
+A|poludnie||Graceland|Memphis|muzeum|Posiadłość Elvisa Presleya z kolekcją aut i strojów.|pl:Graceland|35.0477|-90.0260
+A|poludnie||Country Music Hall of Fame|Nashville|muzeum|Historia muzyki country i legendarne gitary.|en:Country Music Hall of Fame and Museum|36.1582|-86.7760
+A|poludnie||Great Smoky Mountains|Gatlinburg|gory|Najczęściej odwiedzany park narodowy USA, mgły nad grzbietami.|pl:Park Narodowy Great Smoky Mountains|35.6853|-83.5361
+A|poludnie||Oak Alley|Vacherie|zabytek|Plantacja z aleją 300-letnich dębów nad Missisipi.|en:Oak Alley Plantation|30.0040|-90.7780
+R|hawaje|Oahu|4|Waikiki, Pearl Harbor i Diamond Head|21.2793|-157.8292
+R|hawaje|Maui|5|droga do Hany i wschód słońca na Haleakalā|20.7644|-156.4450
+R|hawaje|Wielka Wyspa|4|wulkany i snorkeling z mantami|19.6400|-155.9969
+R|hawaje|Kona|0|wylot z KOA|19.7388|-156.0456
+A|hawaje||Waikiki|Honolulu, Oahu|plaza|Słynna plaża Honolulu z widokiem na krater Diamond Head.|pl:Waikiki|21.2766|-157.8270
+A|hawaje||Pearl Harbor|Oahu|muzeum|Pomnik USS Arizona i muzea wojny na Pacyfiku.|pl:Pearl Harbor|21.3649|-157.9495
+A|hawaje||Park Narodowy Haleakalā|Maui|gory|Krater ponad chmurami, wschód słońca na 3000 m.|pl:Park Narodowy Haleakalā|20.7097|-156.2533
+A|hawaje||Park Narodowy Wulkany Hawajów|Wielka Wyspa|gory|Czynny wulkan Kīlauea, pola lawy i tunele.|pl:Park Narodowy Wulkany Hawaiʻi|19.4194|-155.2885
+A|hawaje|*|Wybrzeże Na Pali|Kauai|natura|Zielone klify nad oceanem, rejs łodzią lub lot helikopterem.|en:Nā Pali Coast State Park|22.1700|-159.6500
+R|alaska|Anchorage|2|przylot i odbiór auta|61.2181|-149.9003
+R|alaska|Denali|3|autobus w głąb parku, niedźwiedzie i karibu|63.7290|-148.8860
+R|alaska|Talkeetna|1|widok na Denali i loty nad lodowcami|62.3209|-150.1066
+R|alaska|Seward|3|rejs po fiordach Kenai|60.1042|-149.4422
+R|alaska|Homer|2|zatoka Kachemak i halibuty|59.6425|-151.5483
+R|alaska|Anchorage|2|lodowiec Matanuska po drodze|61.2181|-149.9003
+R|alaska|Anchorage|0|wylot z ANC|61.1743|-149.9983
+A|alaska||Park Narodowy Denali|Denali|gory|Najwyższa góra Ameryki Północnej i tundra pełna zwierząt.|pl:Park Narodowy Denali|63.7333|-148.9167
+A|alaska||Park Narodowy Kenai Fjords|Seward|natura|Lodowce spływające do morza, wieloryby i maskonury z pokładu.|pl:Park Narodowy Kenai Fjords|59.9200|-149.6500
+A|alaska||Lodowiec Matanuska|Matanuska|natura|Lodowiec dostępny pieszo z przewodnikiem, dwie godziny od Anchorage.|en:Matanuska Glacier|61.7810|-147.7590
+A|alaska||Lodowiec Mendenhall|Juneau|natura|Niebieski lodowiec nad jeziorem tuż przy stolicy Alaski.|pl:Lodowiec Mendenhalla|58.4374|-134.5450
+A|alaska||Park Narodowy Katmai|Brooks Falls|natura|Niedźwiedzie łowiące łososie na wodospadzie, dolot hydroplanem.|pl:Park Narodowy Katmai|58.5545|-155.7790

@@ -1,5 +1,6 @@
 import { CONTINENTS, country, fold, WARSAW } from './countries';
 import { bearing, direction, distanceKm, EARTH_KM, MOON_KM, type Direction, type Point } from './geo';
+import { regionsOf } from './regions';
 import { tripPoint } from './stats';
 import type { Continent, Trip } from './types';
 
@@ -51,7 +52,12 @@ export interface BadgeContext {
   trips: readonly Trip[];
   /** Countries marked visited without any trip. */
   markedOnly: ReadonlySet<string>;
+  /** Region key of each trip that lies in a known region, by trip id. */
+  tripRegions?: Readonly<Record<string, string>>;
 }
+
+/** A country counts as known inside out when every one of its regions (at least 3) has a trip. */
+const MIN_REGIONS_FOR_COMPLETE = 3;
 
 interface Facts {
   visited: Set<string>;
@@ -67,6 +73,7 @@ interface Facts {
   islands: number;
   maxTripsInCountry: number;
   maxRegionsInCountry: number;
+  completeCountries: number;
 }
 
 function facts(ctx: BadgeContext): Facts {
@@ -116,6 +123,12 @@ function facts(ctx: BadgeContext): Facts {
     maxTripsInCountry = Math.max(maxTripsInCountry, list.length);
     maxRegionsInCountry = Math.max(maxRegionsInCountry, new Set(list.map((t) => fold(t.region)).filter(Boolean)).size);
   }
+  const regionKeys = new Set(ctx.trips.map((t) => ctx.tripRegions?.[t.id]).filter((k): k is string => !!k));
+  let completeCountries = 0;
+  for (const iso of new Set(ctx.trips.map((t) => t.iso))) {
+    const all = regionsOf(iso);
+    if (all.length >= MIN_REGIONS_FOR_COMPLETE && all.every((r) => regionKeys.has(r.key))) completeCountries++;
+  }
   return {
     visited,
     continents,
@@ -130,6 +143,7 @@ function facts(ctx: BadgeContext): Facts {
     islands: islandKeys.size,
     maxTripsInCountry,
     maxRegionsInCountry,
+    completeCountries,
   };
 }
 
@@ -205,6 +219,15 @@ export const BADGES: BadgeDef[] = [
   { id: 'islands', group: 'style', glyph: 'WYSPY', name: 'Wyspiarz', description: '5 podróży na wyspy', need: 5, have: (f) => f.islands },
   { id: 'return', group: 'style', glyph: '2×', name: 'Powrót', description: 'Drugi wyjazd do tego samego kraju', need: 2, have: (f) => f.maxTripsInCountry },
   { id: 'regions', group: 'style', glyph: '3 REG', name: 'Odkrywca regionów', description: '3 różne regiony jednego kraju', need: 3, have: (f) => f.maxRegionsInCountry },
+  {
+    id: 'country-complete',
+    group: 'style',
+    glyph: '100%',
+    name: 'Kraj na wylot',
+    description: 'Podróże do wszystkich regionów jednego kraju (np. 7 regionów Hiszpanii)',
+    need: 1,
+    have: (f) => f.completeCountries,
+  },
 ];
 
 export interface BadgeState {
@@ -219,13 +242,13 @@ export function evaluateBadges(ctx: BadgeContext): BadgeState[] {
   const ordered = [...ctx.trips].sort((a, b) => a.from.localeCompare(b.from) || a.createdAt.localeCompare(b.createdAt));
   const earnedAt = new Map<string, string | null>();
   // Badges earned by marked-only countries count from the start, without a date.
-  const start = facts({ trips: [], markedOnly: ctx.markedOnly });
+  const start = facts({ trips: [], markedOnly: ctx.markedOnly, tripRegions: ctx.tripRegions });
   for (const b of BADGES) if (b.have(start) >= b.need) earnedAt.set(b.id, null);
   for (let i = 0; i < ordered.length; i++) {
-    const f = facts({ trips: ordered.slice(0, i + 1), markedOnly: ctx.markedOnly });
+    const f = facts({ trips: ordered.slice(0, i + 1), markedOnly: ctx.markedOnly, tripRegions: ctx.tripRegions });
     for (const b of BADGES) if (!earnedAt.has(b.id) && b.have(f) >= b.need) earnedAt.set(b.id, ordered[i].from);
   }
-  const final = facts({ trips: ordered, markedOnly: ctx.markedOnly });
+  const final = facts({ trips: ordered, markedOnly: ctx.markedOnly, tripRegions: ctx.tripRegions });
   return BADGES.map((def) => {
     const have = def.have(final);
     const done = have >= def.need;

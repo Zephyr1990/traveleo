@@ -1,13 +1,17 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { CountryOutline } from '../components/CountryOutline';
 import { Icon } from '../components/Icon';
+import { AttractionList, RegionTiles, seenCount, usePlaces } from '../components/Places';
 import { dateRange } from '../components/Stamp';
 import { TabBar } from '../components/TabBar';
 import { country, subregionPl } from '../lib/countries';
 import { currencyName, offsetMinutes } from '../lib/facts';
 import { signedPercent } from '../lib/format';
+import { countryAttractions } from '../lib/places';
+import { loadRegionMap, regionsOf, regionWord, type RegionMap } from '../lib/regions';
 import { hrefs } from '../lib/router';
 import { isOwnScore, scoreOf, setScore, setStatus, statusOf, statuses, tripsOf, visited } from '../lib/store';
+import { visitedRegions } from '../lib/tripRegions';
 import type { Country } from '../lib/types';
 
 export function verdict(score: number): string {
@@ -33,9 +37,26 @@ function NumbeoLink({ c }: { c: Country }) {
   );
 }
 
+/** Region boundaries of a country, once loaded. */
+export function useRegionMap(iso: string): RegionMap | null {
+  const [map, setMap] = useState<RegionMap | null>(null);
+  useEffect(() => {
+    let live = true;
+    loadRegionMap(iso)
+      .then((m) => live && setMap(m))
+      .catch(() => undefined);
+    return () => {
+      live = false;
+    };
+  }, [iso]);
+  return map;
+}
+
 export function CountryView({ iso }: { iso: string }) {
   const c = country(iso);
   const [picking, setPicking] = useState(false);
+  const places = usePlaces(iso);
+  const regionMap = useRegionMap(iso);
   if (!c) {
     return (
       <div class="screen paper">
@@ -60,6 +81,11 @@ export function CountryView({ iso }: { iso: string }) {
   const fillLeft = cost >= 0 ? 50 : Math.max(0, 50 + cost / 2);
   const fillWidth = Math.min(50, Math.abs(cost) / 2);
   const long = c.name.length > 14;
+  const regions = regionsOf(c.iso);
+  const visitedR = visitedRegions.value;
+  const word = regionWord(c.iso);
+  const sights = places ? countryAttractions(places, regions.length > 0) : [];
+  const beenRegions = regions.filter((r) => visitedR.has(r.key)).length;
 
   return (
     <div class="country-screen">
@@ -80,13 +106,16 @@ export function CountryView({ iso }: { iso: string }) {
         </span>
       </div>
       <div class="outline-wrap">
-        <CountryOutline country={c} />
+        <CountryOutline country={c} regions={regionMap ? { map: regionMap, regions, visited: visitedR } : null} />
         {isVisited && <span class="visited-stamp">ODWIEDZONY</span>}
       </div>
-      <a class="info-link" href={hrefs.details(c.iso)}>
-        Przed wyjazdem: 16 info
-        <Icon name="next" size={18} stroke={2} />
-      </a>
+      <div class={regions.length > 0 ? 'outline-foot with-hint' : 'outline-foot'}>
+        {regions.length > 0 && <span class="outline-hint">Stuknij numer, żeby otworzyć {word.one}</span>}
+        <a class="info-link" href={hrefs.details(c.iso)}>
+          Przed wyjazdem: 16 info
+          <Icon name="next" size={18} stroke={2} />
+        </a>
+      </div>
 
       <section class="ticket" aria-label="Karta kraju">
         <div class="ticket-head">
@@ -148,6 +177,32 @@ export function CountryView({ iso }: { iso: string }) {
             ))}
           </div>
         </div>
+
+        {sights.length > 0 && (
+          <>
+            <div class="ticket-rule" />
+            <div class="ticket-head-row">
+              <h2 class="ticket-h">Warto zobaczyć</h2>
+              <span class="ticket-count">
+                {seenCount(sights)} z {sights.length} widziane
+              </span>
+            </div>
+            <AttractionList list={sights} showRegion={regions.length > 0} />
+          </>
+        )}
+
+        {regions.length > 0 && (
+          <>
+            <div class="ticket-rule" />
+            <div class="ticket-head-row">
+              <h2 class="ticket-h">{word.many}</h2>
+              <span class="ticket-count">
+                {beenRegions} z {regions.length} odwiedzone
+              </span>
+            </div>
+            <RegionTiles regions={regions} visited={visitedR} />
+          </>
+        )}
 
         {myTrips.length > 0 && (
           <div class="ticket-section">

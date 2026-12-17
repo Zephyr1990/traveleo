@@ -1,0 +1,27 @@
+# Chorwacja. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|istria|*|Rovinj|Rovinj|miasto|Weneckie miasteczko na cyplu z kościołem św. Eufemii.|pl:Rovinj|45.0812|13.6387
+A|istria||Amfiteatr w Puli|Pula|zabytek|Jeden z najlepiej zachowanych rzymskich amfiteatrów.|pl:Amfiteatr w Puli|44.8730|13.8500
+A|istria||Bazylika Eufrazjusza|Poreč|zabytek|Bizantyjskie mozaiki z VI wieku z listy UNESCO.|pl:Bazylika Eufrazjusza w Poreču|45.2286|13.5937
+A|istria||Motovun|Motovun|miasto|Miasteczko na wzgórzu w krainie trufli i wina.|pl:Motovun|45.3360|13.8280
+A|istria||Wyspa Krk|Krk|plaza|Największa wyspa Adriatyku połączona mostem, plaże i miasteczko Krk.|pl:Krk (wyspa)|45.0270|14.5750
+A|zadar|*|Jeziora Plitwickie|Plitvice|natura|Kaskady turkusowych jezior połączonych kładkami, jeden z najpiękniejszych parków Europy.|pl:Park Narodowy Jezior Plitwickich|44.8654|15.5820
+A|zadar|*|Wodospady Krki|Skradin|natura|Szeroki wodospad Skradinski buk i kładki wśród kaskad.|pl:Park Narodowy Krka|43.8040|15.9640
+A|zadar||Organy morskie|Zadar|miasto|Schody na nabrzeżu grające falami i Pozdrowienie Słońca o zmroku.|pl:Morskie organy|44.1170|15.2200
+A|zadar||Katedra św. Jakuba|Szybenik|zabytek|Kamienna katedra z listy UNESCO z galerią głów na fasadzie.|pl:Katedra św. Jakuba w Szybeniku|43.7370|15.8890
+A|zadar||Kornati|Kornati|natura|Archipelag nagich wysp, całodniowe rejsy z Zadaru i Murteru.|pl:Park Narodowy Kornati|43.8000|15.2700
+A|split|*|Pałac Dioklecjana|Split|zabytek|Rzymski pałac, w którym żyje stare miasto Splitu.|pl:Pałac Dioklecjana|43.5081|16.4402
+A|split||Trogir|Trogir|miasto|Średniowieczne miasteczko na wysepce z listy UNESCO.|pl:Trogir|43.5170|16.2510
+A|split||Zlatni Rat|Bol, Brač|plaza|Żwirowy cypel zmieniający kształt z wiatrem.|pl:Zlatni Rat|43.2560|16.6340
+A|split||Hvar|Hvar|miasto|Słoneczna wyspa z twierdzą nad portem i polami lawendy.|pl:Hvar (miasto)|43.1720|16.4420
+A|split||Kanion Cetiny|Omiš|natura|Spływy i rafting rzeką Cetiną wśród skał przy Omišu.|pl:Omiš|43.4440|16.6890
+A|dubrownik|*|Mury Dubrownika|Dubrownik|zabytek|Spacer po murach wokół starego miasta nad Adriatykiem.|en:Walls of Dubrovnik|42.6410|18.1100
+A|dubrownik||Lokrum|Dubrownik|natura|Wysepka z ogrodem botanicznym i pawiami, 15 minut łodzią.|pl:Lokrum|42.6260|18.1210
+A|dubrownik||Korčula|Korčula|miasto|Miasteczko jak rybi szkielet w murach, rodzinne strony Marco Polo.|pl:Korčula (miasto)|42.9620|17.1360
+A|dubrownik||Park Narodowy Mljet|Mljet|natura|Słone jeziora i klasztor na wysepce, rowerem wokół jezior.|pl:Park Narodowy Mljet|42.7700|17.3700
+A|dubrownik||Ston|Ston|zabytek|Najdłuższe mury obronne Europy i ostrygi z zatoki.|pl:Ston|42.8390|17.6970
+A|zagrzeb||Górne Miasto|Zagrzeb|miasto|Kościół św. Marka z kolorowym dachem, kolejka i kawiarnie.|pl:Gornji Grad|45.8150|15.9730
+A|zagrzeb||Varaždin|Varaždin|miasto|Barokowe miasto z zamkiem i ogrodowym cmentarzem.|pl:Varaždin|46.3080|16.3380
+A|zagrzeb||Zamek Trakošćan|Trakošćan|zabytek|Bajkowy zamek na wzgórzu nad jeziorem.|pl:Zamek Trakošćan|46.2600|15.9400
+A|zagrzeb||Kopački rit|Osijek|natura|Rozlewiska Dunaju z tysiącami ptaków, rejsy łodzią.|pl:Kopački rit|45.6000|18.8500
+A|zagrzeb||Rastoke|Slunj|natura|Wioska z młynami wśród wodospadów, jak małe Plitwice.|en:Rastoke|45.1170|15.5850

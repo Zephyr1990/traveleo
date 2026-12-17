@@ -4,9 +4,10 @@ export type Route =
   | { name: 'map' }
   | { name: 'country'; iso: string }
   | { name: 'details'; iso: string }
+  | { name: 'region'; iso: string; id: string }
   | { name: 'countries' }
   | { name: 'passport' }
-  | { name: 'trip'; id: string | null; iso: string | null }
+  | { name: 'trip'; id: string | null; iso: string | null; region?: string }
   | { name: 'stats' }
   | { name: 'collections' }
   | { name: 'collection'; id: string }
@@ -25,7 +26,9 @@ export function parseHash(hash: string): Route {
     case 'country': {
       const iso = (parts[1] ?? '').toUpperCase();
       if (!ISO.test(iso)) return { name: 'map' };
-      return parts[2] === 'info' ? { name: 'details', iso } : { name: 'country', iso };
+      if (parts[2] === 'info') return { name: 'details', iso };
+      if (parts[2] === 'region' && parts[3]) return { name: 'region', iso, id: parts[3] };
+      return { name: 'country', iso };
     }
     case 'countries':
       return { name: 'countries' };
@@ -34,7 +37,8 @@ export function parseHash(hash: string): Route {
     case 'trip':
       if (parts[1] === 'new') {
         const iso = (parts[2] ?? '').toUpperCase();
-        return { name: 'trip', id: null, iso: ISO.test(iso) ? iso : null };
+        if (!ISO.test(iso)) return { name: 'trip', id: null, iso: null };
+        return parts[3] ? { name: 'trip', id: null, iso, region: parts[3] } : { name: 'trip', id: null, iso };
       }
       return parts[1] ? { name: 'trip', id: parts[1], iso: null } : { name: 'trip', id: null, iso: null };
     case 'stats':
@@ -61,9 +65,10 @@ export const hrefs = {
   map: () => '#/',
   country: (iso: string) => `#/country/${iso}`,
   details: (iso: string) => `#/country/${iso}/info`,
+  region: (iso: string, id: string) => `#/country/${iso}/region/${encodeURIComponent(id)}`,
   countries: () => '#/countries',
   passport: () => '#/passport',
-  newTrip: (iso?: string) => (iso ? `#/trip/new/${iso}` : '#/trip/new'),
+  newTrip: (iso?: string, region?: string) => (iso ? `#/trip/new/${iso}${region ? `/${encodeURIComponent(region)}` : ''}` : '#/trip/new'),
   trip: (id: string) => `#/trip/${encodeURIComponent(id)}`,
   stats: () => '#/stats',
   collections: () => '#/collections',
