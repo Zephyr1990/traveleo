@@ -1,13 +1,13 @@
 # Zjednoczone Emiraty Arabskie. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|dubaj|*|Burdż Chalifa|Dubaj|miasto|Najwyższy budynek świata z tarasem na 148. piętrze.|en:Burj Khalifa|25.1972|55.2744
+A|dubaj|*|Burdż Chalifa|Dubaj|miasto|Najwyższy budynek świata z tarasem na 148. piętrze.|pl:Burdż Chalifa|25.1972|55.2744
 A|dubaj||Palm Jumeirah|Dubaj|plaza|Sztuczna wyspa w kształcie palmy z plażami hoteli.|en:Palm Jumeirah|25.1124|55.1390
-A|dubaj||Al Fahidi|Dubaj|zabytek|Stara dzielnica z wieżami wiatrowymi nad zatoką.|en:Al Fahidi Historical Neighbourhood|25.2635|55.2990
+A|dubaj||Al Fahidi|Dubaj|zabytek|Stara dzielnica z wieżami wiatrowymi nad zatoką.|en:Al Bastakiya|25.2635|55.2990
 A|dubaj||Muzeum Przyszłości|Dubaj|muzeum|Futurystyczny torus z wystawami o świecie jutra.|en:Museum of the Future|25.2192|55.2818
-A|dubaj||Jebel Jais|Ras al-Chajma|gory|Najwyższa góra kraju z najdłuższą tyrolką świata.|en:Jebel Jais|25.9500|56.1500
-A|abu-zabi|*|Meczet Szejka Zajida|Abu Zabi|zabytek|Biały marmurowy meczet z ogromnym dywanem i żyrandolami.|en:Sheikh Zayed Grand Mosque|24.4128|54.4750
-A|abu-zabi|*|Luwr Abu Zabi|Abu Zabi|muzeum|Muzeum pod kopułą rzucającą deszcz światła.|en:Louvre Abu Dhabi|24.5337|54.3984
-A|abu-zabi||Ferrari World|Abu Zabi|miasto|Park rozrywki z najszybszą kolejką świata.|en:Ferrari World|24.4837|54.6070
+A|dubaj||Jebel Jais|Ras al-Chajma|gory|Najwyższa góra kraju z najdłuższą tyrolką świata.|pl:Dżabal al-Dżajs|25.9500|56.1500
+A|abu-zabi|*|Meczet Szejka Zajida|Abu Zabi|zabytek|Biały marmurowy meczet z ogromnym dywanem i żyrandolami.|pl:Wielki Meczet Szejka Zajida|24.4128|54.4750
+A|abu-zabi|*|Luwr Abu Zabi|Abu Zabi|muzeum|Muzeum pod kopułą rzucającą deszcz światła.|pl:Luwr Abu Zabi|24.5337|54.3984
+A|abu-zabi||Ferrari World|Abu Zabi|miasto|Park rozrywki z najszybszą kolejką świata.|pl:Ferrari World Abu Dhabi|24.4837|54.6070
 A|abu-zabi||Oaza Liwa|Liwa|natura|Najwyższe wydmy Pustego Kwartału.|en:Liwa Oasis|23.1300|53.7700
 A|abu-zabi||Oaza Al-Ajn|Al-Ajn|natura|Gaje palmowe z tradycyjnym systemem nawadniania.|en:Al Ain Oasis|24.2160|55.7660
 A|fudzajra||Meczet Al-Bidya|Al-Bidya|zabytek|Najstarszy meczet w kraju.|en:Al Bidya Mosque|25.4390|56.3530
