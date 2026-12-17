@@ -1,6 +1,6 @@
 # Uzbekistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Registan|Samarkanda|zabytek|Trzy medresy z błękitnymi mozaikami.|en:Registan|39.6547|66.9758
+A|-||Registan|Samarkanda|zabytek|Trzy medresy z błękitnymi mozaikami.|pl:Registan (Samarkanda)|39.6547|66.9758
 A|-||Szachi Zinda|Samarkanda|zabytek|Aleja mauzoleów z niebieskiej ceramiki.|en:Shah-i-Zinda|39.6630|66.9880
-A|-||Buchara|Buchara|miasto|Kupieckie miasto z minaretem Kalon i kopułami bazarów.|en:Bukhara|39.7747|64.4286
-A|-||Ichan-Kala|Chiwa|zabytek|Miasto-muzeum za glinianymi murami.|en:Itchan Kala|41.3780|60.3600
+A|-||Buchara|Buchara|miasto|Kupieckie miasto z minaretem Kalon i kopułami bazarów.|pl:Buchara|39.7747|64.4286
+A|-||Ichan-Kala|Chiwa|zabytek|Miasto-muzeum za glinianymi murami.|pl:Iczan Kala|41.3780|60.3600

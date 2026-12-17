@@ -1,6 +1,6 @@
 # Liban. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Baalbek|Baalbek|zabytek|Monumentalne rzymskie świątynie Jowisza i Bachusa.|en:Baalbek|34.0069|36.2039
-A|-||Byblos|Byblos|zabytek|Jedno z najstarszych miast świata z portem krzyżowców.|en:Byblos|34.1230|35.6510
-A|-||Grota Jeita|Jeita|natura|Jaskinie krasowe z podziemną rzeką.|en:Jeita Grotto|33.9440|35.6410
-A|-||Cedry Boże|Bszarri|natura|Gaj prastarych cedrów libańskich.|en:Cedars of God|34.2440|36.0490
+A|-||Baalbek|Baalbek|zabytek|Monumentalne rzymskie świątynie Jowisza i Bachusa.|pl:Baalbek|34.0069|36.2039
+A|-||Byblos|Byblos|zabytek|Jedno z najstarszych miast świata z portem krzyżowców.|pl:Byblos|34.1230|35.6510
+A|-||Grota Jeita|Jeita|natura|Jaskinie krasowe z podziemną rzeką.|pl:Grotte de Jeita|33.9440|35.6410
+A|-||Cedry Boże|Bszarri|natura|Gaj prastarych cedrów libańskich.|pl:Las Bożych Cedrów|34.2440|36.0490

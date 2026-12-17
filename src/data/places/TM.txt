@@ -1,6 +1,6 @@
 # Turkmenistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Krater Darwaza|Karakum|natura|Płonący od dekad krater gazowy, Wrota Piekieł.|en:Darvaza gas crater|40.2526|58.4397
-A|-||Merw|Mary|zabytek|Ruiny jednego z największych miast Jedwabnego Szlaku.|en:Merv|37.6600|62.1900
-A|-||Aszchabad|Aszchabad|miasto|Miasto z białego marmuru i złotych pomników.|en:Ashgabat|37.9601|58.3261
-A|-||Kunia-Urgencz|Daszoguz|zabytek|Minarety i mauzolea stolicy Chorezmu.|en:Konye-Urgench|42.3320|59.1520
+A|-||Merw|Mary|zabytek|Ruiny jednego z największych miast Jedwabnego Szlaku.|pl:Antiochia Margiańska|37.6600|62.1900
+A|-||Aszchabad|Aszchabad|miasto|Miasto z białego marmuru i złotych pomników.|pl:Aszchabad|37.9601|58.3261
+A|-||Kunia-Urgencz|Daszoguz|zabytek|Minarety i mauzolea stolicy Chorezmu.|pl:Köneürgenç|42.3320|59.1520

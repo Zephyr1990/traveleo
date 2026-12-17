@@ -1,5 +1,5 @@
 # Bahrajn. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Fort Bahrajn|Manama|zabytek|Ruiny portu Dilmun i portugalski fort.|en:Qal'at al-Bahrain|26.2330|50.5200
-A|-||Meczet Al-Fatih|Manama|zabytek|Jeden z największych meczetów świata.|en:Al Fateh Grand Mosque|26.2190|50.5940
-A|-||Drzewo Życia|Pustynia|natura|Samotne drzewo na pustyni, żyjące bez widocznego źródła wody.|en:Tree of Life (Bahrain)|25.9940|50.5830
+A|-||Fort Bahrajn|Manama|zabytek|Ruiny portu Dilmun i portugalski fort.|pl:Kalat al-Bahrajn|26.2330|50.5200
+A|-||Meczet Al-Fatih|Manama|zabytek|Jeden z największych meczetów świata.|pl:Meczet al-Fatiha w Manamie|26.2190|50.5940
+A|-||Drzewo Życia|Pustynia|natura|Samotne drzewo na pustyni, żyjące bez widocznego źródła wody.|pl:Drzewo Życia (Bahrajn)|25.9940|50.5830

@@ -1,6 +1,6 @@
 # Malediwy. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Atol Baa|Baa|plaza|Rezerwat biosfery UNESCO, zatoka Hanifaru z mantami.|en:Baa Atoll|5.1500|73.0000
-A|-||Atol Ari|Ari|plaza|Rafy z rekinami wielorybimi i wille nad wodą.|en:Alif Alif Atoll|4.0000|72.8500
-A|-||Male|Male|miasto|Kolorowa, gęsto zabudowana stolica na jednej wyspie.|en:Malé|4.1755|73.5093
-A|-||Maafushi|Maafushi|plaza|Lokalna wyspa z tańszymi pensjonatami i plażą.|en:Maafushi|3.9410|73.4900
+A|-||Atol Baa|Baa|plaza|Rezerwat biosfery UNESCO, zatoka Hanifaru z mantami.|pl:Baa|5.1500|73.0000
+A|-||Atol Ari|Ari|plaza|Rafy z rekinami wielorybimi i wille nad wodą.|pl:Alif Alif|4.0000|72.8500
+A|-||Male|Male|miasto|Kolorowa, gęsto zabudowana stolica na jednej wyspie.|pl:Male|4.1755|73.5093
+A|-||Maafushi|Maafushi|plaza|Lokalna wyspa z tańszymi pensjonatami i plażą.|en:Maafushi (Kaafu Atoll)|3.9410|73.4900

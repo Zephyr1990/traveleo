@@ -1,7 +1,7 @@
 # Laos. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Luang Prabang|Luang Prabang|miasto|Dawna stolica królewska z klasztorami, z listy UNESCO.|en:Luang Prabang|19.8856|102.1347
+A|-||Luang Prabang|Luang Prabang|miasto|Dawna stolica królewska z klasztorami, z listy UNESCO.|pl:Luang Prabang|19.8856|102.1347
 A|-||Wodospady Kuang Si|Luang Prabang|natura|Turkusowe kaskady w dżungli.|en:Kuang Si Falls|19.7490|101.9920
-A|-||Równina Dzbanów|Phonsavan|zabytek|Pola z setkami prehistorycznych kamiennych dzbanów.|en:Plain of Jars|19.4310|103.1520
-A|-||Vang Vieng|Vang Vieng|natura|Krasowe góry nad rzeką Nam Song.|en:Vang Vieng|18.9235|102.4478
-A|-||Si Phan Don|Don Det|natura|Cztery tysiące wysepek na Mekongu i wodospady Khone.|en:Si Phan Don|14.0000|105.8600
+A|-||Równina Dzbanów|Phonsavan|zabytek|Pola z setkami prehistorycznych kamiennych dzbanów.|pl:Równina Dzbanów|19.4310|103.1520
+A|-||Vang Vieng|Vang Vieng|natura|Krasowe góry nad rzeką Nam Song.|pl:Vang Vieng|18.9235|102.4478
+A|-||Si Phan Don|Don Det|natura|Cztery tysiące wysepek na Mekongu i wodospady Khone.|pl:Si Phan Don|14.0000|105.8600

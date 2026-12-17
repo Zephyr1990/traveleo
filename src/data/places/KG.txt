@@ -1,6 +1,6 @@
 # Kirgistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Issyk-kul|Czołpon-Ata|natura|Wielkie górskie jezioro, które nigdy nie zamarza.|en:Issyk-Kul|42.4300|77.2800
-A|-||Jezioro Song-kul|Naryn|natura|Noclegi w jurtach na wysokogórskich pastwiskach.|en:Song-Kul|41.8500|75.1300
+A|-||Issyk-kul|Czołpon-Ata|natura|Wielkie górskie jezioro, które nigdy nie zamarza.|pl:Issyk-kul|42.4300|77.2800
+A|-||Jezioro Song-kul|Naryn|natura|Noclegi w jurtach na wysokogórskich pastwiskach.|en:Song-Köl|41.8500|75.1300
 A|-||Park Narodowy Ała-Arcza|Biszkek|gory|Lodowce i szczyty tuż za stolicą.|en:Ala Archa National Park|42.5600|74.4800
-A|-||Wieża Burana|Tokmok|zabytek|Minaret dawnego miasta na Jedwabnym Szlaku.|en:Burana Tower|42.7460|75.2500
+A|-||Wieża Burana|Tokmok|zabytek|Minaret dawnego miasta na Jedwabnym Szlaku.|pl:Wieża Burana|42.7460|75.2500

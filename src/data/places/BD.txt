@@ -1,6 +1,6 @@
 # Bangladesz. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Sundarbany|Mongla|natura|Największy las namorzynowy świata, siedlisko tygrysa bengalskiego.|en:Sundarbans|22.0000|89.5000
+A|-||Sundarbany|Mongla|natura|Największy las namorzynowy świata, siedlisko tygrysa bengalskiego.|pl:Sundarbany|22.0000|89.5000
 A|-||Cox's Bazar|Cox's Bazar|plaza|Bardzo długa naturalna piaszczysta plaża nad Zatoką Bengalską.|en:Cox's Bazar Beach|21.4270|91.9800
 A|-||Meczet Sześćdziesięciu Kopuł|Bagerhat|zabytek|Piętnastowieczny meczet z listy UNESCO.|en:Sixty Dome Mosque|22.6740|89.7420
 A|-||Stare Dhaka|Dhaka|miasto|Fort Lalbagh, Pałac Różowy i zatłoczone bazary.|en:Old Dhaka|23.7190|90.3880

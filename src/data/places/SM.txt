@@ -1,5 +1,5 @@
 # San Marino. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Guaita|San Marino|zabytek|Najstarsza z trzech wież na szczycie Monte Titano.|en:Guaita|43.9360|12.4460
-A|-||Palazzo Pubblico|San Marino|zabytek|Neogotycki ratusz ze zmianą warty.|en:Palazzo Pubblico (San Marino)|43.9370|12.4460
-A|-||Monte Titano|San Marino|gory|Szlak grzbietem z widokiem na Adriatyk.|en:Monte Titano|43.9330|12.4500
+A|-||Palazzo Pubblico|San Marino|zabytek|Neogotycki ratusz ze zmianą warty.|pl:Palazzo Pubblico (San Marino)|43.9370|12.4460
+A|-||Monte Titano|San Marino|gory|Szlak grzbietem z widokiem na Adriatyk.|pl:Monte Titano|43.9330|12.4500

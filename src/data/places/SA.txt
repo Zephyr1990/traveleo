@@ -1,5 +1,5 @@
 # Arabia Saudyjska. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Hegra|AlUla|zabytek|Nabatejskie grobowce wykute w skałach.|en:Hegra (Mada'in Salih)|26.7920|37.9530
-A|-||Ad-Dirijja|Rijad|zabytek|Gliniane miasto, kolebka państwa Saudów.|en:Diriyah|24.7340|46.5750
+A|-||Hegra|AlUla|zabytek|Nabatejskie grobowce wykute w skałach.|pl:Mada’in Salih|26.7920|37.9530
+A|-||Ad-Dirijja|Rijad|zabytek|Gliniane miasto, kolebka państwa Saudów.|pl:Ad-Dirijja|24.7340|46.5750
 A|-||Stare Miasto w Dżuddzie|Dżudda|zabytek|Domy z koralowca z drewnianymi balkonami.|en:Al-Balad, Jeddah|21.4850|39.1860

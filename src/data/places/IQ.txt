@@ -1,5 +1,5 @@
 # Irak. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Babilon|Al-Hilla|zabytek|Ruiny stolicy Nabuchodonozora.|en:Babylon|32.5420|44.4210
-A|-||Zigurat w Ur|Nasirijja|zabytek|Sumeryjska świątynia sprzed 4000 lat.|en:Ziggurat of Ur|30.9630|46.1030
-A|-||Cytadela w Irbilu|Irbil|zabytek|Jedno z najdłużej zamieszkanych miejsc świata.|en:Erbil Citadel|36.1910|44.0090
+A|-||Babilon|Al-Hilla|zabytek|Ruiny stolicy Nabuchodonozora.|pl:Babilon|32.5420|44.4210
+A|-||Zigurat w Ur|Nasirijja|zabytek|Sumeryjska świątynia sprzed 4000 lat.|pl:Ziggurat w Ur|30.9630|46.1030
+A|-||Cytadela w Irbilu|Irbil|zabytek|Jedno z najdłużej zamieszkanych miejsc świata.|pl:Cytadela w Irbilu|36.1910|44.0090

@@ -1,7 +1,7 @@
 # Izrael. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Stare Miasto w Jerozolimie|Jerozolima|zabytek|Ściana Płaczu, Bazylika Grobu Pańskiego i Kopuła na Skale.|en:Old City of Jerusalem|31.7767|35.2345
-A|-||Masada|Morze Martwe|zabytek|Twierdza Heroda na płaskowyżu nad Morzem Martwym.|en:Masada|31.3156|35.3536
-A|-||Morze Martwe|Ein Bokek|natura|Unoszenie się na najbardziej słonej wodzie świata.|en:Dead Sea|31.2000|35.3700
-A|-||Tel Awiw|Tel Awiw|plaza|Plaże, Białe Miasto Bauhausu i stara Jafa.|en:Tel Aviv|32.0853|34.7818
-A|-||Ogrody Bahaitów|Hajfa|zabytek|Tarasowe ogrody na zboczu Karmelu.|en:Terraces of the Baháʼí Faith|32.8140|34.9870
+A|-||Stare Miasto w Jerozolimie|Jerozolima|zabytek|Ściana Płaczu, Bazylika Grobu Pańskiego i Kopuła na Skale.|pl:Stare Miasto (Jerozolima)|31.7767|35.2345
+A|-||Masada|Morze Martwe|zabytek|Twierdza Heroda na płaskowyżu nad Morzem Martwym.|pl:Masada|31.3156|35.3536
+A|-||Morze Martwe|Ein Bokek|natura|Unoszenie się na najbardziej słonej wodzie świata.|pl:Morze Martwe|31.2000|35.3700
+A|-||Tel Awiw|Tel Awiw|plaza|Plaże, Białe Miasto Bauhausu i stara Jafa.|pl:Tel Awiw-Jafa|32.0853|34.7818
+A|-||Ogrody Bahaitów|Hajfa|zabytek|Tarasowe ogrody na zboczu Karmelu.|pl:Świątynie Bahá’i w Hajfie i zachodniej Galilei|32.8140|34.9870

@@ -1,7 +1,7 @@
 # Gruzja. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Tbilisi|Tbilisi|miasto|Stare miasto, łaźnie siarkowe i twierdza Narikała.|en:Tbilisi|41.6938|44.8015
-A|-||Cminda Sameba|Stepancminda|gory|Kościół pod Kazbekiem.|en:Gergeti Trinity Church|42.6620|44.6200
+A|-||Tbilisi|Tbilisi|miasto|Stare miasto, łaźnie siarkowe i twierdza Narikała.|pl:Tbilisi|41.6938|44.8015
+A|-||Cminda Sameba|Stepancminda|gory|Kościół pod Kazbekiem.|pl:Cminda Sameba|42.6620|44.6200
 A|-||Uszguli|Swanetia|gory|Wioska z wieżami obronnymi pod Szcharą.|en:Ushguli|42.9170|43.0160
-A|-||Mccheta|Mccheta|zabytek|Dawna stolica z katedrą Sweticchoweli i klasztorem Dżwari.|en:Mtskheta|41.8450|44.7200
-A|-||Wardzia|Aspindza|zabytek|Skalne miasto-klasztor królowej Tamary.|en:Vardzia|41.3810|43.2840
+A|-||Mccheta|Mccheta|zabytek|Dawna stolica z katedrą Sweticchoweli i klasztorem Dżwari.|pl:Mccheta|41.8450|44.7200
+A|-||Wardzia|Aspindza|zabytek|Skalne miasto-klasztor królowej Tamary.|pl:Wardzia|41.3810|43.2840

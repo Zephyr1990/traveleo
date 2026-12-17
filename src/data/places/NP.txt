@@ -1,7 +1,7 @@
 # Nepal. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Dolina Katmandu|Katmandu|zabytek|Plac Durbar, Swayambhunath i Bhaktapur.|en:Kathmandu Valley|27.7000|85.3200
-A|-||Pokhara|Pokhara|miasto|Jezioro Phewa z widokiem na Annapurnę.|en:Pokhara|28.2096|83.9856
-A|-||Park Narodowy Chitwan|Sauraha|natura|Nosorożce i słonie w nizinnej dżungli.|en:Chitwan National Park|27.5000|84.3333
-A|-||Baza pod Everestem|Namche Bazar|gory|Trekking przez krainę Szerpów pod najwyższy szczyt świata.|en:Sagarmatha National Park|27.9500|86.9000
-A|-||Lumbini|Lumbini|zabytek|Miejsce narodzin Buddy.|en:Lumbini|27.4833|83.2767
+A|-||Dolina Katmandu|Katmandu|zabytek|Plac Durbar, Swayambhunath i Bhaktapur.|pl:Kotlina Katmandu|27.7000|85.3200
+A|-||Pokhara|Pokhara|miasto|Jezioro Phewa z widokiem na Annapurnę.|pl:Pokhara|28.2096|83.9856
+A|-||Park Narodowy Chitwan|Sauraha|natura|Nosorożce i słonie w nizinnej dżungli.|pl:Park Narodowy Ćitwan|27.5000|84.3333
+A|-||Baza pod Everestem|Namche Bazar|gory|Trekking przez krainę Szerpów pod najwyższy szczyt świata.|pl:Park Narodowy Sagarmatha|27.9500|86.9000
+A|-||Lumbini|Lumbini|zabytek|Miejsce narodzin Buddy.|pl:Lumbini|27.4833|83.2767

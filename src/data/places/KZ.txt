@@ -1,6 +1,6 @@
 # Kazachstan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Kanion Szaryn|Ałmaty|natura|Czerwony kanion z Doliną Zamków.|en:Charyn Canyon|43.3500|79.0800
-A|-||Jeziora Kołsaj|Saty|natura|Górskie jeziora w lasach świerkowych Tienszanu.|en:Kolsai Lakes|42.9370|78.3260
-A|-||Bajterek|Astana|miasto|Wieża-symbol futurystycznej stolicy.|en:Bayterek (tower)|51.1283|71.4305
-A|-||Mauzoleum Jasawiego|Turkiestan|zabytek|Timurydzkie mauzoleum z turkusową kopułą.|en:Mausoleum of Khoja Ahmed Yasawi|43.2930|68.2710
+A|-||Kanion Szaryn|Ałmaty|natura|Czerwony kanion z Doliną Zamków.|pl:Kanion Szaryński|43.3500|79.0800
+A|-||Jeziora Kołsaj|Saty|natura|Górskie jeziora w lasach świerkowych Tienszanu.|en:Kolsay Lakes National Park|42.9370|78.3260
+A|-||Bajterek|Astana|miasto|Wieża-symbol futurystycznej stolicy.|pl:Bäjterek|51.1283|71.4305
+A|-||Mauzoleum Jasawiego|Turkiestan|zabytek|Timurydzkie mauzoleum z turkusową kopułą.|pl:Mauzoleum Chodży Ahmada Jasawiego|43.2930|68.2710

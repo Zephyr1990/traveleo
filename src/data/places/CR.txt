@@ -5,7 +5,7 @@ A|srodek||Wulkan Poás|Alajuela|gory|Krater z turkusowym, kwaśnym jeziorem.|pl:
 A|srodek||Río Celeste|Bijagua|natura|Błękitna rzeka i wodospad w parku wulkanu Tenorio.|en:Tenorio Volcano National Park|10.7000|-85.0000
 A|srodek||Bazylika w Cartago|Cartago|zabytek|Sanktuarium patronki Kostaryki.|en:Basilica of Our Lady of the Angels, Cartago|9.8640|-83.9130
 A|guanacaste||Rincón de la Vieja|Liberia|gory|Parujące błota, gorące źródła i wodospady.|pl:Rincón de la Vieja|10.8300|-85.3240
-A|guanacaste||Tamarindo|Tamarindo|plaza|Kurort surferów z zachodami słońca nad Pacyfikiem.|en:Tamarindo, Costa Rica|10.2990|-85.8410
+A|guanacaste||Tamarindo|Tamarindo|plaza|Kurort surferów z zachodami słońca nad Pacyfikiem.|pl:Tamarindo|10.2990|-85.8410
 A|guanacaste||Nosara|Nosara|plaza|Spokojne plaże, joga i żółwie w Ostional.|en:Nosara|9.9800|-85.6500
 A|pacyfik|*|Park Narodowy Manuel Antonio|Quepos|natura|Plaże w dżungli z leniwcami i małpami.|pl:Park Narodowy Manuel Antonio|9.3920|-84.1370
 A|pacyfik|*|Monteverde|Monteverde|natura|Mglisty las z wiszącymi mostami i kolibrami.|pl:Monteverde (obszar chroniony)|10.3000|-84.8000

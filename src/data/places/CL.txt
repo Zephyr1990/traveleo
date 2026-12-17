@@ -7,7 +7,7 @@ A|atakama||Salar de Atacama|San Pedro de Atacama|natura|Solnisko z flamingami w 
 A|santiago|*|Valparaíso|Valparaíso|miasto|Kolorowe wzgórza, windy i murale portowego miasta.|pl:Valparaíso|-33.0472|-71.6127
 A|santiago||Wzgórze San Cristóbal|Santiago|miasto|Kolejka na wzgórze z widokiem na Andy.|en:San Cristóbal Hill|-33.4250|-70.6330
 A|santiago||Dolina Colchagua|Santa Cruz|natura|Winnice carménère pod Andami.|pl:Santa Cruz (Chile)|-34.6390|-71.3650
-A|santiago||Dolina Elqui|Vicuña|natura|Pisco, obserwatoria i najczystsze niebo do oglądania gwiazd.|en:Elqui Province|-30.0300|-70.5000
+A|santiago||Dolina Elqui|Vicuña|natura|Pisco, obserwatoria i najczystsze niebo do oglądania gwiazd.|pl:Elqui|-30.0300|-70.5000
 A|jeziora|*|Wulkan Osorno|Puerto Varas|gory|Idealny stożek nad jeziorem Llanquihue.|pl:Osorno (wulkan)|-41.1000|-72.4930
 A|jeziora||Wulkan Villarrica|Pucón|gory|Czynny wulkan z jeziorem lawy, wejście z przewodnikiem.|pl:Villarrica (wulkan)|-39.4200|-71.9400
 A|jeziora||Kościoły na Chiloé|Castro|zabytek|Drewniane kościoły z listy UNESCO na wyspie Chiloé.|pl:Kościoły drewniane w Chiloé|-42.4800|-73.7600

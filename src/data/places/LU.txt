@@ -1,6 +1,6 @@
 # Luksemburg. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Kazamaty Bock|Luksemburg|zabytek|Podziemne korytarze twierdzy nad doliną Alzette.|en:Bock (Luxembourg)|49.6120|6.1370
-A|-||Stare Miasto Luksemburga|Luksemburg|miasto|Fortyfikacje i dzielnica Grund w dolinie.|en:Luxembourg City|49.6116|6.1319
-A|-||Zamek Vianden|Vianden|zabytek|Bajkowy zamek na wzgórzu nad rzeką Our.|en:Vianden Castle|49.9350|6.2020
+A|-||Stare Miasto Luksemburga|Luksemburg|miasto|Fortyfikacje i dzielnica Grund w dolinie.|pl:Luksemburg (miasto)|49.6116|6.1319
+A|-||Zamek Vianden|Vianden|zabytek|Bajkowy zamek na wzgórzu nad rzeką Our.|pl:Zamek Vianden|49.9350|6.2020
 A|-||Mullerthal|Echternach|natura|Mała Szwajcaria: skalne wąwozy i szlaki.|en:Mullerthal|49.7900|6.3000
