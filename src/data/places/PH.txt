@@ -1,0 +1,37 @@
+# Filipiny: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|palawan|Puerto Princesa|2|podziemna rzeka i zatoka Honda|9.7392|118.7353
+R|palawan|Port Barton|2|spokojna wioska i rejs po wysepkach|10.4060|119.1640
+R|palawan|El Nido|5|rejsy A i C po lagunach Bacuit, plaża Nacpan|11.1956|119.4075
+R|palawan|Coron|4|prom z El Nido, jezioro Kayangan i wraki|11.9986|120.2043
+R|palawan|Coron|0|lot do Manili i wylot|12.1215|120.1000
+A|palawan|*|Podziemna rzeka Puerto Princesa|Sabang|natura|Łodzią przez kilometrową jaskinię z rzeką wpadającą do morza.|pl:Park Narodowy Rzeki Podziemnej Puerto Princesa|10.1926|118.9264
+A|palawan|*|Laguny El Nido|El Nido|plaza|Wapienne wyspy archipelagu Bacuit, ukryte laguny i plaże.|en:El Nido, Palawan|11.1440|119.3190
+A|palawan||Wyspa Coron|Coron|natura|Jezioro Kayangan wśród skał, nurkowanie na japońskich wrakach.|en:Coron Island|11.9650|120.2270
+A|palawan||Port Barton|San Vicente|plaza|Senna wioska bez tłumów, rejsy na pobliskie wysepki.|en:San Vicente, Palawan|10.4060|119.1640
+A|palawan||Park Safari Calauit|Busuanga|natura|Żyrafy i zebry sprowadzone z Afryki na filipińskiej wyspie.|en:Calauit Safari Park|12.2850|119.8730
+R|visayas|Cebu|1|przylot i stare miasto|10.3157|123.8854
+R|visayas|Moalboal|3|ławica sardynek tuż przy brzegu, wodospad Kawasan|9.9500|123.3970
+R|visayas|Siquijor|2|wodospady i spokojne plaże|9.2000|123.5500
+R|visayas|Bohol|3|Wzgórza Czekoladowe, wyraki i plaże Panglao|9.5640|123.7720
+R|visayas|Boracay|4|White Beach i rejs wokół wyspy|11.9670|121.9240
+R|visayas|Boracay|0|wylot z Caticlan|11.9245|121.9540
+A|visayas|*|Wzgórza Czekoladowe|Bohol|natura|Ponad tysiąc stożkowych wzgórz, które w porze suchej brązowieją.|pl:Wzgórza Czekoladowe|9.8300|124.1700
+A|visayas|*|Boracay|Aklan|plaza|White Beach z drobnym białym piaskiem i zachodami słońca.|en:Boracay|11.9670|121.9240
+A|visayas||Wodospad Kawasan|Badian|natura|Turkusowe kaskady w dżungli, kanioning z góry rzeki.|en:Kawasan Falls|9.8040|123.3740
+A|visayas||Siquijor|Siquijor|plaza|Mała wyspa z wodospadami, starymi kościołami i pustymi plażami.|pl:Siquijor|9.2000|123.5500
+A|visayas||Moalboal|Cebu|plaza|Wielka ławica sardynek i żółwie kilka metrów od plaży.|en:Moalboal|9.9500|123.3970
+R|luzon|Manila|2|Intramuros i dzielnica Makati|14.5995|120.9842
+R|luzon|Banaue|2|nocnym autobusem w góry, punkty widokowe na tarasy|16.9180|121.0590
+R|luzon|Batad|2|wioska w amfiteatrze tarasów, wodospad Tappiya|16.8800|121.1300
+R|luzon|Sagada|3|wiszące trumny, jaskinie i chłodne lasy sosnowe|17.0830|120.9000
+R|luzon|Vigan|2|kolonialna ulica Calle Crisologo|17.5747|120.3869
+R|luzon|Pagudpud|2|plaże północnego krańca Luzonu|18.5610|120.7870
+R|luzon|Laoag|0|lot do Manili i wylot|18.1781|120.5319
+A|luzon|*|Tarasy ryżowe Banaue|Ifugao|natura|Dwutysięczne tarasy ryżowe wykute w zboczach Kordylierów.|pl:Tarasy ryżowe w Banaue|16.9200|121.0600
+A|luzon||Vigan|Ilocos Sur|zabytek|Najlepiej zachowane hiszpańskie miasto kolonialne w Azji.|pl:Vigan (Filipiny)|17.5747|120.3869
+A|luzon||Intramuros|Manila|zabytek|Hiszpańskie miasto w murach z katedrą i fortem Santiago.|pl:Intramuros|14.5896|120.9747
+A|luzon||Sagada|Mountain Province|zabytek|Wiszące trumny na skałach, jaskinie i górskie lasy.|en:Sagada|17.0830|120.9000
+A|luzon||Wulkan Taal|Batangas|gory|Wulkan na wyspie w jeziorze, widok z grzbietu Tagaytay.|pl:Taal (wulkan)|14.0020|120.9930

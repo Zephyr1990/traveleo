@@ -71,6 +71,17 @@ test('a two-week area of the USA has a day-by-day route', async ({ page }) => {
   await expect(page.getByText('14 dni · 13 nocy')).toBeVisible();
 });
 
+test('South-East Asia has two-week areas with routes too', async ({ page }) => {
+  await page.goto('./#/country/TH');
+  await expect(page.getByRole('heading', { name: 'obszary na 2 tygodnie' })).toBeVisible();
+  await expect(page.locator('.region-tile')).toHaveCount(3);
+  await page.locator('.region-tile', { hasText: 'Morze Andamańskie' }).click();
+  await expect(page.getByText('TH · OBSZAR 2/3')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Trasa na 14 dni' })).toBeVisible();
+  await expect(page.locator('.route')).toContainText('Dzień 14: Krabi, prom na ląd i wylot');
+  await expect(page.getByRole('link', { name: 'Wikipedia ↗' }).first()).toHaveAttribute('href', /pl\.wikipedia\.org/);
+});
+
 test('trips are matched to regions from what was typed', async ({ page }) => {
   await seed(page, {
     trips: [

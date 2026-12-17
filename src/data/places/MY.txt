@@ -1,0 +1,36 @@
+# Malezja: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|kl-malakka|Kuala Lumpur|3|Petronas Towers, Jaskinie Batu, kuchnia uliczna|3.1390|101.6869
+R|kl-malakka|Malakka|2|kolonialne centrum i nocny targ Jonker Street|2.1896|102.2501
+R|kl-malakka|Taman Negara|3|najstarszy las deszczowy, kładka w koronach drzew|4.3830|102.4000
+R|kl-malakka|Cameron Highlands|3|plantacje herbaty i chłodne szlaki|4.4700|101.3800
+R|kl-malakka|Ipoh|2|murale, świątynie w jaskiniach i kawa|4.5975|101.0901
+R|kl-malakka|Kuala Lumpur|0|powrót pociągiem i wylot|2.7456|101.7072
+A|kl-malakka|*|Petronas Towers|Kuala Lumpur|zabytek|Bliźniacze wieże z mostem na 41. piętrze i widokiem na miasto.|pl:Petronas Towers|3.1579|101.7116
+A|kl-malakka|*|Jaskinie Batu|Gombak|zabytek|Kolorowe schody i złoty posąg boga Murugana przed świątynią w jaskini.|pl:Jaskinie Batu|3.2379|101.6840
+A|kl-malakka||Malakka|Malakka|miasto|Holenderski czerwony plac, chińskie kamienice i nocny targ.|pl:Malakka (miasto)|2.1940|102.2490
+A|kl-malakka||Cameron Highlands|Pahang|natura|Zielone wzgórza plantacji herbaty i chłodny klimat.|pl:Wyżyna Camerona|4.4700|101.3800
+A|kl-malakka||Taman Negara|Pahang|natura|Las deszczowy starszy niż Amazonia, rejsy łodzią i nocne wycieczki.|pl:Taman Negara|4.3830|102.4000
+R|penang-langkawi|George Town|4|kamienice, murale i street food|5.4141|100.3288
+R|penang-langkawi|Langkawi|4|kolejka na Gunung Mat Cincang i plaże|6.3500|99.8000
+R|penang-langkawi|Kota Bharu|1|lot przez Kuala Lumpur, nocny targ|6.1254|102.2381
+R|penang-langkawi|Wyspy Perhentian|4|snorkeling z żółwiami i rekinami rafowymi|5.9200|102.7300
+R|penang-langkawi|Kota Bharu|0|lot do Kuala Lumpur i wylot|6.1669|102.2930
+A|penang-langkawi|*|George Town|Penang|miasto|Chińskie kamienice, murale i najlepsze jedzenie uliczne w Malezji.|pl:George Town (Malezja)|5.4141|100.3288
+A|penang-langkawi||Wzgórze Penang|Penang|gory|Kolejka na wzgórze z widokiem na George Town i świątynia Kek Lok Si obok.|en:Penang Hill|5.4240|100.2690
+A|penang-langkawi||Langkawi Sky Bridge|Langkawi|gory|Wiszący most nad dżunglą, na górę wjeżdża się kolejką.|pl:Langkawi Sky Bridge|6.3860|99.6620
+A|penang-langkawi||Langkawi|Kedah|plaza|Wyspy z plażami Cenang i Tanjung Rhu oraz rejsami wśród namorzynów.|pl:Langkawi|6.3500|99.8000
+A|penang-langkawi|*|Wyspy Perhentian|Terengganu|plaza|Turkusowa woda, rafy i żółwie; od listopada do lutego zamknięte.|en:Perhentian Islands|5.9200|102.7300
+R|borneo|Kota Kinabalu|2|nadmorskie miasto i wyspy parku Tunku Abdul Rahman|5.9804|116.0735
+R|borneo|Kinabalu|2|park narodowy u stóp góry|6.0090|116.5430
+R|borneo|Sandakan|2|orangutany w Sepilok i niedźwiedzie malajskie|5.8640|117.9490
+R|borneo|Kinabatangan|3|rejsy rzeką: nosacze, słonie i dzioborożce|5.5000|118.2000
+R|borneo|Kuching|4|park Bako, orangutany w Semenggoh, nabrzeże|1.5535|110.3593
+R|borneo|Kuching|0|wylot|1.4847|110.3470
+A|borneo|*|Góra Kinabalu|Sabah|gory|Najwyższy szczyt Malezji, wejście z noclegiem w schronisku.|pl:Kinabalu|6.0750|116.5580
+A|borneo||Ośrodek Sepilok|Sandakan|natura|Orangutany przychodzące na karmienie z lasu deszczowego.|en:Sepilok Orangutan Rehabilitation Centre|5.8640|117.9490
+A|borneo||Rzeka Kinabatangan|Sabah|natura|Rejsy o świcie i zmierzchu, nosacze i słonie karłowate na brzegach.|en:Kinabatangan River|5.5000|118.2000
+A|borneo||Park Narodowy Bako|Kuching|natura|Klify, plaże i nosacze w najstarszym parku Sarawaku.|pl:Park Narodowy Bako|1.7160|110.4670
+A|borneo||Park Narodowy Gunung Mulu|Sarawak|natura|Jedne z największych jaskiń świata i ostre wapienne iglice.|pl:Park Narodowy Gunung Mulu|4.0490|114.9300

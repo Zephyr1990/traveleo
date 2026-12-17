@@ -1,0 +1,39 @@
+# Indonezja: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|bali-lombok|Ubud|4|tarasy ryżowe, Małpi Las i świątynie w głębi wyspy|-8.5069|115.2625
+R|bali-lombok|Nusa Penida|2|klif Kelingking i snorkeling z mantami|-8.7278|115.5444
+R|bali-lombok|Gili Air|3|wyspa bez samochodów, żółwie przy plaży|-8.3580|116.0820
+R|bali-lombok|Kuta Lombok|2|puste plaże południowego Lomboku|-8.8930|116.2770
+R|bali-lombok|Uluwatu|2|świątynia na klifie i plaże Bukit|-8.8149|115.0884
+R|bali-lombok|Denpasar|0|wylot|-8.7482|115.1675
+A|bali-lombok|*|Świątynia Tanah Lot|Bali|zabytek|Hinduska świątynia na skale w morzu, najpiękniejsza o zachodzie słońca.|pl:Tanah Lot|-8.6212|115.0868
+A|bali-lombok||Tarasy ryżowe Tegallalang|Ubud|natura|Zielone tarasy ryżowe w dolinie na północ od Ubud.|en:Tegallalang|-8.4333|115.2790
+A|bali-lombok||Nusa Penida|Bali|plaza|Klif Kelingking w kształcie dinozaura i turkusowe zatoki.|en:Nusa Penida|-8.7500|115.4740
+A|bali-lombok||Wyspy Gili|Lombok|plaza|Trzy małe wyspy bez samochodów, rafy i żółwie przy brzegu.|en:Gili Islands|-8.3500|116.0500
+A|bali-lombok|*|Wulkan Rinjani|Lombok|gory|Drugi najwyższy wulkan Indonezji z jeziorem kraterowym, wejście 2-3 dni.|pl:Rinjani|-8.4110|116.4570
+R|jawa|Dżakarta|1|przylot i nocleg przy lotnisku|-6.1256|106.6559
+R|jawa|Yogyakarta|4|Borobudur, Prambanan i pałac sułtana|-7.7956|110.3695
+R|jawa|Solo|1|kraton i batik|-7.5755|110.8243
+R|jawa|Malang|2|kolonialne miasto i kawa|-7.9666|112.6326
+R|jawa|Bromo|2|wschód słońca nad kalderą Tengger|-7.9425|112.9530
+R|jawa|Banyuwangi|3|nocne wejście na Ijen i błękitne płomienie|-8.2192|114.3691
+R|jawa|Banyuwangi|0|lot do Dżakarty albo prom na Bali|-8.3105|114.3402
+A|jawa|*|Borobudur|Magelang|zabytek|Największa buddyjska świątynia świata, płaskorzeźby i stupy nad dżunglą.|pl:Borobudur|-7.6079|110.2038
+A|jawa||Prambanan|Yogyakarta|zabytek|Smukłe hinduskie świątynie z IX wieku.|pl:Prambanan|-7.7520|110.4915
+A|jawa|*|Wulkan Bromo|Jawa Wschodnia|gory|Dymiący krater w morzu piasku, wschód słońca z punktu Penanjakan.|pl:Bromo|-7.9425|112.9530
+A|jawa||Wulkan Ijen|Banyuwangi|gory|Turkusowe kwaśne jezioro i nocą niebieskie płomienie siarki.|pl:Ijen|-8.0580|114.2420
+A|jawa||Kraton w Yogyakarcie|Yogyakarta|zabytek|Pałac sułtanów Yogyakarty z gamelanem i tańcem jawajskim.|pl:Keraton (Yogyakarta)|-7.8053|110.3642
+R|komodo-flores|Labuan Bajo|3|przylot, zachody słońca nad wyspami|-8.4964|119.8877
+R|komodo-flores|Park Narodowy Komodo|2|rejs z noclegiem na łodzi: Padar, Komodo, Pink Beach|-8.5500|119.4800
+R|komodo-flores|Ruteng|1|pajęcze pola ryżowe Cancar|-8.6110|120.4610
+R|komodo-flores|Bajawa|2|tradycyjne wioski Ngada i gorące źródła|-8.7853|120.9740
+R|komodo-flores|Moni|2|wschód słońca nad jeziorami Kelimutu|-8.7445|121.8170
+R|komodo-flores|Maumere|3|plaże i nurkowanie przed powrotem|-8.6199|122.2111
+R|komodo-flores|Maumere|0|lot na Bali i wylot|-8.6407|122.2368
+A|komodo-flores|*|Park Narodowy Komodo|Komodo|natura|Warany z Komodo na wolności, różowe plaże i rafy pełne mant.|pl:Park Narodowy Komodo|-8.5500|119.4800
+A|komodo-flores||Wyspa Padar|Komodo|gory|Punkt widokowy nad trzema zatokami o różnych kolorach piasku.|en:Padar, Indonesia|-8.6530|119.5680
+A|komodo-flores||Kelimutu|Flores|gory|Trzy jeziora kraterowe, każde w innym kolorze.|pl:Keli Mutu|-8.7700|121.8200
+A|komodo-flores||Wae Rebo|Flores|zabytek|Wioska stożkowych domów Manggarai w górach, dojście pieszo.|en:Waerebo|-8.7690|120.2840
+A|komodo-flores||Labuan Bajo|Flores|miasto|Portowe miasteczko, baza rejsów do parku Komodo i zachody słońca nad wyspami.|pl:Labuan Bajo|-8.4964|119.8877

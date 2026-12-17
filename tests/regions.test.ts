@@ -108,7 +108,9 @@ describe('places data', () => {
       for (const a of p.attractions) {
         if (map && a.region) {
           const shape = map.shapes.find((s) => s.properties.id === a.region)!;
-          expect(near(shape, a.lon, a.lat, 25), `${a.key} in ${a.region}`).toBe(true);
+          // Natural Earth 10m leaves out small islands (Ko Tao, Phi Phi), so areas allow the route tolerance.
+          const km = AREA_COUNTRIES.has(iso) ? 40 : 25;
+          expect(near(shape, a.lon, a.lat, km), `${a.key} in ${a.region}`).toBe(true);
         } else {
           const shape = countryShape(w, iso)!;
           expect(near(shape, a.lon, a.lat, 25), `${a.key} in ${iso}`).toBe(true);
@@ -187,6 +189,22 @@ describe('finding the region of a trip', () => {
     expect(hasRegions('ES')).toBe(true);
     expect(hasRegions('PL')).toBe(false);
     expect(regionsOf('US').every((r) => r.area)).toBe(true);
+    for (const iso of ['TH', 'VN', 'ID', 'PH', 'MY', 'KH']) expect(regionsOf(iso).every((r) => r.area && r.days === '14'), iso).toBe(true);
+  });
+
+  it('places South-East Asian trips in their two-week area', async () => {
+    expect(regionFromText(regionsOf('TH'), 'Ko Samui')).toBe('zatoka');
+    expect(regionFromText(regionsOf('TH'), 'Phuket i Krabi')).toBe('andamany');
+    expect(regionFromText(regionsOf('TH'), 'Chiang Mai')).toBe('bangkok-polnoc');
+    expect(regionFromText(regionsOf('VN'), 'Hoi An')).toBe('srodek');
+    expect(regionFromText(regionsOf('ID'), 'Gili Trawangan')).toBe('bali-lombok');
+    expect(regionFromText(regionsOf('MY'), 'Kota Kinabalu')).toBe('borneo');
+    expect(regionFromText(regionsOf('KH'), 'Siem Reap')).toBe('angkor');
+    const th = (await loadRegionMap('TH'))!.shapes as RegionShape[];
+    expect(regionAt(th, 99.84, 10.1)).toBe('zatoka'); // Ko Tao: the island itself is missing from the boundaries
+    expect(regionAt(th, 102.0, 16.4)).toBeNull(); // Khon Kaen, Isan: in no area
+    const ph = (await loadRegionMap('PH'))!.shapes as RegionShape[];
+    expect(regionAt(ph, 119.41, 11.2)).toBe('palawan'); // El Nido
   });
 });
 
