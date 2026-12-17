@@ -1,0 +1,18 @@
+# Oman. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|maskat|*|Wielki Meczet Sułtana Kabusa|Maskat|zabytek|Meczet z jednym z największych dywanów świata.|en:Sultan Qaboos Grand Mosque|23.5840|58.3890
+A|maskat|*|Fort Nizwa|Nizwa|zabytek|Okrągła wieża fortu i piątkowy targ kóz.|en:Nizwa Fort|22.9330|57.5300
+A|maskat||Jebel Shams|Al-Hamra|gory|Wielki Kanion Arabii i szlak po krawędzi.|en:Jebel Shams|23.2370|57.2630
+A|maskat||Fort Bahla|Bahla|zabytek|Gliniana twierdza wpisana na listę UNESCO.|en:Bahla Fort|22.9640|57.3010
+A|maskat||Mutrah|Maskat|miasto|Suk i nadmorska promenada stolicy.|en:Mutrah|23.6200|58.5660
+A|wybrzeze|*|Wadi Shab|Tiwi|natura|Turkusowe baseny w kanionie i ukryty wodospad w jaskini.|en:Wadi Shab|22.8370|59.2420
+A|wybrzeze||Pustynia Wahiba|Bidiyah|natura|Czerwone wydmy i obozy beduińskie.|en:Wahiba Sands|22.0000|58.7500
+A|wybrzeze||Wadi Bani Khalid|Wadi Bani Khalid|natura|Zielona oaza z basenami przez cały rok.|en:Wadi Bani Khalid|22.6100|59.0900
+A|wybrzeze||Ras al Jinz|Ras al-Hadd|natura|Nocne obserwacje żółwi składających jaja.|en:Ras al Jinz|22.4240|59.8330
+A|dhofar||Salala|Salala|miasto|Palmy kokosowe, plaże i zielony monsun latem.|en:Salalah|17.0150|54.0920
+A|dhofar||Wadi Darbat|Taqah|natura|Wodospady i jeziora w porze monsunu.|en:Wadi Darbat|17.1000|54.4500
+A|dhofar||Al-Baleed|Salala|zabytek|Ruiny portu szlaku kadzidłowego.|en:Al-Baleed|17.0080|54.1270
+A|dhofar||Khor Rori|Taqah|zabytek|Starożytny port kadzidła nad laguną.|en:Khor Rori|17.0390|54.4330
+A|musandam||Fort Chasab|Chasab|zabytek|Portugalski fort nad zatoką.|en:Khasab Castle|26.1810|56.2480
+A|musandam||Fiordy Musandamu|Chasab|natura|Rejs tradycyjną łodzią dau wśród delfinów.|en:Musandam Peninsula|26.2000|56.3000
+A|musandam||Jebel Harim|Chasab|gory|Najwyższy szczyt półwyspu z widokiem na fiordy.|en:Jebel Harim|25.9800|56.2200

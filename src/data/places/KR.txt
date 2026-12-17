@@ -1,0 +1,24 @@
+# Korea Południowa. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|seul|*|Pałac Gyeongbokgung|Seul|zabytek|Główny pałac dynastii Joseon ze zmianą warty.|en:Gyeongbokgung|37.5796|126.9770
+A|seul||Wioska Bukchon|Seul|zabytek|Tradycyjne domy hanok między pałacami.|en:Bukchon Hanok Village|37.5826|126.9831
+A|seul||Twierdza Hwaseong|Suwon|zabytek|Mury i bramy twierdzy z XVIII wieku.|en:Hwaseong Fortress|37.2871|127.0119
+A|seul||Strefa zdemilitaryzowana|Panmundżom|zabytek|Granica z Koreą Północną, zwiedzanie z wycieczką.|en:Joint Security Area|37.9560|126.6770
+A|seul||N Seoul Tower|Seul|miasto|Wieża na górze Namsan z widokiem na miasto.|en:N Seoul Tower|37.5512|126.9882
+A|gangwon|*|Seoraksan|Sokcho|gory|Granitowe szczyty, kolejka i jesienne kolory.|en:Seoraksan|38.1190|128.4650
+A|gangwon||Gangneung|Gangneung|plaza|Plaże, kawiarnie nad morzem i jezioro Gyeongpo.|en:Gangneung|37.7519|128.8761
+A|gangwon||Wyspa Nami|Chuncheon|natura|Aleje drzew z serialu Zimowa sonata.|en:Namiseom|37.7900|127.5250
+A|gangwon||Pyeongchang|Pyeongchang|gory|Kurorty olimpijskie i górskie wioski.|en:Pyeongchang County|37.3700|128.3900
+A|poludnie|*|Świątynia Bulguksa|Gyeongju|zabytek|Buddyjska świątynia z VIII wieku i grota Seokguram.|en:Bulguksa|35.7900|129.3320
+A|poludnie||Haedong Yonggungsa|Busan|zabytek|Świątynia na skałach nad morzem.|en:Haedong Yonggungsa|35.1883|129.2233
+A|poludnie||Wioska Gamcheon|Busan|miasto|Kolorowe domki na zboczu nad portem.|en:Gamcheon Culture Village|35.0975|129.0106
+A|poludnie||Wioska Hahoe|Andong|zabytek|Wioska rodów arystokratycznych w zakolu rzeki.|en:Hahoe Folk Village|36.5390|128.5180
+A|poludnie||Targ Jagalchi|Busan|miasto|Największy targ rybny Korei.|en:Jagalchi Market|35.0966|129.0306
+A|zachod||Wioska hanok w Jeonju|Jeonju|zabytek|Setki domów hanok i kolebka bibimbapu.|en:Jeonju Hanok Village|35.8150|127.1530
+A|zachod||Plantacje herbaty Boseong|Boseong|natura|Zielone tarasy herbaty na wzgórzach.|en:Boseong County|34.7130|127.0800
+A|zachod||Zatoka Suncheon|Suncheon|natura|Mokradła z trzcinami i żurawiami.|en:Suncheon Bay|34.8600|127.5100
+A|zachod||Zabytki Baekje|Buyeo|zabytek|Pozostałości dawnego królestwa Baekje.|en:Baekje Historic Areas|36.2770|126.9100
+A|jeju|*|Seongsan Ilchulbong|Seogwipo|gory|Krater wulkanu nad morzem, wschód słońca.|en:Seongsan Ilchulbong|33.4580|126.9420
+A|jeju||Hallasan|Jeju|gory|Najwyższa góra Korei Południowej.|en:Hallasan|33.3617|126.5292
+A|jeju||Jaskinia Manjanggul|Jeju|natura|Długi tunel lawowy.|en:Manjanggul|33.5280|126.7710
+A|jeju||Wodospad Jeongbang|Seogwipo|natura|Wodospad spadający wprost do morza.|en:Jeongbang Falls|33.2450|126.5720

@@ -1,0 +1,31 @@
+# Turcja. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|stambul|*|Hagia Sophia|Stambuł|zabytek|Bizantyjska bazylika z VI wieku z ogromną kopułą.|en:Hagia Sophia|41.0086|28.9802
+A|stambul|*|Błękitny Meczet|Stambuł|zabytek|Meczet sułtana Ahmeda z sześcioma minaretami.|en:Sultan Ahmed Mosque|41.0054|28.9768
+A|stambul||Pałac Topkapı|Stambuł|zabytek|Siedziba sułtanów z haremem i skarbcem.|en:Topkapı Palace|41.0115|28.9834
+A|stambul||Wielki Bazar|Stambuł|miasto|Jeden z najstarszych krytych bazarów świata.|en:Grand Bazaar, Istanbul|41.0107|28.9681
+A|stambul||Cysterna Bazyliki|Stambuł|zabytek|Podziemny zbiornik z kolumnami i głowami Meduzy.|en:Basilica Cistern|41.0084|28.9779
+A|egejskie|*|Efez|Selçuk|zabytek|Ruiny rzymskiego miasta z Biblioteką Celsusa.|en:Ephesus|37.9411|27.3419
+A|egejskie|*|Pamukkale|Pamukkale|natura|Białe trawertynowe tarasy i ruiny Hierapolis.|en:Pamukkale|37.9240|29.1230
+A|egejskie||Ölüdeniz|Fethiye|plaza|Błękitna laguna i loty paralotnią z Babadağ.|en:Ölüdeniz|36.5500|29.1150
+A|egejskie||Zamek w Bodrum|Bodrum|zabytek|Zamek joannitów z Muzeum Archeologii Podwodnej.|en:Bodrum Castle|37.0320|27.4290
+A|egejskie||Troja|Çanakkale|zabytek|Ruiny Troi Homera i drewniany koń.|en:Troy|39.9573|26.2390
+A|antalya||Kaleiçi|Antalya|miasto|Stare miasto Antalyi z portem i Bramą Hadriana.|en:Kaleiçi|36.8841|30.7056
+A|antalya||Teatr w Aspendos|Serik|zabytek|Najlepiej zachowany teatr rzymski świata.|en:Aspendos|36.9390|31.1720
+A|antalya||Side|Side|zabytek|Świątynia Apolla nad morzem w starożytnym porcie.|en:Side, Turkey|36.7670|31.3890
+A|antalya||Kaş|Kaş|plaza|Spokojne miasteczko, nurkowanie i zatoczki.|en:Kaş|36.2020|29.6370
+A|antalya||Kekova|Demre|natura|Zatopione miasto oglądane z łodzi lub kajaka.|en:Kekova|36.1880|29.8590
+A|kapadocja|*|Göreme|Göreme|natura|Kominy wróżek, kościoły w skałach i loty balonem o świcie.|en:Göreme National Park|38.6430|34.8300
+A|kapadocja||Podziemne miasto Derinkuyu|Derinkuyu|zabytek|Ośmiopoziomowe miasto wykute w skale.|en:Derinkuyu underground city|38.3730|34.7350
+A|kapadocja||Dolina Ihlara|Ihlara|natura|Kanion z rzeką i skalnymi kościołami.|en:Ihlara Valley|38.2440|34.3010
+A|kapadocja||Muzeum Mevlany|Konya|muzeum|Mauzoleum Rumiego i wirujących derwiszów.|en:Mevlana Museum|37.8708|32.5050
+A|kapadocja||Anıtkabir|Ankara|zabytek|Mauzoleum Atatürka.|en:Anıtkabir|39.9250|32.8370
+A|morze-czarne||Klasztor Sumela|Maçka|zabytek|Klasztor przyklejony do skalnej ściany nad lasem.|en:Sümela Monastery|40.6900|39.6580
+A|morze-czarne||Uzungöl|Çaykara|natura|Górskie jezioro z meczetem wśród lasów.|en:Uzungöl|40.6190|40.2890
+A|morze-czarne||Safranbolu|Safranbolu|miasto|Osmańskie drewniane domy, wpisane na listę UNESCO.|en:Safranbolu|41.2500|32.6940
+A|morze-czarne||Amasra|Amasra|miasto|Port na półwyspie z genueńskimi murami.|en:Amasra|41.7460|32.3860
+A|wschod||Göbekli Tepe|Şanlıurfa|zabytek|Najstarsza znana świątynia świata.|en:Göbekli Tepe|37.2232|38.9224
+A|wschod||Góra Nemrut|Adıyaman|zabytek|Kamienne głowy bogów na szczycie góry.|en:Mount Nemrut|37.9810|38.7410
+A|wschod||Mardin|Mardin|miasto|Kamienne miasto nad Mezopotamią.|en:Mardin|37.3130|40.7350
+A|wschod||Ani|Kars|zabytek|Ruiny średniowiecznej stolicy Armenii.|en:Ani|40.5080|43.5720
+A|wschod||Ararat|Doğubayazıt|gory|Najwyższy szczyt Turcji, góra arki Noego.|en:Mount Ararat|39.7020|44.2990

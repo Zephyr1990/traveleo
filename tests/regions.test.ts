@@ -221,6 +221,21 @@ describe('finding the region of a trip', () => {
     expect(await at('MD', 29.63, 46.84, 0)).toBeNull(); // Tiraspol: Transnistria is left out
     expect(await at('LT', 21.0, 55.3)).toBe('wybrzeze'); // Nida
   });
+
+  it('splits Japan, Korea, Taiwan, Turkey and Arabia', async () => {
+    expect(regionFromText(regionsOf('JP'), 'Kioto i Nara')).toBe('kansai');
+    expect(regionFromText(regionsOf('TR'), 'Kapadocja')).toBe('kapadocja');
+    expect(regionFromText(regionsOf('KR'), 'Jeju')).toBe('jeju');
+    const at = async (iso: string, lon: number, lat: number, toleranceKm?: number) =>
+      regionAt((await loadRegionMap(iso))!.shapes as RegionShape[], lon, lat, toleranceKm);
+    expect(await at('JP', 141.35, 43.06)).toBe('hokkaido'); // Sapporo
+    expect(await at('JP', 127.68, 26.21)).toBe('okinawa'); // Naha
+    expect(await at('TR', 28.98, 41.01)).toBe('stambul');
+    expect(await at('TW', 121.62, 24.16)).toBe('wschod'); // Taroko
+    expect(await at('TW', 118.32, 24.44, 0)).toBeNull(); // Kinmen is left out
+    expect(await at('AE', 55.27, 25.2)).toBe('dubaj');
+    expect(await at('OM', 56.25, 26.18)).toBe('musandam'); // Khasab
+  });
 });
 
 describe('card outline', () => {
