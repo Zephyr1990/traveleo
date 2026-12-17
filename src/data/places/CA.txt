@@ -1,0 +1,42 @@
+# Kanada: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|zachod|*|Jezioro Louise|Lake Louise|natura|Turkusowe jezioro pod lodowcem Victoria.|en:Lake Louise (Alberta)|51.4170|-116.2170
+A|zachod|*|Jezioro Moraine|Lake Louise|natura|Jezioro w Dolinie Dziesięciu Szczytów, widok z banknotu.|pl:Moraine (jezioro)|51.3217|-116.1860
+A|zachod||Icefields Parkway|Banff i Jasper|gory|Droga wśród lodowców, jedna z najpiękniejszych na świecie.|en:Icefields Parkway|52.2200|-117.2200
+A|zachod||Jezioro Maligne|Jasper|natura|Rejs na wysepkę Spirit Island.|en:Maligne Lake|52.6800|-117.5400
+A|zachod||Stanley Park|Vancouver|miasto|Park nad oceanem z promenadą i totemami.|en:Stanley Park|49.3043|-123.1443
+R|zachod|Calgary|1|przylot i odbiór auta|51.0447|-114.0719
+R|zachod|Banff|4|Lake Louise, Moraine Lake i gondola na Sulphur Mountain|51.1784|-115.5708
+R|zachod|Jasper|3|Icefields Parkway, lodowiec Athabasca i jezioro Maligne|52.8737|-118.0814
+R|zachod|Clearwater|1|wodospady parku Wells Gray|51.6500|-120.0333
+R|zachod|Whistler|2|gondola Peak 2 Peak i górskie jeziora|50.1163|-122.9574
+R|zachod|Vancouver|2|Stanley Park, Granville Island i most Capilano|49.2827|-123.1207
+R|zachod|Vancouver|0|wylot z YVR|49.1967|-123.1815
+A|wschod|*|Wodospad Niagara|Niagara Falls|natura|Podkowa Wodospadu Kanadyjskiego z bliska z łodzi.|pl:Niagara (wodospad)|43.0799|-79.0747
+A|wschod|*|Stare Miasto w Quebecu|Quebec|miasto|Jedyne miasto z murami na północ od Meksyku i Château Frontenac.|pl:Vieux-Québec|46.8123|-71.2075
+A|wschod||CN Tower|Toronto|miasto|Wieża z przeszkloną podłogą nad Toronto.|pl:CN Tower|43.6426|-79.3871
+A|wschod||Wzgórze Parlamentu|Ottawa|zabytek|Neogotycki parlament nad rzeką Ottawą.|en:Parliament Hill|45.4236|-75.7009
+A|wschod||Bazylika Notre-Dame|Montreal|zabytek|Niebiesko-złote wnętrze neogotyckiej bazyliki.|pl:Bazylika Notre-Dame w Montrealu|45.5045|-73.5561
+R|wschod|Toronto|3|CN Tower, Distillery District i wyspy|43.6532|-79.3832
+R|wschod|Niagara-on-the-Lake|1|wodospad Niagara i winnice|43.2550|-79.0710
+R|wschod|Kingston|1|rejs po Tysiącu Wysp|44.2312|-76.4860
+R|wschod|Ottawa|2|Wzgórze Parlamentu i kanał Rideau|45.4215|-75.6972
+R|wschod|Mont-Tremblant|2|jeziora i lasy Laurentydów|46.1185|-74.5962
+R|wschod|Quebec|2|starówka, Château Frontenac i wodospad Montmorency|46.8139|-71.2080
+R|wschod|Montreal|2|Stare Miasto, Mont Royal i bajgle|45.5017|-73.5673
+R|wschod|Montreal|0|wylot z YUL|45.4706|-73.7408
+A|atlantyk|*|Cabot Trail|Cape Breton|natura|Widokowa pętla nad klifami wyspy Cape Breton.|en:Cabot Trail|46.8000|-60.6500
+A|atlantyk||Peggy's Cove|Peggy's Cove|zabytek|Rybacka wioska z latarnią na granitowych skałach.|en:Peggy's Cove|44.4920|-63.9170
+A|atlantyk||Skały Hopewell|Hopewell Cape|natura|Skały-doniczki, wokół których przy odpływie chodzi się po dnie zatoki Fundy.|en:Hopewell Rocks|45.8170|-64.5770
+A|atlantyk||Lunenburg|Lunenburg|miasto|Kolorowe miasteczko portowe z listy UNESCO.|pl:Lunenburg|44.3770|-64.3090
+A|atlantyk||Zielone Szczyty|Cavendish|zabytek|Farma z powieści o Ani z Zielonego Wzgórza.|en:Green Gables (Prince Edward Island)|46.4900|-63.3830
+R|atlantyk|Halifax|2|port, cytadela i Peggy's Cove|44.6488|-63.5752
+R|atlantyk|Lunenburg|2|kolorowy port z listy UNESCO|44.3770|-64.3090
+R|atlantyk|Annapolis Royal|1|ogrody i fort nad zatoką Fundy|44.7420|-65.5170
+R|atlantyk|Alma|2|park Fundy i skały Hopewell przy odpływie|45.6000|-64.9500
+R|atlantyk|Charlottetown|2|Wyspa Księcia Edwarda, plaże i Zielone Szczyty|46.2382|-63.1311
+R|atlantyk|Baddeck|3|pętla Cabot Trail na Cape Breton|46.1000|-60.7500
+R|atlantyk|Halifax|1|powrót nad morze|44.6488|-63.5752
+R|atlantyk|Halifax|0|wylot z YHZ|44.8808|-63.5086

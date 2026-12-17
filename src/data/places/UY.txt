@@ -1,0 +1,13 @@
+# Urugwaj. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|montevideo|*|Colonia del Sacramento|Colonia|zabytek|Portugalskie brukowane uliczki nad La Platą.|pl:Colonia del Sacramento|-34.4710|-57.8440
+A|montevideo||Rambla w Montevideo|Montevideo|miasto|22 km nadmorskiej promenady.|pl:Rambla de Montevideo|-34.9100|-56.1700
+A|montevideo||Palacio Salvo|Montevideo|zabytek|Ikona miasta przy Placu Niepodległości.|pl:Palacio Salvo|-34.9060|-56.1990
+A|montevideo||Mercado del Puerto|Montevideo|miasto|Hala z parrillami i grillowaną wołowiną.|en:Mercado del Puerto|-34.9060|-56.2120
+A|wybrzeze|*|Punta del Este|Punta del Este|plaza|Elegancki kurort z rzeźbą dłoni na plaży.|pl:Punta del Este|-34.9620|-54.9500
+A|wybrzeze||Casapueblo|Punta Ballena|zabytek|Biały dom-rzeźba artysty Carlosa Páeza Vilaró.|en:Casapueblo|-34.9070|-55.0450
+A|wybrzeze|*|Cabo Polonio|Rocha|plaza|Wioska bez prądu wśród wydm, z koloniami uchatek.|en:Cabo Polonio|-34.4000|-53.7800
+A|wybrzeze||Twierdza Santa Teresa|Rocha|zabytek|Portugalska twierdza w nadmorskim parku.|en:Fortaleza de Santa Teresa|-33.9800|-53.5500
+A|interior||Termas del Daymán|Salto|natura|Baseny z gorącą wodą termalną.|en:Termas del Daymán|-31.4500|-57.9000
+A|interior||Fray Bentos|Fray Bentos|zabytek|Dawne zakłady mięsne wpisane na listę UNESCO.|pl:Fray Bentos|-33.1160|-58.3010
+A|interior||Zapora Salto Grande|Salto|zabytek|Zapora na rzece Urugwaj z widokiem na Argentynę.|en:Salto Grande Dam|-31.2750|-57.9380

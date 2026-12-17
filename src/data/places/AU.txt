@@ -1,0 +1,68 @@
+# Australia: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|sydney|*|Opera w Sydney|Sydney|zabytek|Żagle opery nad zatoką i Harbour Bridge obok.|pl:Sydney Opera House|-33.8568|151.2153
+A|sydney||Plaża Bondi|Sydney|plaza|Słynna plaża surferów i nadmorski szlak do Coogee.|pl:Plaża Bondi|-33.8908|151.2743
+A|sydney||Trzy Siostry|Katoomba|gory|Skały nad doliną Gór Błękitnych.|pl:Three Sisters (Australia)|-33.7320|150.3120
+A|sydney||Hunter Valley|Pokolbin|natura|Najstarszy region winiarski Australii.|pl:Hunter (region)|-32.7800|151.3000
+A|sydney||Jervis Bay|Huskisson|plaza|Najbielszy piasek świata i delfiny.|pl:Zatoka Jervis|-35.0700|150.7300
+R|sydney|Sydney|4|Opera, Harbour Bridge, Bondi i prom do Manly|-33.8688|151.2093
+R|sydney|Katoomba|2|Góry Błękitne i Trzy Siostry|-33.7120|150.3110
+R|sydney|Canberra|1|parlament i Australian War Memorial|-35.2809|149.1300
+R|sydney|Jervis Bay|2|najbielszy piasek i delfiny|-35.0350|150.6900
+R|sydney|Hunter Valley|1|winnice i degustacje|-32.7800|151.3000
+R|sydney|Port Stephens|2|wydmy Stockton i delfiny|-32.7200|152.1000
+R|sydney|Sydney|1|ostatni wieczór nad zatoką|-33.8688|151.2093
+R|sydney|Sydney|0|wylot z SYD|-33.9399|151.1753
+A|queensland|*|Wielka Rafa Koralowa|Cairns|natura|Największa rafa świata, snorkeling z łodzi lub z Green Island.|pl:Wielka Rafa Koralowa|-16.7600|145.9700
+A|queensland|*|Whitehaven Beach|Wyspy Whitsunday|plaza|Biały krzemionkowy piasek i turkusowa zatoka Hill Inlet.|en:Whitehaven Beach|-20.2820|149.0390
+A|queensland||Las Daintree|Cape Tribulation|natura|Najstarszy las deszczowy świata schodzący do rafy.|en:Daintree Rainforest|-16.1700|145.4200
+A|queensland||K'gari|Hervey Bay|natura|Największa piaszczysta wyspa świata z jeziorami.|pl:K’gari|-25.2500|153.1500
+A|queensland||Park Narodowy Noosa|Noosa|natura|Nadmorski szlak z koalami i delfinami.|en:Noosa National Park|-26.3800|153.1100
+R|queensland|Brisbane|2|nabrzeże South Bank i koale w Lone Pine|-27.4698|153.0251
+R|queensland|Noosa|2|park narodowy i plaże Sunshine Coast|-26.3980|153.0910
+R|queensland|Hervey Bay|2|wyprawa terenówką na K'gari|-25.2880|152.8530
+R|queensland|Airlie Beach|3|rejs na wyspy Whitsunday i Whitehaven Beach|-20.2680|148.7180
+R|queensland|Cairns|2|snorkeling na Wielkiej Rafie|-16.9186|145.7781
+R|queensland|Port Douglas|2|las Daintree i Cape Tribulation|-16.4840|145.4650
+R|queensland|Cairns|0|wylot z CNS|-16.8858|145.7552
+A|melbourne|*|Dwunastu Apostołów|Port Campbell|natura|Wapienne kolumny w oceanie przy Great Ocean Road.|pl:Dwunastu Apostołów (Australia)|-38.6655|143.1050
+A|melbourne||Melbourne|Melbourne|miasto|Zaułki z kawiarniami, sztuka uliczna i sport.|pl:Melbourne|-37.8136|144.9631
+A|melbourne||Park Narodowy Grampians|Halls Gap|gory|Skalne grzbiety, wodospady i kangury.|pl:The Grampians (Australia)|-37.2100|142.4000
+A|melbourne||Wineglass Bay|Coles Bay|plaza|Zatoka w kształcie kieliszka w parku Freycinet.|pl:Park Narodowy Freycineta|-42.1600|148.3000
+A|melbourne||Cradle Mountain|Tasmania|gory|Górskie jezioro Dove i wombaty.|pl:Cradle Mountain|-41.6850|145.9510
+R|melbourne|Melbourne|3|zaułki z kawiarniami, Federation Square i plaża St Kilda|-37.8136|144.9631
+R|melbourne|Lorne|1|początek Great Ocean Road|-38.5410|143.9700
+R|melbourne|Port Campbell|1|Dwunastu Apostołów o zachodzie słońca|-38.6190|142.9960
+R|melbourne|Halls Gap|2|szczyty i kangury w Grampians|-37.1370|142.5190
+R|melbourne|Hobart|2|targ Salamanca i muzeum MONA|-42.8821|147.3272
+R|melbourne|Coles Bay|2|Wineglass Bay w parku Freycinet|-42.1230|148.2830
+R|melbourne|Cradle Mountain|2|szlak wokół jeziora Dove|-41.5960|145.9300
+R|melbourne|Launceston|0|wąwóz Cataract i wylot|-41.5450|147.2140
+A|centrum|*|Uluru|Yulara|natura|Święta czerwona skała, najpiękniejsza o zachodzie słońca.|pl:Uluru|-25.3444|131.0369
+A|centrum||Kings Canyon|Watarrka|natura|Wędrówka po krawędzi kanionu z ogrodem Eden.|en:Kings Canyon (Northern Territory)|-24.2500|131.5700
+A|centrum||Park Narodowy Kakadu|Jabiru|natura|Malowidła Aborygenów, wodospady i krokodyle.|pl:Park Narodowy Kakadu|-12.8300|132.6500
+A|centrum||Wyspa Kangura|Kingscote|natura|Kangury, uchatki i skały Remarkable Rocks.|pl:Wyspa Kangura|-35.8000|137.2000
+A|centrum||Dolina Barossa|Tanunda|natura|Słynny region win shiraz pod Adelajdą.|pl:Dolina Barossa|-34.5300|138.9500
+R|centrum|Adelajda|2|centrum, plaża Glenelg i Adelaide Hills|-34.9285|138.6007
+R|centrum|Wyspa Kangura|2|kangury, foki i Remarkable Rocks|-35.7750|137.2140
+R|centrum|Barossa|1|winnice Barossa Valley|-34.5600|138.9500
+R|centrum|Uluru|2|zachód słońca nad Uluru i Kata Tjuta|-25.2400|130.9850
+R|centrum|Kings Canyon|1|wędrówka po krawędzi kanionu|-24.2500|131.5100
+R|centrum|Alice Springs|2|góry MacDonnell i Simpsons Gap|-23.6980|133.8807
+R|centrum|Darwin|1|targ o zachodzie słońca|-12.4634|130.8456
+R|centrum|Kakadu|2|malowidła naskalne i rejs po Yellow Water|-12.6800|132.8300
+R|centrum|Darwin|0|wylot z DRW|-12.4147|130.8770
+A|zachod||Rafa Ningaloo|Exmouth|natura|Pływanie z rekinami wielorybimi tuż przy plaży.|pl:Rafa Ningaloo|-22.6000|113.6500
+A|zachod||Pinnacles|Cervantes|natura|Tysiące wapiennych iglic na żółtym piasku.|pl:Pinnacles Desert|-30.6050|115.1580
+A|zachod||Margaret River|Margaret River|natura|Winnice, jaskinie i fale dla surferów.|pl:Margaret River|-33.9550|115.0750
+A|zachod||Wyspa Rottnest|Fremantle|plaza|Uśmiechnięte kuoki i zatoczki do snorkelingu.|pl:Rottnest|-32.0060|115.5120
+A|zachod||Shark Bay|Monkey Mia|natura|Delfiny przypływające do brzegu i stromatolity.|pl:Zatoka Rekina|-25.9000|113.8000
+R|zachod|Perth|3|Kings Park, Fremantle i wyspa Rottnest z kuokkami|-31.9505|115.8605
+R|zachod|Margaret River|3|winnice, jaskinie i plaże surferów|-33.9550|115.0750
+R|zachod|Cervantes|1|wapienne iglice Pinnacles|-30.4990|115.0640
+R|zachod|Kalbarri|2|Okno Natury i klify|-27.7110|114.1650
+R|zachod|Monkey Mia|2|delfiny w Shark Bay|-25.7930|113.7170
+R|zachod|Exmouth|2|snorkeling na rafie Ningaloo|-21.9310|114.1280
+R|zachod|Exmouth|0|lot z Learmonth do Perth|-22.2356|114.0886

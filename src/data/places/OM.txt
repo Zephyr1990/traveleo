@@ -13,6 +13,6 @@ A|dhofar||Salala|Salala|miasto|Palmy kokosowe, plaże i zielony monsun latem.|pl
 A|dhofar||Wadi Darbat|Taqah|natura|Wodospady i jeziora w porze monsunu.|en:Taqah|17.1000|54.4500
 A|dhofar||Al-Baleed|Salala|zabytek|Ruiny portu szlaku kadzidłowego.|en:Al-Baleed|17.0080|54.1270
 A|dhofar||Khor Rori|Taqah|zabytek|Starożytny port kadzidła nad laguną.|en:Khor Rori|17.0390|54.4330
-A|musandam||Fort Chasab|Chasab|zabytek|Portugalski fort nad zatoką.|en:Khasab|26.1810|56.2480
+A|musandam||Fort Chasab|Chasab|zabytek|Portugalski fort nad zatoką.|pl:Chasab|26.1810|56.2480
 A|musandam||Fiordy Musandamu|Chasab|natura|Rejs tradycyjną łodzią dau wśród delfinów.|pl:Musandam (półwysep)|26.2000|56.3000
 A|musandam||Jebel Harim|Chasab|gory|Najwyższy szczyt półwyspu z widokiem na fiordy.|en:Jebel Harim|25.9800|56.2200
