@@ -5,7 +5,7 @@ A|bratyslawa||Zamek Devín|Devín|zabytek|Ruiny na skale u ujścia Morawy do Dun
 A|bratyslawa||Zamek Bojnice|Bojnice|zabytek|Romantyczny zamek jak z bajki z festiwalem duchów.|pl:Zamek w Bojnicach|48.7802|18.5775
 A|bratyslawa||Zamek Trenczyn|Trenczyn|zabytek|Warownia Mateusza Czaka nad Wagiem.|pl:Zamek w Trenczynie|48.8945|18.0445
 A|fatra|*|Zamek Orawski|Oravský Podzámok|zabytek|Zamek na skale nad Orawą, plan filmowy Nosferatu.|pl:Zamek Orawski|49.2617|19.3586
-A|fatra||Janosikowe Dziury|Terchová|gory|Wąwozy z drabinami i kładkami w Małej Fatrze.|en:Malá Fatra National Park|49.2380|19.0450
+A|fatra||Janosikowe Dziury|Terchová|gory|Wąwozy z drabinami i kładkami w Małej Fatrze.|pl:Park Narodowy Mała Fatra|49.2380|19.0450
 A|fatra|*|Bańska Szczawnica|Banská Štiavnica|miasto|Górnicze miasto srebra na zboczach wygasłego wulkanu.|pl:Bańska Szczawnica|48.4588|18.8931
 A|fatra||Vlkolínec|Ružomberok|zabytek|Wioska drewnianych chałup pod Wielką Fatrą.|pl:Vlkolínec|49.0390|19.2770
 A|fatra||Demianowska Jaskinia Lodowa|Liptowski Mikułasz|natura|Lodowe nacieki w Dolinie Demianowskiej.|pl:Demianowska Jaskinia Lodowa|49.0170|19.5830

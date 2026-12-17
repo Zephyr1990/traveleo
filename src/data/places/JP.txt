@@ -1,0 +1,39 @@
+# Japonia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|tokio|*|Świątynia Sensō-ji|Tokio|zabytek|Najstarsza świątynia Tokio z bramą Kaminarimon w Asakusie.|pl:Sensō-ji|35.7148|139.7967
+A|tokio||Skrzyżowanie Shibuya|Tokio|miasto|Najsłynniejsze przejście dla pieszych świata wśród neonów.|pl:Shibuya Crossing|35.6595|139.7005
+A|tokio||Chram Meiji|Tokio|zabytek|Sintoistyczny chram w lesie w środku miasta.|pl:Meiji-jingū|35.6764|139.6993
+A|tokio||Nikkō Tōshō-gū|Nikko|zabytek|Bogato zdobiony chram szoguna Tokugawy w górskim lesie.|pl:Nikkō Tōshō-gū|36.7581|139.5988
+A|tokio||Wielki Budda w Kamakurze|Kamakura|zabytek|Brązowy posąg Buddy pod gołym niebem.|pl:Kōtoku-in|35.3167|139.5358
+A|alpy|*|Góra Fudżi|Fujiyoshida|gory|Święty wulkan Japonii, wejście latem i widoki znad jezior.|pl:Fudżi|35.3606|138.7274
+A|alpy||Jezioro Kawaguchi|Fujikawaguchiko|natura|Najlepszy widok na Fudżi i pagoda Chureito.|en:Lake Kawaguchi|35.5167|138.7500
+A|alpy||Shirakawa-gō|Shirakawa|zabytek|Wioska domów o stromych strzechach, wpisana na listę UNESCO.|en:Shirakawa-gō|36.2578|136.9061
+A|alpy||Ogród Kenroku-en|Kanazawa|zabytek|Jeden z trzech najpiękniejszych ogrodów Japonii.|pl:Kenroku-en|36.5621|136.6625
+A|alpy||Zamek Matsumoto|Matsumoto|zabytek|Czarny zamek z XVI wieku z oryginalnym donżonem.|pl:Zamek Matsumoto|36.2384|137.9690
+A|kansai|*|Fushimi Inari-taisha|Kioto|zabytek|Tysiące pomarańczowych bram torii na zboczu góry.|pl:Fushimi Inari-taisha|34.9671|135.7727
+A|kansai|*|Zamek Himeji|Himeji|zabytek|Biała Czapla, najpiękniejszy oryginalny zamek Japonii.|pl:Zamek Himeji|34.8394|134.6939
+A|kansai||Kinkaku-ji|Kioto|zabytek|Złoty Pawilon odbijający się w stawie.|pl:Złoty Pawilon|35.0394|135.7292
+A|kansai||Tōdai-ji|Nara|zabytek|Ogromny posąg Buddy i jelenie w parku Nara.|pl:Tōdai-ji|34.6890|135.8398
+A|kansai||Dōtonbori|Osaka|miasto|Neony, kanał i uliczne jedzenie w sercu Osaki.|pl:Dōtonbori|34.6687|135.5013
+A|zachod|*|Chram Itsukushima|Miyajima|zabytek|Brama torii stojąca w morzu.|pl:Itsukushima-jinja|34.2959|132.3198
+A|zachod||Pomnik Pokoju w Hiroszimie|Hiroszima|muzeum|Kopuła Bomby Atomowej i Muzeum Pokoju.|pl:Pomnik Pokoju w Hiroszimie|34.3955|132.4536
+A|zachod||Naoshima|Naoshima|muzeum|Wyspa sztuki współczesnej z muzeami Tadao Andō.|pl:Naoshima|34.4600|133.9950
+A|zachod||Dōgo Onsen|Matsuyama|zabytek|Jedna z najstarszych łaźni Japonii w drewnianym budynku.|en:Dōgo Onsen|33.8520|132.7865
+A|zachod||Ogród Kōraku-en|Okayama|zabytek|Klasyczny ogród spacerowy pod zamkiem Okayama.|en:Kōraku-en|34.6672|133.9358
+A|kiusiu||Wulkan Aso|Aso|gory|Czynny krater w jednej z największych kalder świata.|pl:Aso (wulkan)|32.8840|131.1040
+A|kiusiu||Beppu|Beppu|miasto|Miasto gorących źródeł i kolorowych piekieł.|pl:Beppu|33.2846|131.4914
+A|kiusiu||Sakurajima|Kagoshima|gory|Dymiący wulkan naprzeciw Kagoshimy.|pl:Sakurajima|31.5850|130.6570
+A|kiusiu||Nagasaki|Nagasaki|miasto|Port otwarty na świat, Park Pokoju i Dejima.|pl:Nagasaki|32.7503|129.8779
+A|kiusiu||Yakushima|Yakushima|natura|Wyspa tysiącletnich cedrów i mszystych lasów.|pl:Yaku-shima|30.3600|130.5300
+A|tohoku||Matsushima|Matsushima|natura|Zatoka z setkami sosnowych wysepek.|pl:Matsushima|38.3700|141.0600
+A|tohoku||Zamek Hirosaki|Hirosaki|zabytek|Zamek otoczony tysiącami wiśni.|pl:Zamek Hirosaki|40.6078|140.4643
+A|tohoku||Ginzan Onsen|Obanazawa|zabytek|Drewniane rjokany nad rzeką, magiczne zimą.|en:Ginzan Onsen|38.5700|140.5300
+A|tohoku||Chūson-ji|Hiraizumi|zabytek|Złota Sala w świątyni na wzgórzu.|pl:Chūson-ji|39.0010|141.1000
+A|hokkaido||Furano|Furano|natura|Lawendowe pola latem i narty zimą.|pl:Furano|43.3420|142.3830
+A|hokkaido||Kanał w Otaru|Otaru|miasto|Magazyny nad kanałem i warsztaty szklarskie.|pl:Otaru|43.1990|141.0010
+A|hokkaido||Park Narodowy Shiretoko|Shari|natura|Dzika przyroda, niedźwiedzie i pięć jezior.|pl:Park Narodowy Shiretoko|44.0800|145.0000
+A|hokkaido||Sapporo|Sapporo|miasto|Festiwal Śniegu, piwo i ramen.|pl:Sapporo|43.0618|141.3545
+A|okinawa||Zamek Shuri|Naha|zabytek|Rezydencja królów Riukiu.|pl:Zamek Shuri|26.2170|127.7195
+A|okinawa||Akwarium Churaumi|Motobu|muzeum|Gigantyczne akwarium z rekinami wielorybimi.|en:Okinawa Churaumi Aquarium|26.6943|127.8779
+A|okinawa||Wyspy Kerama|Zamami|plaza|Turkusowa woda i żółwie morskie.|pl:Wyspy Kerama|26.2000|127.3000
+A|okinawa||Ishigaki|Ishigaki|plaza|Rajskie plaże i zatoka Kabira.|en:Ishigaki Island|24.4000|124.1800

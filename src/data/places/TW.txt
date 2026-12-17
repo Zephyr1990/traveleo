@@ -1,0 +1,19 @@
+# Tajwan. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|tajpej|*|Taipei 101|Tajpej|miasto|Drapacz chmur z tarasem widokowym i ogromnym tłumikiem drgań.|pl:Taipei 101|25.0340|121.5645
+A|tajpej|*|Jiufen|Jiufen|miasto|Górskie miasteczko herbaciarni i czerwonych lampionów.|en:Jiufen|25.1090|121.8440
+A|tajpej||Narodowe Muzeum Pałacowe|Tajpej|muzeum|Skarby cesarskich Chin.|pl:Narodowe Muzeum Pałacowe|25.1024|121.5485
+A|tajpej||Yehliu|Wanli|natura|Przylądek z rzeźbionymi przez morze skałami.|en:Yehliu|25.2060|121.6900
+A|tajpej||Beitou|Tajpej|miasto|Gorące źródła i Dolina Termalna w mieście.|pl:Beitou|25.1370|121.5070
+A|srodek|*|Jezioro Słońca i Księżyca|Yuchi|natura|Górskie jezioro z rowerowym szlakiem i świątyniami.|pl:Riyue Tan|23.8570|120.9150
+A|srodek||Alishan|Alishan|gory|Kolejka górska, cedry i morze chmur o wschodzie.|en:Alishan National Scenic Area|23.5100|120.8000
+A|srodek||Lukang|Lukang|miasto|Stary port ze świątynią Longshan.|pl:Lugang|24.0540|120.4340
+A|srodek||Wioska Tęczy|Taizhong|miasto|Domki pomalowane przez weterana w kolorowe wzory.|en:Rainbow Village|24.1340|120.6080
+A|poludnie||Wieża Chihkan|Tainan|zabytek|Holenderski fort w najstarszym mieście Tajwanu.|en:Chihkan Tower|22.9975|120.2025
+A|poludnie||Pagody Smoka i Tygrysa|Kaohsiung|zabytek|Pagody nad Lotosowym Stawem.|en:Dragon and Tiger Pagodas|22.6830|120.2960
+A|poludnie||Kenting|Hengchun|plaza|Tropikalne plaże na południowym krańcu wyspy.|en:Kenting National Park|21.9500|120.8000
+A|poludnie||Penghu|Magong|natura|Archipelag bazaltowych wysp w Cieśninie Tajwańskiej.|pl:Peskadory|23.5700|119.5800
+A|wschod|*|Wąwóz Taroko|Hualien|natura|Marmurowy wąwóz z tunelami i kładkami.|en:Taroko National Park|24.1600|121.6200
+A|wschod||Klify Qingshui|Xiulin|natura|Klify wpadające wprost do Pacyfiku.|en:Qingshui Cliff|24.2100|121.6600
+A|wschod||Zielona Wyspa|Taitung|plaza|Gorące źródła z morską wodą i rafy.|pl:Lü Dao|22.6600|121.4900
+A|wschod||Sanxiantai|Chenggong|natura|Wysepka z falistym mostem nad oceanem.|en:Sanxiantai|23.1240|121.4100

@@ -10,7 +10,7 @@ A|sofia|*|Monastyr Rylski|Riła|zabytek|Najważniejszy monastyr Bułgarii z malo
 A|sofia||Siedem Jezior Rylskich|Riła|gory|Kaskada polodowcowych jezior, wyciąg i szlak.|en:Seven Rila Lakes|42.2000|23.3200
 A|sofia||Bansko|Bansko|miasto|Kurort narciarski z kamiennymi domami pod Pirynem.|pl:Bansko|41.8383|23.4885
 A|sofia||Piramidy Melnickie|Melnik|natura|Piaskowe iglice nad najmniejszym miastem Bułgarii i jego winem.|en:Melnik Earth Pyramids|41.5300|23.4000
-A|plowdiw|*|Teatr rzymski w Płowdiwie|Płowdiw|zabytek|Antyczny teatr nad starówką z odrodzeniowymi domami.|en:Roman theatre of Philippopolis|42.1470|24.7510
+A|plowdiw|*|Teatr rzymski w Płowdiwie|Płowdiw|zabytek|Antyczny teatr nad starówką z odrodzeniowymi domami.|pl:Teatr rzymski w Płowdiwie|42.1470|24.7510
 A|plowdiw||Monastyr Baczkowski|Baczkowo|zabytek|Drugi co do wielkości monastyr Bułgarii.|pl:Monastyr Baczkowski|41.9420|24.8490
 A|plowdiw||Grobowiec tracki w Kazanłyku|Kazanłyk|zabytek|Freski sprzed 2300 lat w Dolinie Róż.|pl:Grobowiec tracki w Kazanłyku|42.6250|25.3990
 A|plowdiw||Cudowne Mosty|Rodopy|natura|Skalne łuki wyrzeźbione przez rzekę w Rodopach.|pl:Cudowne Mosty|41.8200|24.5800

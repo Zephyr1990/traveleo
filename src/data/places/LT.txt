@@ -7,7 +7,7 @@ A|wilno||Auksztocki Park Narodowy|Ignalina|natura|Kilkadziesiąt jezior połącz
 A|wilno||Druskieniki|Druskieniki|miasto|Uzdrowisko nad Niemnem z aquaparkiem i stokiem.|pl:Druskieniki|54.0150|23.9800
 A|kowno|*|Góra Krzyży|Szawle|zabytek|Wzgórze z setkami tysięcy krzyży.|pl:Góra Krzyży|56.0153|23.4167
 A|kowno||Stare Miasto w Kownie|Kowno|zabytek|Zamek, ratusz Biały Łabędź i dom Perkuna.|pl:Stare Miasto (Kowno)|54.8970|23.8860
-A|kowno||Skansen w Rumszyszkach|Rumszyszki|muzeum|Wiejskie zagrody ze wszystkich regionów Litwy.|en:Rumšiškės|54.8720|24.2010
+A|kowno||Skansen w Rumszyszkach|Rumszyszki|muzeum|Wiejskie zagrody ze wszystkich regionów Litwy.|pl:Rumszyszki|54.8720|24.2010
 A|kowno||Birsztany|Birsztany|miasto|Uzdrowisko w zakolu Niemna.|pl:Birsztany|54.6050|24.0300
 A|wybrzeze|*|Mierzeja Kurońska|Nida|natura|Wysokie wydmy i sosnowe lasy między zalewem a morzem.|pl:Mierzeja Kurońska|55.3000|21.0000
 A|wybrzeze||Wydma Parnidis|Nida|natura|Wydma z zegarem słonecznym i widokiem na Zalew Kuroński.|en:Parnidis Dune|55.2950|21.0050

@@ -1,0 +1,11 @@
+# Bhutan. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|zachod|*|Tygrysie Gniazdo|Paro|zabytek|Klasztor przyklejony do skały 900 metrów nad doliną.|pl:Taktshang|27.4919|89.3631
+A|zachod|*|Dzong w Paro|Paro|zabytek|Twierdza-klasztor nad rzeką z drewnianym mostem.|en:Rinpung Dzong|27.4280|89.4230
+A|zachod||Wielki Budda Dordenma|Thimphu|zabytek|Złoty posąg Buddy nad stolicą.|pl:Budda Dordenma|27.4434|89.6449
+A|zachod||Tashichho Dzong|Thimphu|zabytek|Siedziba rządu i króla.|en:Tashichho Dzong|27.4900|89.6340
+A|srodek|*|Punakha Dzong|Punakha|zabytek|Pałac Wielkiego Szczęścia u zbiegu dwóch rzek.|en:Punakha Dzong|27.5830|89.8630
+A|srodek||Przełęcz Dochula|Dochula|gory|108 czortenów i widok na Himalaje.|en:Dochula Pass|27.4910|89.7500
+A|srodek||Dolina Phobjikha|Gangtey|natura|Zimowisko żurawi czarnoszyich.|en:Phobjikha Valley|27.4600|90.1800
+A|srodek||Jakar Dzong|Bumthang|zabytek|Twierdza w duchowym sercu kraju.|en:Jakar Dzong|27.5490|90.7470
+A|srodek||Trongsa Dzong|Trongsa|zabytek|Największa twierdza Bhutanu nad wąwozem.|en:Trongsa Dzong|27.5000|90.5040
