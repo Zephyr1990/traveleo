@@ -4,7 +4,8 @@ import { TabBar } from '../components/TabBar';
 import { flagUrl, searchCountries } from '../lib/countries';
 import { COUNTRY_FORMS, plural } from '../lib/format';
 import { hrefs } from '../lib/router';
-import { scoreOf, statuses, visited, wished } from '../lib/store';
+import { myScore } from '../lib/profile';
+import { statuses, visited, wished } from '../lib/store';
 
 type Filter = 'all' | 'visited' | 'wish' | 'left';
 
@@ -70,7 +71,7 @@ export function CountriesView() {
             ) : w.has(c.iso) ? (
               <i class="dot" style={{ background: 'var(--wish)' }} title="Chcę jechać" />
             ) : null}
-            <span class="score">{scoreOf(c)}/10</span>
+            <span class="score">{myScore(c)}/10</span>
           </a>
         ))}
       </div>

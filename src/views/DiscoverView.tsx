@@ -4,7 +4,8 @@ import { MONTHS_SHORT } from '../lib/dates';
 import { defaultFilters, findDestinations, TOGGLES, type FinderFilters } from '../lib/finder';
 import { hours, plural } from '../lib/format';
 import { hrefs } from '../lib/router';
-import { scoreOf, statuses, visited } from '../lib/store';
+import { myScore } from '../lib/profile';
+import { visited } from '../lib/store';
 
 let remembered: FinderFilters | null = null;
 
@@ -14,8 +15,7 @@ export function DiscoverView() {
     remembered = next;
     setF(next);
   };
-  const s = statuses.value;
-  const results = findDestinations(f, (c) => scoreOf(c, s), visited.value);
+  const results = findDestinations(f, myScore, visited.value);
   const n = results.length;
 
   return (

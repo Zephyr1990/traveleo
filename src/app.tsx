@@ -1,6 +1,7 @@
 import { useEffect } from 'preact/hooks';
 import { requestPersistentStorage } from './lib/db';
 import { route } from './lib/router';
+import { watchSeenTypes } from './lib/profile';
 import { loaded, loadStore } from './lib/store';
 import { BadgesView } from './views/BadgesView';
 import { CollectionEditView, CollectionView } from './views/CollectionView';
@@ -12,6 +13,7 @@ import { DiscoverView } from './views/DiscoverView';
 import { FlightView } from './views/FlightView';
 import { MapView } from './views/MapView';
 import { PassportView } from './views/PassportView';
+import { ProfileView } from './views/ProfileView';
 import { RegionView } from './views/RegionView';
 import { ReplayView } from './views/ReplayView';
 import { SettingsView } from './views/SettingsView';
@@ -21,6 +23,7 @@ import { TripView } from './views/TripView';
 export function App() {
   useEffect(() => {
     void loadStore();
+    watchSeenTypes();
     void requestPersistentStorage();
   }, []);
   if (!loaded.value) return <div class="splash">TRAVELEO</div>;
@@ -60,6 +63,8 @@ function Screen() {
       return <ReplayView />;
     case 'discover':
       return <DiscoverView />;
+    case 'profile':
+      return <ProfileView />;
     case 'settings':
       return <SettingsView />;
   }

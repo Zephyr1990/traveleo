@@ -5,6 +5,7 @@ import { TabBar } from '../components/TabBar';
 import { COUNTRIES, country } from '../lib/countries';
 import { plural, TRIP_FORMS, COUNTRY_FORMS } from '../lib/format';
 import { hrefs } from '../lib/router';
+import { MIN_RATINGS, profile, profileOn } from '../lib/profile';
 import { tripsByYear } from '../lib/stats';
 import { statuses, trips, visited } from '../lib/store';
 
@@ -84,8 +85,24 @@ export function PassportView() {
           </div>
         </section>
       )}
+      <ProfileRow />
       <BackupRow />
       <TabBar active="passport" />
     </div>
+  );
+}
+
+function ProfileRow() {
+  const p = profile.value;
+  const left = Math.max(0, MIN_RATINGS - p.ratings);
+  const note = !p.active ? `oceń jeszcze ${left} ${plural(left, COUNTRY_FORMS)}, a zacznie działać` : profileOn.value ? 'dopasowuje oceny do Ciebie' : 'wyłączony, widzisz oceny Claude’a';
+  return (
+    <a class="backup-row profile-row" href={hrefs.profile()}>
+      <span>
+        <b>Twój profil podróżnika</b>
+        <span>{note}</span>
+      </span>
+      <Icon name="next" size={20} stroke={2} />
+    </a>
   );
 }

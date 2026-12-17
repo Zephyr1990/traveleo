@@ -16,6 +16,7 @@ export type Route =
   | { name: 'badges' }
   | { name: 'replay' }
   | { name: 'discover' }
+  | { name: 'profile' }
   | { name: 'settings' };
 
 const ISO = /^[A-Z]{2}$/;
@@ -57,6 +58,8 @@ export function parseHash(hash: string): Route {
       return { name: 'replay' };
     case 'discover':
       return { name: 'discover' };
+    case 'profile':
+      return { name: 'profile' };
     case 'settings':
       return { name: 'settings' };
     default:
@@ -83,6 +86,7 @@ export const hrefs = {
   badges: () => '#/badges',
   replay: () => '#/replay',
   discover: () => '#/discover',
+  profile: () => '#/profile',
   settings: () => '#/settings',
 };
 
