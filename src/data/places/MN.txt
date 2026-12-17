@@ -1,0 +1,6 @@
+# Mongolia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Gobi i wydmy Khongoryn Els|Bulgan|natura|Śpiewające wydmy na pustyni Gobi.|en:Khongoryn Els|43.7800|102.3000
+A|-||Jezioro Chubsuguł|Khatgal|natura|Krystaliczne jezioro w tajdze na północy.|en:Khövsgöl Nuur|51.0000|100.5000
+A|-||Karakorum i klasztor Erdene Zuu|Kharkhorin|zabytek|Dawna stolica imperium Czyngis-chana.|en:Erdene Zuu Monastery|47.2030|102.8430
+A|-||Park Narodowy Gorkhi-Terelj|Terelj|natura|Skały, stepy i jurty niedaleko Ułan Bator.|en:Gorkhi-Terelj National Park|47.9800|107.4500

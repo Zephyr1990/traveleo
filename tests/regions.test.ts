@@ -33,6 +33,9 @@ function world(): Shape[] {
   return fc.features.map((f): Shape => ({ ...f, properties: { name: f.properties.name, iso: (f.id as string | null) ?? null } }));
 }
 
+/** The world map keeps only the main islands of these archipelagos, so their attractions may lie farther out. */
+const ARCHIPELAGO_KM: Record<string, number> = { MV: 200 };
+
 /** Within `km` of a shape: inside it, or near one of its vertices (shapes are simplified). */
 function near(shape: { type: 'Feature'; geometry: Polygon | MultiPolygon }, lon: number, lat: number, km: number): boolean {
   if (geoContains(shape as never, [lon, lat])) return true;
@@ -113,7 +116,7 @@ describe('places data', () => {
           expect(near(shape, a.lon, a.lat, km), `${a.key} in ${a.region}`).toBe(true);
         } else {
           const shape = countryShape(w, iso)!;
-          expect(near(shape, a.lon, a.lat, 25), `${a.key} in ${iso}`).toBe(true);
+          expect(near(shape, a.lon, a.lat, ARCHIPELAGO_KM[iso] ?? 25), `${a.key} in ${iso}`).toBe(true);
         }
       }
     }

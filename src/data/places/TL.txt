@@ -1,0 +1,6 @@
+# Timor Wschodni. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Cristo Rei|Dili|zabytek|Posąg Chrystusa na cyplu nad zatoką.|en:Cristo Rei of Dili|-8.5130|125.6080
+A|-||Wyspa Atauro|Atauro|plaza|Rafy koralowe z rekordową różnorodnością ryb.|en:Atauro Island|-8.2500|125.6000
+A|-||Góra Ramelau|Hato-Builico|gory|Najwyższy szczyt kraju i wschód słońca nad chmurami.|en:Mount Ramelau|-8.9100|125.5000
+A|-||Wyspa Jaco|Tutuala|plaza|Bezludna wyspa z białymi plażami na wschodnim krańcu.|en:Jaco Island|-8.4200|127.3200

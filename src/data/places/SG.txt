@@ -1,0 +1,7 @@
+# Singapur. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Gardens by the Bay|Marina Bay|natura|Superdrzewa i szklarnie z chmurnym lasem.|en:Gardens by the Bay|1.2816|103.8636
+A|-||Marina Bay Sands|Marina Bay|miasto|Hotel z basenem na dachu i widokiem na zatokę.|en:Marina Bay Sands|1.2834|103.8607
+A|-||Sentosa|Sentosa|plaza|Wyspa z plażami, oceanarium i parkiem rozrywki.|en:Sentosa|1.2494|103.8303
+A|-||Ogród Botaniczny|Tanglin|natura|Ogród z listy UNESCO z ogrodem orchidei.|en:Singapore Botanic Gardens|1.3138|103.8159
+A|-||Chinatown i Little India|Chinatown|miasto|Świątynie, hawker centre i kolorowe sklepiki.|en:Chinatown, Singapore|1.2836|103.8440

@@ -1,0 +1,6 @@
+# Mjanma. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Bagan|Bagan|zabytek|Równina z ponad dwoma tysiącami świątyń.|en:Bagan|21.1717|94.8585
+A|-||Pagoda Szwedagon|Rangun|zabytek|Złota stupa górująca nad miastem.|en:Shwedagon Pagoda|16.7984|96.1495
+A|-||Jezioro Inle|Nyaungshwe|natura|Pływające ogrody i rybacy wiosłujący nogą.|en:Inle Lake|20.5500|96.9200
+A|-||Złota Skała|Kyaiktiyo|zabytek|Pozłacany głaz balansujący na krawędzi urwiska.|en:Kyaiktiyo Pagoda|17.4820|97.0980

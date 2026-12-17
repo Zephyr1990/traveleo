@@ -1,0 +1,7 @@
+# Sri Lanka. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Sigirija|Sigirija|zabytek|Skalna forteca z freskami i Lwią Bramą.|en:Sigiriya|7.9570|80.7603
+A|-||Świątynia Zęba Buddy|Kandy|zabytek|Najświętsze miejsce buddystów na wyspie.|en:Temple of the Tooth|7.2936|80.6413
+A|-||Ella|Ella|gory|Herbaciane wzgórza, Most Dziewięciu Łuków i widoki.|en:Ella, Sri Lanka|6.8667|81.0466
+A|-||Galle|Galle|miasto|Holenderski fort nad oceanem.|en:Galle Fort|6.0270|80.2170
+A|-||Park Narodowy Yala|Tissamaharama|natura|Lamparty, słonie i krokodyle.|en:Yala National Park|6.3725|81.5185

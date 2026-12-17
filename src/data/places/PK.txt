@@ -1,0 +1,6 @@
+# Pakistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Dolina Hunza|Karimabad|gory|Górska dolina z fortami Baltit i Altit.|en:Hunza Valley|36.3167|74.6500
+A|-||Lahore|Lahore|miasto|Fort i Meczet Badshahi z czasów Wielkich Mogołów.|en:Lahore Fort|31.5880|74.3150
+A|-||Meczet Króla Fajsala|Islamabad|zabytek|Ogromny nowoczesny meczet u stóp wzgórz Margalla.|en:Faisal Mosque|33.7295|73.0372
+A|-||Mohendżo-Daro|Larkana|zabytek|Ruiny miasta cywilizacji doliny Indusu.|en:Mohenjo-daro|27.3243|68.1357

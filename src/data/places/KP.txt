@@ -1,0 +1,6 @@
+# Korea Północna. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Plac Kim Ir Sena|Pjongjang|miasto|Główny plac stolicy, miejsce parad.|en:Kim Il Sung Square|39.0194|125.7533
+A|-||Strefa zdemilitaryzowana w Panmundżom|Kaesong|zabytek|Wspólny Obszar Bezpieczeństwa na granicy dwóch Korei.|en:Joint Security Area|37.9560|126.6770
+A|-||Góry Kumgang|Kosong|gory|Granitowe szczyty i wodospady na wschodnim wybrzeżu.|en:Mount Kumgang|38.6500|128.0800
+A|-||Góra Myohyang|Hyangsan|gory|Buddyjski klasztor Pohyon i Muzeum Przyjaźni Narodów.|en:Myohyangsan|40.0000|126.2000

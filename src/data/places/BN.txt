@@ -1,0 +1,6 @@
+# Brunei. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Meczet Omara Alego Saifuddina|Bandar Seri Begawan|zabytek|Złota kopuła nad laguną, symbol stolicy.|en:Omar Ali Saifuddien Mosque|4.8890|114.9390
+A|-||Kampong Ayer|Bandar Seri Begawan|miasto|Wioska na palach na rzece Brunei.|en:Kampong Ayer|4.8850|114.9420
+A|-||Park Narodowy Ulu Temburong|Temburong|natura|Pierwotny las deszczowy z kładką w koronach drzew.|en:Ulu Temburong National Park|4.5500|115.1500
+A|-||Meczet Jame' Asr Hassanil Bolkiah|Bandar Seri Begawan|zabytek|Największy meczet kraju z 29 złotymi kopułami.|en:Jame' Asr Hassanil Bolkiah Mosque|4.9200|114.9170

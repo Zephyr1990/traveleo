@@ -1,0 +1,7 @@
+# Chiny. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wielki Mur w Mutianyu|Pekin|zabytek|Odnowiony odcinek muru na zalesionych grzbietach.|en:Mutianyu|40.4310|116.5640
+A|-||Zakazane Miasto|Pekin|zabytek|Pałac cesarzy z dynastii Ming i Qing.|en:Forbidden City|39.9163|116.3972
+A|-||Armia Terakotowa|Xi'an|muzeum|Tysiące glinianych żołnierzy z grobowca pierwszego cesarza.|en:Terracotta Army|34.3841|109.2785
+A|-||Góry wokół Guilin i rzeka Li|Yangshuo|natura|Wapienne wzgórza krasowe nad rzeką Li.|en:Li River|24.7800|110.4900
+A|-||Szanghaj i Bund|Szanghaj|miasto|Kolonialne nabrzeże naprzeciw drapaczy chmur Pudongu.|en:The Bund|31.2400|121.4900
