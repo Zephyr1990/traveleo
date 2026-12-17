@@ -1,0 +1,5 @@
+# Kiribati. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Tarawa|Tarawa|zabytek|Pozostałości bitwy o Tarawę.|en:Tarawa|1.4500|173.0000
+A|-||Kiritimati|London|natura|Największy atol koralowy świata.|en:Kiritimati|1.8700|-157.4000
+A|-||Rezerwat Wysp Feniks|Kanton|natura|Jeden z największych rezerwatów morskich.|en:Phoenix Islands Protected Area|-2.8100|-171.6700

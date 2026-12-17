@@ -1,0 +1,7 @@
+# Saint Lucia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Pitony|Soufrière|gory|Dwa wulkaniczne szczyty nad morzem, z listy UNESCO.|en:Pitons (Saint Lucia)|13.8100|-61.0650
+A|-||Qualibou|Soufrière|natura|Wulkan z gorącymi źródłami, do którego się wjeżdża.|en:Qualibou|13.8350|-61.0500
+A|-||Pigeon Island|Gros Islet|zabytek|Fort i plaże na cyplu.|en:Pigeon Island (Saint Lucia)|14.0920|-60.9650
+A|-||Marigot Bay|Marigot|plaza|Zatoka z jachtami i palmami.|en:Marigot Bay|13.9650|-61.0250
+A|-||Rodney Bay|Gros Islet|plaza|Plaża i marina na północy wyspy.|en:Rodney Bay|14.0800|-60.9500

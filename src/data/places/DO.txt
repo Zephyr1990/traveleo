@@ -1,0 +1,7 @@
+# Dominikana. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Punta Cana|Punta Cana|plaza|Długie plaże z palmami.|en:Punta Cana|18.5820|-68.4050
+A|-||Kolonialne Santo Domingo|Santo Domingo|zabytek|Najstarsze europejskie miasto w obu Amerykach.|en:Ciudad Colonial (Santo Domingo)|18.4730|-69.8830
+A|-||Isla Saona|Bayahibe|plaza|Wyspa z rajskimi plażami.|en:Saona Island|18.1500|-68.7000
+A|-||Półwysep Samaná|Samaná|natura|Humbaki zimą i wodospad El Limón.|en:Samaná Peninsula|19.2500|-69.4000
+A|-||Los Haitises|Sabana de la Mar|natura|Namorzyny i wapienne wysepki.|en:Los Haitises National Park|19.0300|-69.5800

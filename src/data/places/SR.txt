@@ -1,0 +1,6 @@
+# Surinam. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Paramaribo|Paramaribo|zabytek|Drewniane kolonialne centrum z listy UNESCO.|en:Historic Inner City of Paramaribo|5.8250|-55.1500
+A|-||Rezerwat Central Suriname|Raleighvallen|natura|Dziewiczy las deszczowy.|en:Central Suriname Nature Reserve|4.0000|-56.5000
+A|-||Brownsberg|Brownsweg|natura|Park nad jeziorem Brokopondo.|en:Brownsberg Nature Park|4.9500|-55.1800
+A|-||Fort Nieuw-Amsterdam|Nieuw-Amsterdam|zabytek|Fort i dawne plantacje Commewijne.|en:Fort Nieuw-Amsterdam|5.8850|-55.0850

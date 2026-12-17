@@ -4,7 +4,7 @@ import type { FeatureCollection, MultiPolygon, Polygon } from 'geojson';
 import { feature } from 'topojson-client';
 import type { Topology } from 'topojson-specification';
 import { describe, expect, it } from 'vitest';
-import { country } from '../src/lib/countries';
+import { COUNTRIES, country } from '../src/lib/countries';
 import { CuratedError } from '../src/lib/curated';
 import { monthsText } from '../src/lib/dates';
 import { countryAttractions, loadPlaces, mapsUrl, parsePlaces, regionAttractions, routeLength, wikiUrl } from '../src/lib/places';
@@ -33,8 +33,8 @@ function world(): Shape[] {
   return fc.features.map((f): Shape => ({ ...f, properties: { name: f.properties.name, iso: (f.id as string | null) ?? null } }));
 }
 
-/** The world map keeps only the main islands of these archipelagos, so their attractions may lie farther out. */
-const ARCHIPELAGO_KM: Record<string, number> = { MV: 200, SC: 100 };
+/** The world map leaves out the smaller islands, reefs and atolls of these countries, so their attractions may lie farther out. */
+const ARCHIPELAGO_KM: Record<string, number> = { MV: 200, SC: 100, BZ: 50, HN: 50, FJ: 50, PW: 100, MH: 300 };
 
 /** Within `km` of a shape: inside it, or near one of its vertices (shapes are simplified). */
 function near(shape: { type: 'Feature'; geometry: Polygon | MultiPolygon }, lon: number, lat: number, km: number): boolean {
@@ -84,6 +84,10 @@ describe('places data', () => {
     for (const iso of PLACE_ISOS) expect(country(iso), iso).toBeTruthy();
   });
 
+  it('has attractions for every country', () => {
+    expect(COUNTRIES.map((c) => c.iso).filter((iso) => !PLACE_ISOS.includes(iso))).toEqual([]);
+  });
+
   it('gives each region 3-5 attractions and each card 3-5 top picks', async () => {
     for (const iso of PLACE_ISOS) {
       const p = await loadPlaces(iso);
@@ -115,8 +119,13 @@ describe('places data', () => {
           const km = AREA_COUNTRIES.has(iso) ? 40 : 25;
           expect(near(shape, a.lon, a.lat, km), `${a.key} in ${a.region}`).toBe(true);
         } else {
-          const shape = countryShape(w, iso)!;
-          expect(near(shape, a.lon, a.lat, ARCHIPELAGO_KM[iso] ?? 25), `${a.key} in ${iso}`).toBe(true);
+          const shape = countryShape(w, iso);
+          if (shape) expect(near(shape, a.lon, a.lat, ARCHIPELAGO_KM[iso] ?? 25), `${a.key} in ${iso}`).toBe(true);
+          else {
+            // Tuvalu is too small for the world map: check against its capital instead.
+            const c = country(iso)!;
+            expect(geoDistance([c.capLon, c.capLat], [a.lon, a.lat]) * 6371, `${a.key} near ${c.capital}`).toBeLessThan(700);
+          }
         }
       }
     }

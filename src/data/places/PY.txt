@@ -1,0 +1,6 @@
+# Paragwaj. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Misje jezuickie w Trinidad|Trinidad|zabytek|Ruiny redukcji jezuickich z listy UNESCO.|en:Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue|-27.1300|-55.7000
+A|-||Asunción|Asunción|miasto|Stolica nad rzeką Paragwaj.|en:Asunción|-25.2637|-57.5759
+A|-||Zapora Itaipu|Hernandarias|zabytek|Jedna z największych elektrowni wodnych świata.|en:Itaipu Dam|-25.4080|-54.5890
+A|-||Wodospady Monday|Ciudad del Este|natura|Wodospady pod Ciudad del Este.|en:Monday Falls|-25.5700|-54.6200

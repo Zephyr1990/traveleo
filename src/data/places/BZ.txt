@@ -1,0 +1,7 @@
+# Belize. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wielka Błękitna Dziura|Lighthouse Reef|natura|Okrągły lej w rafie, legenda nurkowania.|en:Great Blue Hole|17.3156|-87.5347
+A|-||Ambergris Caye|San Pedro|plaza|Wyspa przy rafie barierowej.|en:Ambergris Caye|17.9200|-87.9600
+A|-||Caracol|San Ignacio|zabytek|Największe miasto Majów w Belize.|en:Caracol|16.7633|-89.1175
+A|-||Actun Tunichil Muknal|San Ignacio|natura|Jaskinia z kośćmi i ceramiką Majów.|en:Actun Tunichil Muknal|17.1170|-88.8600
+A|-||Caye Caulker|Caye Caulker|plaza|Luźna wysepka bez samochodów.|en:Caye Caulker|17.7500|-88.0250

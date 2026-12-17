@@ -1,0 +1,7 @@
+# Jamajka. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospady Dunn's River|Ocho Rios|natura|Wspinaczka po kaskadach do morza.|en:Dunn's River Falls|18.4130|-77.1360
+A|-||Negril|Negril|plaza|Siedem mil plaży i klify o zachodzie słońca.|en:Negril|18.2680|-78.3480
+A|-||Góry Błękitne|Kingston|gory|Plantacje kawy i wschód słońca na Blue Mountain Peak.|en:Blue Mountains (Jamaica)|18.0500|-76.5800
+A|-||Muzeum Boba Marleya|Kingston|muzeum|Dom i studio legendy reggae.|en:Bob Marley Museum|18.0230|-76.7790
+A|-||Port Antonio|Port Antonio|plaza|Błękitna Laguna i spokojne plaże.|en:Port Antonio|18.1750|-76.4500

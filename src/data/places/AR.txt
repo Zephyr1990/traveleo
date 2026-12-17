@@ -1,0 +1,7 @@
+# Argentyna. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Wodospady Iguazú|Puerto Iguazú|natura|Setki kaskad w dżungli.|en:Iguazú Falls|-25.6953|-54.4367
+A|-||Lodowiec Perito Moreno|El Calafate|natura|Czoło lodowca walące się do jeziora.|en:Perito Moreno Glacier|-50.4967|-73.1377
+A|-||Buenos Aires|Buenos Aires|miasto|Tango, La Boca i Recoleta.|en:Buenos Aires|-34.6037|-58.3816
+A|-||Fitz Roy|El Chaltén|gory|Granitowe iglice Patagonii.|en:Monte Fitz Roy|-49.2710|-73.0430
+A|-||Półwysep Valdés|Puerto Madryn|natura|Wieloryby, słonie morskie i pingwiny.|en:Valdes Peninsula|-42.5000|-64.0000

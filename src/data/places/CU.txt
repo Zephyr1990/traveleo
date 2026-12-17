@@ -1,0 +1,7 @@
+# Kuba. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Stara Hawana|Hawana|miasto|Kolonialne place, stare auta i Malecón.|en:Old Havana|23.1360|-82.3500
+A|-||Trinidad|Trinidad|miasto|Kolorowe kolonialne miasteczko.|en:Trinidad, Cuba|21.8022|-79.9847
+A|-||Dolina Viñales|Viñales|natura|Mogoty i plantacje tytoniu.|en:Viñales Valley|22.6167|-83.7000
+A|-||Varadero|Varadero|plaza|Długi półwysep z białym piaskiem.|en:Varadero|23.1500|-81.2500
+A|-||Cayo Coco|Jardines del Rey|plaza|Wysepki z plażami i flamingami.|en:Cayo Coco|22.5300|-78.4300

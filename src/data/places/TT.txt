@@ -1,0 +1,7 @@
+# Trynidad i Tobago. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Pigeon Point|Tobago|plaza|Molo z palmami i płytka laguna.|en:Pigeon Point Heritage Park|11.1600|-60.8450
+A|-||Main Ridge|Tobago|natura|Najstarszy chroniony las deszczowy.|en:Main Ridge Forest Reserve|11.2800|-60.6300
+A|-||Bagna Caroni|Trynidad|natura|Ibisy szkarłatne o zachodzie słońca.|en:Caroni Swamp|10.5900|-61.4500
+A|-||Asa Wright|Arima|natura|Ośrodek obserwacji ptaków.|en:Asa Wright Nature Centre|10.7170|-61.2970
+A|-||Maracas Bay|Port of Spain|plaza|Plaża i kanapki bake and shark.|en:Maracas Bay|10.7600|-61.4300

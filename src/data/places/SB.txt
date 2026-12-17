@@ -1,0 +1,6 @@
+# Wyspy Salomona. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Laguna Marovo|Seghe|natura|Największa laguna słonowodna świata.|en:Marovo Lagoon|-8.5000|158.0000
+A|-||Honiara|Honiara|zabytek|Pola bitwy o Guadalcanal.|en:Honiara|-9.4333|159.9500
+A|-||Gizo|Gizo|plaza|Nurkowanie wśród wraków.|en:Gizo, Solomon Islands|-8.1030|156.8420
+A|-||Wyspa Kennedy'ego|Gizo|plaza|Wysepka, na której uratował się rozbitek John F. Kennedy.|en:Kennedy Island|-8.1100|156.8000

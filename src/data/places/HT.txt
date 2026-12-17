@@ -1,0 +1,6 @@
+# Haiti. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Cytadela Laferrière|Milot|zabytek|Górska twierdza z listy UNESCO.|en:Citadelle Laferrière|19.5728|-72.2436
+A|-||Pałac Sans-Souci|Milot|zabytek|Ruiny pałacu króla Henryka I.|en:Sans-Souci Palace|19.6050|-72.2200
+A|-||Labadee|Cap-Haïtien|plaza|Plaże na północnym wybrzeżu.|en:Labadee|19.7833|-72.2500
+A|-||Jacmel|Jacmel|miasto|Kolonialne miasteczko artystów.|en:Jacmel|18.2342|-72.5347
