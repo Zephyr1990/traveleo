@@ -10,7 +10,7 @@ A|kreta||Wąwóz Samaria|Omalos|gory|16 km przez jeden z najdłuższych wąwozó
 A|kreta||Knossos|Heraklion|zabytek|Pałac kultury minojskiej, legenda o Minotaurze.|pl:Knossos|35.2980|25.1630
 A|kreta||Elafonisi|Elafonisi|plaza|Plaża z różowym piaskiem i płytką laguną.|pl:Elafonisi|35.2720|23.5410
 A|kreta||Port w Chanii|Chania|miasto|Wenecki port z latarnią, tawerny i wąskie uliczki.|pl:Chania|35.5170|24.0180
-A|cyklady|*|Oia|Santoryn|miasto|Białe domy i niebieskie kopuły na krawędzi kaldery, słynny zachód słońca.|en:Oia, Greece|36.4618|25.3753
+A|cyklady|*|Oia|Santoryn|miasto|Białe domy i niebieskie kopuły na krawędzi kaldery, słynny zachód słońca.|pl:Ia (wieś)|36.4618|25.3753
 A|cyklady||Mykonos|Mykonos|miasto|Wiatraki, Mała Wenecja i labirynt białych uliczek.|pl:Mykonos (miasto)|37.4440|25.3270
 A|cyklady||Stare miasto w Rodos|Rodos|zabytek|Średniowieczne miasto joannitów w potężnych murach.|pl:Rodos (miasto)|36.4450|28.2270
 A|cyklady||Sarakiniko|Milos|plaza|Białe skały jak z księżyca nad turkusową wodą.|en:Sarakiniko Beach|36.7600|24.4270

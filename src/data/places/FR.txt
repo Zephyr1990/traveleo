@@ -44,9 +44,9 @@ A|burgundia||Hospicjum w Beaune|Beaune|zabytek|Szpital z XV wieku z dachem z kol
 A|burgundia||Pałac Książąt Burgundii|Dijon|zabytek|Pałac z muzeum sztuki w sercu Dijon, szlak sowy po starówce.|pl:Pałac książąt burgundzkich w Dijon|47.3220|5.0415
 A|burgundia||Vézelay|Vézelay|zabytek|Romańska bazylika na wzgórzu, początek szlaku do Santiago.|pl:Vézelay|47.4660|3.7480
 A|burgundia||Opactwo Fontenay|Montbard|zabytek|Najstarsze zachowane opactwo cystersów, cisza i ogrody.|pl:Opactwo Fontenay|47.6390|4.3890
-A|burgundia||Kaskady Hérisson|Jura|natura|Szlak wzdłuż ponad 30 wodospadów w lesach Jury.|en:Hérisson (river)|46.6200|5.8600
+A|burgundia||Kaskady Hérisson|Jura|natura|Szlak wzdłuż ponad 30 wodospadów w lesach Jury.|en:Jura (department)|46.6200|5.8600
 A|korsyka||Bonifacio|Bonifacio|miasto|Stare miasto na wapiennych klifach nad cieśniną.|pl:Bonifacio|41.3870|9.1590
 A|korsyka||Calanques de Piana|Piana|natura|Czerwone granitowe skały nad zatoką Porto.|pl:Calanques de Piana|42.2550|8.6350
-A|korsyka||Plaża Palombaggia|Porto-Vecchio|plaza|Biały piasek, sosny i woda jak na Karaibach.|en:Porto-Vecchio|41.5600|9.3300
+A|korsyka||Plaża Palombaggia|Porto-Vecchio|plaza|Biały piasek, sosny i woda jak na Karaibach.|pl:Porto-Vecchio|41.5600|9.3300
 A|korsyka||Rezerwat Scandola|Galéria|natura|Czerwone klify i groty, dostępne tylko łodzią.|en:Scandola Nature Reserve|42.3700|8.5500
 A|korsyka||Calvi|Calvi|miasto|Genueńska cytadela nad długą plażą.|pl:Calvi (Francja)|42.5670|8.7570
