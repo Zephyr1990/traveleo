@@ -8,6 +8,7 @@ export type Route =
   | { name: 'countries' }
   | { name: 'passport' }
   | { name: 'trip'; id: string | null; iso: string | null; region?: string }
+  | { name: 'flight'; id: string; fresh: boolean }
   | { name: 'stats' }
   | { name: 'collections' }
   | { name: 'collection'; id: string }
@@ -41,6 +42,8 @@ export function parseHash(hash: string): Route {
         return parts[3] ? { name: 'trip', id: null, iso, region: parts[3] } : { name: 'trip', id: null, iso };
       }
       return parts[1] ? { name: 'trip', id: parts[1], iso: null } : { name: 'trip', id: null, iso: null };
+    case 'flight':
+      return parts[1] ? { name: 'flight', id: parts[1], fresh: parts[2] === 'new' } : { name: 'passport' };
     case 'stats':
       return { name: 'stats' };
     case 'collections':
@@ -70,6 +73,8 @@ export const hrefs = {
   passport: () => '#/passport',
   newTrip: (iso?: string, region?: string) => (iso ? `#/trip/new/${iso}${region ? `/${encodeURIComponent(region)}` : ''}` : '#/trip/new'),
   trip: (id: string) => `#/trip/${encodeURIComponent(id)}`,
+  /** `fresh`: right after the trip was added (the header says so). */
+  flight: (id: string, fresh = false) => `#/flight/${encodeURIComponent(id)}${fresh ? '/new' : ''}`,
   stats: () => '#/stats',
   collections: () => '#/collections',
   collection: (id: string) => `#/collections/${encodeURIComponent(id)}`,

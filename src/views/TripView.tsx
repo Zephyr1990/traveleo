@@ -127,8 +127,10 @@ export function TripView({ id, iso: presetIso, region: presetRegion = null }: { 
           place = { lat: Number(lat.toFixed(4)), lon: Number(lon.toFixed(4)) };
         }
       }
-      await saveTrip({ id, iso: c.iso, region, from, to: to || null, lat: place?.lat ?? null, lon: place?.lon ?? null });
-      navigate(hrefs.passport());
+      const saved = await saveTrip({ id, iso: c.iso, region, from, to: to || null, lat: place?.lat ?? null, lon: place?.lon ?? null });
+      // A new trip flies there on the globe; the form is replaced, so Back skips it.
+      if (existing) navigate(hrefs.passport());
+      else navigate(hrefs.flight(saved.id, true), { replace: true });
     } finally {
       setSaving(false);
     }
@@ -283,6 +285,12 @@ export function TripView({ id, iso: presetIso, region: presetRegion = null }: { 
             <Icon name="stamp" size={22} />
             {existing ? 'Zapisz zmiany' : 'Przybij pieczątkę'}
           </button>
+          {existing && (
+            <a class="btn outline" href={hrefs.flight(existing.id)}>
+              <Icon name="plane" size={20} />
+              Leć jeszcze raz
+            </a>
+          )}
           {existing && (
             <button class="btn danger" type="button" onClick={() => void remove()}>
               Usuń podróż

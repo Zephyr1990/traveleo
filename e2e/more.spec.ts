@@ -62,7 +62,7 @@ test('a backup can be restored', async ({ page }) => {
   await page.locator('input[type=file]').setInputFiles({ name: 'traveleo.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(backup)) });
   await expect(page.getByText('Kopia wczytana.')).toBeVisible();
   await page.goto('./#/passport');
-  await expect(page.getByRole('link', { name: /Grecja.*Kreta/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /WJAZD.*Grecja.*Kreta/ })).toBeVisible();
 });
 
 test('a backup reminder appears on the map and one tap saves the file', async ({ page }) => {

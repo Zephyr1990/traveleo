@@ -13,8 +13,14 @@ test('adding a trip stamps the passport and marks the country on the map', async
   await expect(page.locator('.stamp-preview')).toContainText('12.03 → 19.03');
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
 
+  // With reduced motion the flight skips straight to the stamp.
+  await expect(page).toHaveURL(/#\/flight\/[^/]+\/new$/);
+  await expect(page.getByRole('status')).toHaveText('WYLĄDOWANO · TENERYFA');
+  await expect(page.locator('.flight-stamp')).toContainText('TRAVELEO · WIZYTA NR 1');
+  await page.getByRole('link', { name: 'Gotowe' }).click();
+
   await expect(page).toHaveURL(/#\/passport$/);
-  await expect(page.getByRole('link', { name: /Hiszpania.*Teneryfa/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /WJAZD.*Hiszpania.*Teneryfa/ })).toBeVisible();
   await expect(page.getByText('1 podróż · 1 kraj · od 2025')).toBeVisible();
 
   await page.getByRole('link', { name: 'Mapa', exact: true }).click();
@@ -32,17 +38,24 @@ test('a region that cannot be found still saves, without a pin', async ({ page }
   await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Gdzieś daleko');
   await expect(page.getByText('Nie znalazłem tego miejsca')).toBeVisible();
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
-  await expect(page.getByRole('link', { name: /Włochy.*Gdzieś daleko/ })).toBeVisible();
+  await page.getByRole('link', { name: 'Gotowe' }).click();
+  await expect(page.getByRole('link', { name: /WJAZD.*Włochy.*Gdzieś daleko/ })).toBeVisible();
 });
 
 test('a trip can be edited and deleted', async ({ page }) => {
   await mockNetwork(page);
   await seed(page, { trips: [{ id: 't1', iso: 'PT', region: 'Lizbona', from: '2023-09-09', to: '2023-09-15' }] });
   await page.goto('./#/passport');
-  await page.getByRole('link', { name: /Portugalia/ }).click();
+  await page.getByRole('link', { name: /WJAZD.*Portugalia/ }).click();
+  await expect(page.getByRole('link', { name: 'Leć jeszcze raz' })).toHaveAttribute('href', '#/flight/t1');
   await page.getByLabel('POWRÓT').fill('2023-09-01');
   await page.getByRole('button', { name: 'Zapisz zmiany' }).click();
   await expect(page.getByRole('alert')).toHaveText('Powrót nie może być przed przylotem.');
+  // Saving an edit goes back to the passport, without a flight.
+  await page.getByLabel('POWRÓT').fill('2023-09-16');
+  await page.getByRole('button', { name: 'Zapisz zmiany' }).click();
+  await expect(page).toHaveURL(/#\/passport$/);
+  await page.getByRole('link', { name: /WJAZD.*Portugalia/ }).click();
   page.once('dialog', (d) => void d.accept());
   await page.getByRole('button', { name: 'Usuń podróż' }).click();
   await expect(page.getByText('Paszport jest jeszcze pusty')).toBeVisible();

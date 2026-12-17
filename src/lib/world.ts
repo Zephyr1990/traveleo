@@ -7,11 +7,17 @@ import { geoArea, geoBounds, geoCentroid, geoDistance } from 'd3-geo';
 export type Shape = Feature<Polygon | MultiPolygon, { name: string; iso: string | null }>;
 
 let worldPromise: Promise<Shape[]> | null = null;
+let topologyPromise: Promise<Topology> | null = null;
 
-/** Country shapes, loaded on first use (the map data is a separate download). */
+/** The raw map topology, loaded on first use (the map data is a separate download). */
+export function loadWorldTopology(): Promise<Topology> {
+  topologyPromise ??= import('../data/world.json').then((m) => (m.default ?? m) as unknown as Topology);
+  return topologyPromise;
+}
+
+/** Country shapes, loaded on first use. */
 export function loadWorld(): Promise<Shape[]> {
-  worldPromise ??= import('../data/world.json').then((m) => {
-    const topo = (m.default ?? m) as unknown as Topology;
+  worldPromise ??= loadWorldTopology().then((topo) => {
     const fc = feature(topo, topo.objects.countries) as FeatureCollection<Polygon | MultiPolygon, { name: string }>;
     return fc.features.map((f): Shape => ({ ...f, properties: { name: f.properties.name, iso: (f.id as string | null) ?? null } }));
   });
