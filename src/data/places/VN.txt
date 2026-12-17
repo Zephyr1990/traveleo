@@ -1,0 +1,35 @@
+# Wietnam: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|polnoc|Hanoi|3|Stare Miasto, jezioro Hoan Kiem i kuchnia uliczna|21.0285|105.8542
+R|polnoc|Zatoka Ha Long|2|rejs z noclegiem na statku|20.9101|107.1839
+R|polnoc|Ninh Binh|3|łodzią przez Trang An, rowerem po Tam Coc|20.2506|105.9745
+R|polnoc|Sapa|3|wędrówki wśród tarasów ryżowych, Fansipan|22.3364|103.8438
+R|polnoc|Ha Giang|2|pętla przez przełęcz Ma Pi Leng|22.8233|104.9836
+R|polnoc|Hanoi|0|powrót i wylot|21.2187|105.8042
+A|polnoc|*|Zatoka Ha Long|Quang Ninh|natura|Prawie 2000 wapiennych wysp nad szmaragdową wodą, najlepiej z rejsu z noclegiem.|pl:Hạ Long (zatoka)|20.9101|107.1839
+A|polnoc|*|Trang An|Ninh Binh|natura|Łodzią przez jaskinie i doliny między krasowymi wzgórzami.|pl:Zespół krajobrazowy Tràng An|20.2506|105.8963
+A|polnoc||Jezioro Hoan Kiem|Hanoi|miasto|Serce Hanoi: czerwony mostek, świątynia na wysepce i Stare Miasto obok.|en:Hoàn Kiếm Lake|21.0288|105.8525
+A|polnoc||Fansipan|Sapa|gory|Najwyższy szczyt Indochin, kolejka linowa nad tarasami ryżowymi.|pl:Phan Xi Păng|22.3033|103.7750
+A|polnoc||Wodospad Ban Gioc|Cao Bang|natura|Szeroka kaskada na granicy z Chinami wśród pól ryżowych.|en:Ban Gioc–Detian Falls|22.8548|106.7230
+R|srodek|Hue|3|cytadela cesarska i grobowce cesarzy|16.4637|107.5909
+R|srodek|Phong Nha|3|jaskinie Paradise i Phong Nha|17.5918|106.2830
+R|srodek|Hoi An|4|stare miasto z latarniami, krawcy i plaża An Bang|15.8801|108.3380
+R|srodek|Da Nang|3|plaża My Khe, Ba Na Hills i Marmurowe Góry|16.0544|108.2022
+R|srodek|Da Nang|0|wylot|16.0439|108.1993
+A|srodek|*|Stare miasto Hoi An|Hoi An|miasto|Kupieckie domy, japoński mostek i tysiące latarni wieczorem.|en:Hội An Ancient Town|15.8770|108.3260
+A|srodek|*|Cytadela cesarska w Hue|Hue|zabytek|Pałace i bramy ostatniej dynastii cesarskiej Wietnamu.|en:Imperial City of Huế|16.4698|107.5786
+A|srodek|*|Park Narodowy Phong Nha-Ke Bang|Quang Binh|natura|Ogromne jaskinie krasowe, w tym Paradise Cave z kilometrami korytarzy.|pl:Park Narodowy Phong Nha-Kẻ Bàng|17.5900|106.2800
+A|srodek||Złoty Most|Ba Na Hills|zabytek|Kładka niesiona przez dwie gigantyczne kamienne dłonie nad dżunglą.|pl:Złoty Most (Wietnam)|15.9950|107.9966
+A|srodek||Sanktuarium My Son|Quang Nam|zabytek|Ceglane świątynie hinduistyczne królestwa Czampa w dolinie wśród gór.|en:Mỹ Sơn|15.7640|108.1240
+R|poludnie|Sajgon|3|Pałac Zjednoczenia, targ Ben Thanh, tunele Cu Chi|10.7769|106.7009
+R|poludnie|Can Tho|2|świtem na pływający targ Cai Rang|10.0452|105.7469
+R|poludnie|Da Lat|3|chłodne wyżyny, wodospady i plantacje kawy|11.9404|108.4583
+R|poludnie|Phu Quoc|5|plaże Sao i Ong Lang, rejs na wysepki An Thoi|10.2899|103.9840
+R|poludnie|Phu Quoc|0|wylot, często z przesiadką w Sajgonie|10.1698|103.9931
+A|poludnie||Tunele Cu Chi|Sajgon|zabytek|Podziemna sieć korytarzy partyzantów, część poszerzona dla turystów.|pl:Tunel Củ Chi|11.1430|106.4630
+A|poludnie||Pływający targ Cai Rang|Can Tho|miasto|O świcie łodzie pełne owoców i warzyw na rzece w delcie Mekongu.|en:Cái Răng Floating Market|10.0040|105.7460
+A|poludnie||Phu Quoc|Phu Quoc|plaza|Wyspa z białymi plażami, resortami i zachodami słońca nad Zatoką Tajlandzką.|pl:Phú Quốc|10.2270|103.9640
+A|poludnie||Da Lat|Lam Dong|miasto|Chłodne miasto na wyżynie: sosny, jeziora, kwiaty i francuskie wille.|pl:Đà Lạt|11.9404|108.4583
+A|poludnie||Mui Ne|Binh Thuan|plaza|Rybacka wioska, czerwone i białe wydmy oraz kitesurfing.|pl:Mũi Né|10.9333|108.2833

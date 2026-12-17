@@ -1,0 +1,37 @@
+# Tajlandia: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|bangkok-polnoc|Bangkok|3|Wielki Pałac, Wat Pho i rejs po rzece Menam|13.7563|100.5018
+R|bangkok-polnoc|Ajutthaja|1|ruiny dawnej stolicy, zwiedzanie rowerem|14.3532|100.5689
+R|bangkok-polnoc|Sukhothai|2|park historyczny o wschodzie słońca|17.0070|99.8236
+R|bangkok-polnoc|Chiang Mai|4|stare miasto, Doi Suthep i targ nocny|18.7883|98.9853
+R|bangkok-polnoc|Chiang Rai|3|Biała Świątynia i Złoty Trójkąt|19.9105|99.8406
+R|bangkok-polnoc|Chiang Rai|0|lot do Bangkoku i wylot|19.9526|99.8829
+A|bangkok-polnoc|*|Wielki Pałac Królewski|Bangkok|zabytek|Złocone dachy pałacu i Szmaragdowy Budda w Wat Phra Kaeo.|pl:Wielki Pałac Królewski|13.7500|100.4913
+A|bangkok-polnoc||Park historyczny Ajutthaja|Ajutthaja|zabytek|Ruiny stolicy Syjamu, głowa Buddy wrośnięta w korzenie figowca.|pl:Park historyczny Ajutthaja|14.3560|100.5580
+A|bangkok-polnoc||Park historyczny Sukhothai|Sukhothai|zabytek|Pierwsza stolica Tajlandii: posągi Buddy wśród stawów z lotosami.|pl:Park historyczny Sukhothai|17.0200|99.7040
+A|bangkok-polnoc|*|Wat Phra That Doi Suthep|Chiang Mai|zabytek|Złota czedi na górze nad Chiang Mai, wejście po schodach z nagami.|en:Wat Phra That Doi Suthep|18.8048|98.9216
+A|bangkok-polnoc||Biała Świątynia|Chiang Rai|zabytek|Śnieżnobiała, współczesna świątynia Wat Rong Khun pełna detali.|pl:Wat Rong Khun|19.8243|99.7631
+R|andamany|Phuket|3|plaże Kata i Karon, Wielki Budda|7.8804|98.3923
+R|andamany|Khao Lak|3|spokojne plaże i rejs na wyspy|8.6367|98.2487
+R|andamany|Ao Nang|3|łodzią na Railay i wysepki Krabi|8.0326|98.8228
+R|andamany|Ko Phi Phi|2|Maya Bay i snorkeling|7.7407|98.7784
+R|andamany|Ko Lanta|2|długie, spokojne plaże|7.6240|99.0400
+R|andamany|Krabi|0|prom na ląd i wylot|8.0863|98.9063
+A|andamany|*|Zatoka Phang Nga|Phang Nga|natura|Setki wapiennych skał wyrastających z morza, rejs łodzią i kajakiem.|pl:Zatoka Phang Nga|8.2750|98.5010
+A|andamany|*|Wyspy Phi Phi|Krabi|plaza|Turkusowe zatoki między klifami, w tym słynna Maya Bay.|pl:Ko Phi Phi|7.7407|98.7784
+A|andamany||Railay|Krabi|plaza|Plaże dostępne tylko łodzią, otoczone wapiennymi ścianami.|en:Railay Beach|8.0110|98.8378
+A|andamany||Ko Lanta|Krabi|plaza|Spokojna wyspa z długimi plażami i zachodami słońca.|pl:Ko Lanta Yai|7.6240|99.0400
+A|andamany||Wielki Budda na Phuket|Phuket|zabytek|45-metrowy marmurowy posąg na wzgórzu z widokiem na wyspę.|en:Phuket Big Buddha|7.8275|98.3127
+R|zatoka|Hua Hin|3|królewski kurort, targi nocne|12.5684|99.9577
+R|zatoka|Khao Sok|2|dżungla i nocleg na jeziorze Cheow Lan|8.9126|98.5294
+R|zatoka|Ko Tao|2|snorkeling i punkt widokowy|10.0956|99.8404
+R|zatoka|Ko Phangan|2|spokojne plaże na północy wyspy|9.7500|100.0300
+R|zatoka|Ko Samui|4|resorty, Wielki Budda i park Ang Thong|9.5120|100.0136
+R|zatoka|Ko Samui|0|wylot z lotniska na wyspie|9.5478|100.0623
+A|zatoka|*|Park Narodowy Khao Sok|Surat Thani|natura|Pradawna dżungla i szmaragdowe jezioro Cheow Lan z domkami na wodzie.|pl:Park Narodowy Khao Sok|8.9126|98.5294
+A|zatoka||Park Narodowy Mu Ko Ang Thong|Ko Samui|natura|42 zielone wyspy, kajaki i punkt widokowy nad laguną.|en:Mu Ko Ang Thong National Park|9.6300|99.6700
+A|zatoka||Ko Tao|Surat Thani|plaza|Mała wyspa nurków, rafy tuż przy plaży.|en:Ko Tao|10.0956|99.8404
+A|zatoka||Wielki Budda na Ko Samui|Ko Samui|zabytek|12-metrowy złoty Budda na wysepce połączonej groblą.|en:Wat Phra Yai|9.5710|100.0600
+A|zatoka||Jaskinia Phraya Nakhon|Khao Sam Roi Yot|natura|Pawilon w jaskini oświetlony promieniami słońca przez otwór w stropie.|en:Phraya Nakhon Cave|12.1980|100.0110

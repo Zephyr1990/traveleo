@@ -1,0 +1,25 @@
+# Kambodża: obszary na spokojne 2 tygodnie.
+# Atrakcje: A|obszar|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Trasa:    R|obszar|przystanek|noce|opis|lat|lon (0 nocy = koniec trasy i wylot)
+# Opisy, trasy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+R|angkor|Siem Reap|5|świątynie Angkoru z kierowcą tuk-tuka, wioska na palach nad Tonle Sap|13.3671|103.8448
+R|angkor|Battambang|2|bambusowy pociąg i jaskinie nietoperzy|13.0957|103.2022
+R|angkor|Kampong Thom|1|przedangkorskie świątynie Sambor Prei Kuk|12.7111|104.8887
+R|angkor|Kratie|2|rzadkie delfiny w Mekongu|12.4881|106.0188
+R|angkor|Phnom Penh|3|Pałac Królewski, Srebrna Pagoda i nabrzeże|11.5564|104.9282
+R|angkor|Phnom Penh|0|wylot|11.4720|104.8620
+A|angkor|*|Angkor Wat|Siem Reap|zabytek|Największa świątynia świata, wschód słońca nad pięcioma wieżami.|pl:Angkor Wat|13.4125|103.8670
+A|angkor|*|Bayon|Angkor Thom|zabytek|Świątynia z ponad 200 kamiennymi twarzami patrzącymi na cztery strony.|pl:Bajon (świątynia)|13.4413|103.8590
+A|angkor|*|Ta Prohm|Angkor|zabytek|Ruiny oplecione korzeniami ogromnych drzew.|pl:Ta Prohm|13.4350|103.8890
+A|angkor||Banteay Srei|Siem Reap|zabytek|Mała świątynia z różowego piaskowca z najdelikatniejszymi rzeźbami Angkoru.|pl:Banteay Srei|13.5990|103.9630
+A|angkor|*|Pałac Królewski w Phnom Penh|Phnom Penh|zabytek|Złote dachy pałacu i Srebrna Pagoda z podłogą ze srebrnych płyt.|en:Royal Palace of Cambodia|11.5640|104.9310
+R|wybrzeze|Kampot|3|rzeka, plantacje pieprzu i góra Bokor|10.6104|104.1815
+R|wybrzeze|Kep|2|targ krabów i spokojny park narodowy|10.4830|104.3160
+R|wybrzeze|Koh Rong Samloem|5|plaża Saracen Bay i świecący plankton|10.5900|103.3000
+R|wybrzeze|Koh Rong|3|Long Beach i dżungla wyspy|10.7200|103.2500
+R|wybrzeze|Sihanoukville|0|prom na ląd i wylot|10.5794|103.6150
+A|wybrzeze|*|Koh Rong Samloem|Sihanoukville|plaza|Białe plaże i spokojne zatoki z bungalowami nad wodą.|en:Koh Rong Sanloem|10.5900|103.3000
+A|wybrzeze||Koh Rong|Sihanoukville|plaza|Większa wyspa z długimi plażami i dżunglą w środku.|en:Koh Rong|10.7200|103.2500
+A|wybrzeze||Park Narodowy Bokor|Kampot|gory|Opuszczona francuska stacja na płaskowyżu z widokiem na zatokę.|en:Preah Monivong National Park|10.6250|104.0200
+A|wybrzeze||Kep|Kep|miasto|Dawny kurort z targiem krabów gotowanych z zielonym pieprzem.|pl:Keb|10.4830|104.3160
+A|wybrzeze||Kampot|Kampot|miasto|Senne miasto nad rzeką, słynne z pieprzu z okolicznych plantacji.|pl:Kâmpôt|10.6100|104.1810
