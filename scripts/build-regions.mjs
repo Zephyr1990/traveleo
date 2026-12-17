@@ -34,8 +34,47 @@ await mkdir('src/data/regions', { recursive: true });
 const fc = (features) => ({ type: 'FeatureCollection', features });
 let failed = false;
 
+const HOP_KM = 300;
+/**
+ * Drops far-flung islands from a unit (Easter Island from Valparaíso, Ogasawara from Tokyo), which would
+ * otherwise shrink the region on its card. A part stays when it lies within HOP_KM of the unit's largest
+ * part or of another part that stays, so chains of islands (Azores, Hawaii) are kept whole.
+ */
+function withoutFarParts(f) {
+  if (f.geometry.type !== 'MultiPolygon' || f.geometry.coordinates.length < 2) return f;
+  const parts = f.geometry.coordinates.map((coordinates) => ({ type: 'Polygon', coordinates }));
+  const areas = parts.map((p) => geoArea(p));
+  const main = areas.indexOf(Math.max(...areas));
+  const ring = parts[main].coordinates[0];
+  const step = Math.max(1, Math.floor(ring.length / 2000));
+  const mainPoints = ring.filter((_, i) => i % step === 0);
+  const centroids = parts.map((p) => geoCentroid(p));
+  const near = (a, b) => geoDistance(a, b) * EARTH_KM <= HOP_KM;
+  const kept = new Set([main]);
+  const queue = [];
+  centroids.forEach((c, i) => {
+    if (i !== main && mainPoints.some((pt) => near(c, pt))) {
+      kept.add(i);
+      queue.push(i);
+    }
+  });
+  while (queue.length) {
+    const from = centroids[queue.pop()];
+    centroids.forEach((c, i) => {
+      if (!kept.has(i) && near(c, from)) {
+        kept.add(i);
+        queue.push(i);
+      }
+    });
+  }
+  if (kept.size === parts.length) return f;
+  console.log(`${f.properties.iso_a2}: ${f.properties.name} without ${parts.length - kept.size} far part(s)`);
+  const coordinates = f.geometry.coordinates.filter((_, i) => kept.has(i));
+  return { ...f, geometry: { type: 'MultiPolygon', coordinates } };
+}
+
 for (const [iso, regions] of byCountry) {
-  const units = ne.features.filter((f) => f.properties.iso_a2 === iso);
+  const units = ne.features.filter((f) => f.properties.iso_a2 === iso).map(withoutFarParts);
   if (!units.length) throw new Error(`${iso}: no admin-1 units`);
   const owner = new Map(); // unit index -> region id
   const matches = (sel, f) =>
