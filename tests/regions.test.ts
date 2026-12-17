@@ -236,6 +236,22 @@ describe('finding the region of a trip', () => {
     expect(await at('AE', 55.27, 25.2)).toBe('dubaj');
     expect(await at('OM', 56.25, 26.18)).toBe('musandam'); // Khasab
   });
+
+  it('splits Canada, Australia, New Zealand, Latin America and Namibia', async () => {
+    expect(regionsOf('CA').every((r) => r.area && r.days === '14')).toBe(true);
+    expect(regionsOf('AU').every((r) => r.area && r.days === '14')).toBe(true);
+    expect(regionFromText(regionsOf('CA'), 'Banff i Jasper')).toBe('zachod');
+    expect(regionFromText(regionsOf('AU'), 'Uluru')).toBe('centrum');
+    expect(regionFromText(regionsOf('NZ'), 'Queenstown')).toBe('otago');
+    const at = async (iso: string, lon: number, lat: number, toleranceKm?: number) =>
+      regionAt((await loadRegionMap(iso))!.shapes as RegionShape[], lon, lat, toleranceKm);
+    expect(await at('AU', 145.77, -16.92)).toBe('queensland'); // Cairns
+    expect(await at('AU', 147.33, -42.88)).toBe('melbourne'); // Hobart, Tasmania
+    expect(await at('AU', 159.08, -31.55, 0)).toBeNull(); // Lord Howe Island is left out
+    expect(await at('CL', -109.35, -27.11, 0)).toBeNull(); // Easter Island: too far for the Santiago region
+    expect(await at('CL', -72.99, -50.94)).toBe('patagonia'); // Torres del Paine
+    expect(await at('NA', 15.29, -24.73)).toBe('pustynia'); // Sossusvlei
+  });
 });
 
 describe('card outline', () => {

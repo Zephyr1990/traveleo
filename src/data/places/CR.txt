@@ -1,0 +1,16 @@
+# Kostaryka. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|srodek|*|Wulkan Arenal|La Fortuna|gory|Stożek wulkanu nad jeziorem i gorące źródła u podnóża.|en:Arenal Volcano|10.4630|-84.7030
+A|srodek||Wulkan Poás|Alajuela|gory|Krater z turkusowym, kwaśnym jeziorem.|en:Poás Volcano|10.2000|-84.2330
+A|srodek||Río Celeste|Bijagua|natura|Błękitna rzeka i wodospad w parku wulkanu Tenorio.|en:Tenorio Volcano National Park|10.7000|-85.0000
+A|srodek||Bazylika w Cartago|Cartago|zabytek|Sanktuarium patronki Kostaryki.|en:Basílica de Nuestra Señora de los Ángeles|9.8640|-83.9130
+A|guanacaste||Rincón de la Vieja|Liberia|gory|Parujące błota, gorące źródła i wodospady.|en:Rincón de la Vieja Volcano|10.8300|-85.3240
+A|guanacaste||Tamarindo|Tamarindo|plaza|Kurort surferów z zachodami słońca nad Pacyfikiem.|en:Tamarindo|10.2990|-85.8410
+A|guanacaste||Nosara|Nosara|plaza|Spokojne plaże, joga i żółwie w Ostional.|en:Nosara|9.9800|-85.6500
+A|pacyfik|*|Park Narodowy Manuel Antonio|Quepos|natura|Plaże w dżungli z leniwcami i małpami.|en:Manuel Antonio National Park|9.3920|-84.1370
+A|pacyfik|*|Monteverde|Monteverde|natura|Mglisty las z wiszącymi mostami i kolibrami.|en:Monteverde Cloud Forest Reserve|10.3000|-84.8000
+A|pacyfik||Park Narodowy Corcovado|Półwysep Osa|natura|Najdzikszy las deszczowy Ameryki Środkowej.|en:Corcovado National Park|8.5400|-83.5900
+A|pacyfik||Marino Ballena|Uvita|plaza|Plaża w kształcie ogona wieloryba i wieloryby humbaki.|en:Marino Ballena National Park|9.1300|-83.7500
+A|karaiby|*|Tortuguero|Tortuguero|natura|Kanały w dżungli i nocne gniazdowanie żółwi.|en:Tortuguero National Park|10.5400|-83.5000
+A|karaiby||Puerto Viejo|Puerto Viejo de Talamanca|plaza|Karaibskie plaże i luźna atmosfera.|en:Puerto Viejo de Talamanca|9.6560|-82.7550
+A|karaiby||Park Narodowy Cahuita|Cahuita|plaza|Szlak wzdłuż plaży i rafa koralowa.|en:Cahuita National Park|9.7400|-82.8200

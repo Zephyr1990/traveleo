@@ -1,0 +1,16 @@
+# Namibia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|windhuk||Christuskirche|Windhuk|zabytek|Kolonialny kościół, symbol stolicy.|en:Christuskirche, Windhoek|-22.5680|17.0870
+A|windhuk||Płaskowyż Waterberg|Otjiwarongo|natura|Czerwone urwiska nad sawanną i rzadkie zwierzęta.|en:Waterberg Plateau Park|-20.5000|17.2500
+A|windhuk||Daan Viljoen|Windhuk|natura|Rezerwat z oryksami i zebrami tuż za miastem.|en:Daan Viljoen Game Reserve|-22.5300|16.9700
+A|pustynia|*|Sossusvlei|Sesriem|natura|Najwyższe czerwone wydmy świata o wschodzie słońca.|en:Sossusvlei|-24.7300|15.2900
+A|pustynia||Deadvlei|Sesriem|natura|Martwe drzewa na białym dnie wśród wydm.|en:Deadvlei|-24.7590|15.2930
+A|pustynia||Kanion Fish River|Hobas|natura|Drugi co do wielkości kanion świata.|en:Fish River Canyon|-27.6000|17.6000
+A|pustynia||Kolmanskop|Lüderitz|zabytek|Opuszczone miasto diamentów zasypywane piaskiem.|en:Kolmanskop|-26.7040|15.2300
+A|wybrzeze|*|Spitzkoppe|Usakos|gory|Granitowa Matterhorn Namibii i noclegi pod gwiazdami.|en:Spitzkoppe|-21.8260|15.1950
+A|wybrzeze||Swakopmund|Swakopmund|miasto|Niemieckie miasteczko między pustynią a oceanem.|en:Swakopmund|-22.6790|14.5270
+A|wybrzeze||Twyfelfontein|Damaraland|zabytek|Tysiące rytów naskalnych sprzed tysięcy lat.|en:Twyfelfontein|-20.5960|14.3720
+A|wybrzeze||Cape Cross|Wybrzeże Szkieletów|natura|Kolonia ponad 100 tysięcy uchatek.|en:Cape Cross|-21.7720|13.9520
+A|etosha|*|Park Narodowy Etosha|Namutoni|natura|Safari przy wodopojach: słonie, lwy i nosorożce.|en:Etosha National Park|-18.8170|16.9400
+A|etosha||Park Narodowy Bwabwata|Pas Caprivi|natura|Słonie i hipopotamy nad rzeką Okawango.|en:Bwabwata National Park|-17.9000|23.2000
+A|etosha||Wodospady Popa|Divundu|natura|Kaskady Okawango wśród zielonych wysp.|en:Popa Falls|-18.1190|21.5850
