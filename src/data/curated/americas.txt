@@ -1,0 +1,36 @@
+# ISO|stolica|ocena|koszty vs PL %|ruch|wtyczki|napięcie|napiwki|angielski|woda|wjazd|najlepsze miesiące|temp. stolicy I-XII|szczepienia|dania|uzasadnienie
+AG|Saint John's|8|+60|L|AB|230|2|3|2|P90|12-4|25,25,26,26,27,28,28,28,28,27,27,26|A|Fungie z rybą;Ducana;Pepperpot|Resorty i plaże w wysokim standardzie.
+BS|Nassau|8|+90|L|AB|120|3|3|2|P90|12-4|21,22,22,24,26,27,28,28,28,26,24,22|A|Conch salad;Cracked conch;Johnny cake|Zadbane resorty i czysta woda, bardzo drogo.
+BB|Bridgetown|8|+70|L|AB|115|2|3|1|P90|12-5|26,26,26,27,28,28,28,28,28,28,27,26|A|Cou-cou z latającą rybą;Pudding and souse;Fish cakes|Spokojnie i schludnie, dobre resorty.
+BZ|Belmopan|5|0|R|ABG|110|2|3|0|P30|12-4|23,24,25,27,28,28,28,28,28,27,25,24|AM|Rice and beans;Fry jacks;Hudut|Rafy piękne, ale infrastruktura skromna.
+DM|Roseau|6|+20|L|DG|230|2|3|2|P90|1-5|25,25,25,26,27,28,28,28,28,27,27,26|A|Callaloo;Mountain chicken;Bakes|Dzika przyroda, mało wygód.
+DO|Santo Domingo|6|-20|R|AB|120|2|1|0|P30|12-4|25,25,25,26,27,28,28,28,28,27,26,25|AM|La bandera;Mangú;Sancocho|Resorty all-inclusive czyste, ale poza nimi bieda i brud.
+GD|St. George's|7|+30|L|G|230|2|3|2|P90|1-5|26,26,27,27,28,28,28,28,28,28,27,26|A|Oil down;Callaloo soup;Nutmeg ice cream|Spokojna, zadbana wyspa.
+GT|Gwatemala|4|-30|R|AB|120|2|1|0|P90|11-4|17,18,19,20,21,20,20,20,20,19,18,17|AM|Pepián;Kak'ik;Tamales|Antigua urokliwa, ale bieda i przestępczość.
+HT|Port-au-Prince|1|-20|R|AB|110|1|1|0|P90|12-3|26,27,27,28,28,29,30,29,29,28,27,27|AM|Griot;Diri ak djon djon;Pikliz|Przemoc gangów, MSZ odradza podróże.
+HN|Tegucigalpa|3|-35|R|AB|120|2|1|0|P90|1-4|20,21,23,24,25,23,23,23,23,22,21,20|AM|Baleadas;Plato típico;Sopa de caracol|Wysoka przestępczość poza wyspami Bay Islands.
+JM|Kingston|5|+10|L|AB|110|2|3|2|P90|12-4|25,25,26,27,27,28,28,28,28,27,27,26|A|Jerk chicken;Ackee and saltfish;Patty|Resorty w porządku, poza nimi przestępczość i bieda.
+CA|Ottawa|9|+45|R|AB|120|3|3|1|ETA180|6-9,12-3|-10,-9,-3,6,13,19,21,20,15,8,1,-6||Poutine;Syrop klonowy;Butter tart|Czysto, bezpiecznie i przestronnie.
+CR|San José|7|+10|R|AB|120|1|2|1|P90|12-4|20,21,21,22,22,22,21,21,21,21,20,20|A|Gallo pinto;Casado;Ceviche|Przyroda i eko-lodge w dobrym standardzie, miasta mniej.
+CU|Hawana|4|-30|R|ABCL|110|2|1|0|V|11-4|22,22,23,25,26,27,28,28,27,26,24,22|A|Ropa vieja;Moros y cristianos;Lechón|Klimat i muzyka, ale niedobory, przerwy w prądzie i zaniedbanie.
+MX|Meksyk|6|-10|R|AB|127|3|2|0|P180|11-4|14,16,18,19,19,18,17,17,17,16,15,14|A|Tacos al pastor;Mole;Chiles en nogada|Riwiera Majów w dobrym standardzie, miasta bywają brudne.
+NI|Managua|3|-40|R|AB|120|2|1|0|P90|12-4|27,27,28,29,29,27,27,27,27,27,27,27|AM|Gallo pinto;Nacatamal;Vigorón|Bieda i niestabilna sytuacja polityczna.
+PA|Panama|6|0|R|AB|120|2|2|1|P90|12-4|27,27,28,28,28,27,27,27,27,26,26,27|AyM|Sancocho;Arroz con pollo;Patacones|Nowoczesna stolica, reszta kraju mniej zadbana.
+KN|Basseterre|7|+60|L|DG|230|2|3|2|P90|12-4|25,25,25,26,27,28,28,28,28,27,26,25|A|Stewed saltfish;Goat water;Johnny cake|Spokojna, zadbana wyspa.
+LC|Castries|7|+40|L|G|240|2|3|2|P90|12-5|26,26,26,27,28,28,28,28,28,28,27,26|A|Green fig and saltfish;Bouyon;Accra|Resorty i Pitony piękne, ale wyspa dość uboga.
+VC|Kingstown|7|+30|L|ACEGIK|230|2|3|2|P90|12-5|26,26,26,27,28,28,28,28,28,28,27,26|A|Roasted breadfruit;Callaloo;Buljol|Spokojne Grenadyny, skromna infrastruktura.
+SV|San Salvador|5|-30|R|AB|115|2|1|0|P90|11-4|23,24,25,26,25,24,24,24,24,24,23,23|AM|Pupusas;Yuca frita;Sopa de pata|Dużo bezpieczniej niż kiedyś, ale nadal skromnie.
+US|Waszyngton|8|+70|R|AB|120|3|3|1|ETA90|4-6,9-10|2,4,8,14,19,24,27,26,22,16,10,4||Burger;BBQ ribs;Mac and cheese|Wysoki standard w miastach i parkach narodowych, miejscami bezdomność.
+TT|Port of Spain|5|+5|L|AB|115|2|3|0|P90|1-5|26,26,27,27,28,27,27,27,27,27,27,26|Ay|Doubles;Roti;Pelau|Przestępczość w miastach, Tobago spokojniejsze.
+AR|Buenos Aires|6|-10|R|CI|220|2|2|1|P90|10-4|25,24,22,18,15,12,11,13,15,18,21,24|A|Asado;Empanadas;Dulce de leche|Buenos Aires europejskie, ale kryzys i miejscami zaniedbania.
+BO|Sucre|3|-50|R|AC|230|1|1|0|P90|5-10|16,16,16,15,13,12,12,13,15,16,17,16|AyM|Salteñas;Silpancho;Pique a lo macho|Salar zachwyca, ale bieda i słaba infrastruktura.
+BR|Brasília|5|-15|R|CN|220|2|1|0|P90|5-9|22,22,22,21,20,19,19,21,23,23,22,22|AyM|Feijoada;Picanha;Pão de queijo|Piękna przyroda, ale wysoka przestępczość i bieda.
+CL|Santiago|7|+5|R|CL|220|2|2|1|P90|10-4|21,20,18,15,12,9,9,10,12,15,18,20|A|Empanadas;Pastel de choclo;Cazuela|Najbardziej uporządkowany kraj Ameryki Południowej.
+EC|Quito|5|-25|R|AB|120|2|1|0|P90|6-9|14,14,14,14,14,14,14,14,14,14,14,14|AyM|Ceviche;Locro de papa;Encebollado|Galapagos wyjątkowe, ale kraj ma problemy z bezpieczeństwem.
+GY|Georgetown|3|-10|L|ABDG|240|2|3|0|P90|9-11,2-4|27,27,27,28,27,27,27,28,28,28,28,27|AyM|Pepperpot;Cook-up rice;Metemgee|Dżungla, ale słaba infrastruktura.
+CO|Bogota|5|-35|R|AB|110|2|1|0|P90|12-3,7-8|14,14,14,14,14,14,13,14,14,14,14,14|AyM|Bandeja paisa;Ajiaco;Arepa|Medellín i Cartagena ładne, ale przestępczość i kontrasty.
+PY|Asunción|3|-40|R|C|220|1|1|0|P90|4-9|28,27,26,23,20,18,18,19,21,24,26,27|Ay|Chipa;Sopa paraguaya;Asado|Mało atrakcji i skromna infrastruktura.
+PE|Lima|5|-30|R|ABC|220|2|1|0|P90|5-9|23,24,23,21,19,17,17,16,17,18,20,22|AyM|Ceviche;Lomo saltado;Ají de gallina|Machu Picchu bajeczne, ale miasta zaniedbane.
+SR|Paramaribo|3|-20|L|CF|127|1|2|0|EV90|8-11|26,26,27,27,27,27,27,28,28,28,27,27|AyM|Roti;Pom;Moksi alesi|Ciekawa kultura, słaba infrastruktura turystyczna.
+UY|Montevideo|7|+5|R|CFIL|220|2|2|1|P90|11-3|23,22,21,17,14,11,11,12,13,16,19,21|A|Chivito;Asado;Dulce de leche|Spokojnie i bezpiecznie, europejska atmosfera.
+VE|Caracas|1|-40|R|AB|120|1|1|0|P90|12-4|21,22,23,24,24,23,23,23,23,23,22,21|AyM|Arepa;Pabellón criollo;Hallaca|Kryzys i przestępczość, MSZ odradza podróże.

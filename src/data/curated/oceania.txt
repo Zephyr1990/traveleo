@@ -1,0 +1,15 @@
+# ISO|stolica|ocena|koszty vs PL %|ruch|wtyczki|napięcie|napiwki|angielski|woda|wjazd|najlepsze miesiące|temp. stolicy I-XII|szczepienia|dania|uzasadnienie
+AU|Canberra|9|+60|L|I|230|1|3|1|ETA90|9-11,3-5|21,20,18,13,10,7,6,7,10,13,16,19||Meat pie;Barramundi;Pavlova|Czysto, bezpiecznie i świetna przyroda, ale daleko i drogo.
+FJ|Suva|7|+10|L|I|240|1|3|0|P120|5-10|27,27,27,26,25,24,23,23,24,25,26,27|A|Kokoda;Lovo;Rourou|Resorty w dobrym standardzie, poza nimi skromnie.
+KI|Tarawa Południowa|2|+10|L|I|240|0|2|0|P30|4-10|28,28,28,28,28,28,28,28,28,28,28,28|A|Palusami;Ryba;Breadfruit|Bardzo odległe, słaba infrastruktura.
+FM|Palikir|4|+20|R|AB|120|1|3|0|P30|1-4|27,27,27,27,27,27,27,27,27,27,27,27|A|Ryba z grilla;Taro;Breadfruit|Nurkowanie, ale bardzo skromna infrastruktura.
+NR|Yaren|2|+20|L|I|240|0|3|0|V|5-10|28,28,28,28,28,28,28,28,28,28,28,28|A|Coconut fish;Ryba;Ryż|Niewiele do zwiedzania i skromne warunki.
+NZ|Wellington|10|+50|L|I|230|0|3|1|ETA90|12-3|17,18,16,14,12,10,9,10,11,12,14,16||Hāngi;Jagnięcina;Pavlova|Dziewicza przyroda, bardzo czysto i bezpiecznie.
+PW|Ngerulmud|6|+20|R|AB|120|1|3|0|VOA30|2-4|27,27,27,28,28,28,27,27,27,27,28,27|A|Ryba z grilla;Taro;Tapioka|Świetne nurkowanie, skromna infrastruktura.
+PG|Port Moresby|1|+10|L|I|240|1|2|0|EV60|5-10|28,28,27,27,27,26,26,26,26,27,28,28|AM|Mumu;Kaukau;Sago|Wysoka przestępczość, MSZ odradza część regionów.
+WS|Apia|6|0|L|I|230|0|3|0|P60|5-10|27,27,27,27,27,26,26,26,26,27,27,27|A|Oka;Palusami;Sapasui|Piękne plaże, skromne warunki.
+TO|Nukuʻalofa|5|0|L|I|240|0|3|0|P30|5-10|26,27,26,25,23,22,22,22,22,23,24,25|A|Ota ika;Lu pulu;Faikakai|Wieloryby i plaże, skromna infrastruktura.
+TV|Funafuti|2|+10|L|I|220|0|2|0|VOA30|5-10|28,28,28,28,28,28,28,28,28,28,28,28|A|Pulaka;Ryba;Kokos|Bardzo odległe, niewiele udogodnień.
+VU|Port Vila|5|+20|R|CGI|220|0|2|0|P30|5-10|27,27,27,26,25,24,23,23,24,25,26,26|AM|Lap lap;Tuluk;Simboro|Ciekawe wulkany, skromna infrastruktura.
+MH|Majuro|3|+20|R|AB|120|0|3|0|VOA30|12-4|28,28,28,28,28,28,28,28,28,28,28,28|A|Ryba z grilla;Breadfruit;Jaj|Bardzo odległe i skromne warunki.
+SB|Honiara|2|+10|L|GI|230|0|2|0|VOA90|5-10|27,27,27,27,27,26,26,26,26,27,27,27|AM|Poi;Ryba w mleku kokosowym;Ulu|Słaba infrastruktura i ryzyko malarii.

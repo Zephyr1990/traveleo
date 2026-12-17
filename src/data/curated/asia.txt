@@ -1,0 +1,49 @@
+# ISO|stolica|ocena|koszty vs PL %|ruch|wtyczki|napięcie|napiwki|angielski|woda|wjazd|najlepsze miesiące|temp. stolicy I-XII|szczepienia|dania|uzasadnienie
+AF|Kabul|1|-60|R|CF|220|1|1|0|V|4-5,9-10|-2,0,7,13,18,23,25,24,20,14,7,2|AM|Kabuli pulao;Mantu;Bolani|Strefa wysokiego ryzyka, MSZ odradza podróże.
+SA|Rijad|6|+5|R|G|230|2|2|2|EV90|11-3|15,17,22,27,33,36,37,37,34,28,21,16|A|Kabsa;Jareesh;Mutabbaq|Nowoczesne miasta i drogi, ale konserwatywnie i upalnie.
+AM|Erywań|6|-25|R|CF|230|1|2|1|P180|5-6,9-10|-3,0,6,13,17,22,26,26,21,14,7,0|A|Chorowac;Dolma;Lawasz|Erywań przyjemny, prowincja uboga i zaniedbana.
+AZ|Baku|5|-25|R|CF|220|1|1|2|EV30|4-6,9-10|4,4,7,12,18,23,26,26,22,16,11,6|A|Plow;Dolma;Kutaby|Baku nowoczesne, reszta kraju odstaje od standardu.
+BH|Manama|7|+10|R|G|230|2|3|2|VOA14|11-3|17,18,21,25,30,33,34,35,33,29,24,19|A|Machboos;Muhammar;Halwa bahrajńska|Wygodne, czyste hotele i centra handlowe.
+BD|Dhaka|1|-60|L|CDGK|220|1|1|0|VOA30|11-2|19,22,26,29,29,29,29,29,29,27,24,20|AM|Biryani;Ilish curry;Panta bhat|Ogromne zatłoczenie, zanieczyszczenie i brud.
+BT|Thimphu|7|+10|L|CDFGM|230|1|2|0|V|3-5,9-11|4,6,9,12,16,19,20,20,19,15,10,6|A|Ema datshi;Momo;Red rice|Czysto i spokojnie, ale tylko w zorganizowanej wycieczce z opłatą.
+BN|Bandar Seri Begawan|8|-5|L|G|240|0|3|2|P90|2-4|27,27,28,28,28,28,28,28,28,27,27,27|A|Ambuyat;Nasi katok;Kelupis|Bardzo czysto i spokojnie, choć mało atrakcji.
+CN|Pekin|6|-10|R|ACI|220|0|1|0|P30|4-5,9-10|-3,0,7,15,21,25,27,26,21,13,5,-1|A|Kaczka po pekińsku;Pierożki jiaozi;Mapo tofu|Nowoczesne metropolie, ale smog, tłumy i różna higiena toalet.
+PH|Manila|4|-35|R|ABC|220|2|3|0|P30|12-4|26,26,27,29,30,29,28,28,28,28,27,26|AM|Adobo;Lechon;Sinigang|Piękne plaże, ale Manila brudna i chaotyczna.
+GE|Tbilisi|6|-30|R|CF|220|2|2|1|ID|5-6,9-10|1,3,7,13,18,22,25,25,20,14,7,3||Chaczapuri;Chinkali;Mcwadi|Gościnnie i tanio, ale poza centrami zaniedbane.
+IN|Nowe Delhi|2|-60|L|CDM|230|2|3|0|EV30|10-3|14,17,23,29,33,34,31,30,29,26,20,15|AYM|Butter chicken;Biryani;Masala dosa|Duży brud, zanieczyszczenie i chaos na ulicach.
+ID|Dżakarta|5|-35|L|CF|230|1|2|0|VOA30|5-9|27,27,28,28,28,28,28,28,28,28,28,27|AM|Nasi goreng;Rendang;Satay|Bali w dobrym standardzie, ale poza resortami śmieci i chaos.
+IQ|Bagdad|1|-40|R|CDG|230|1|1|0|VOA30|11-3|10,13,17,23,29,33,35,35,31,25,17,11|A|Masgouf;Dolma;Kubba|Wysokie ryzyko, MSZ odradza podróże.
+IR|Teheran|2|-50|R|CF|220|1|1|2|V|4-5,10|3,6,11,17,23,28,31,30,26,19,11,5|A|Czelo kebab;Ghormeh sabzi;Fesendżan|Napięta sytuacja polityczna, MSZ odradza podróże.
+IL|Jerozolima|6|+70|R|CH|230|2|3|1|ETA90|4-5,10-11|9,10,12,16,20,22,24,24,23,20,15,11||Hummus;Falafel;Szakszuka|Wysoki standard, ale sytuacja bezpieczeństwa niestabilna.
+YE|Sana|1|-60|R|ADG|230|1|1|0|V|10-3|12,14,16,18,20,21,22,22,20,16,13,12|AM|Saltah;Mandi;Fahsa|Wojna, MSZ odradza podróże.
+JO|Amman|6|+10|R|CDFGJ|230|2|2|0|VOA30|3-5,10-11|8,10,13,17,22,25,27,27,25,21,15,10|A|Mansaf;Maqluba;Falafel|Petra i Wadi Rum świetne, ale poza nimi śmieci i kurz.
+JP|Tokio|10|+10|L|AB|100|0|1|1|P90|3-5,10-11|5,6,9,15,19,22,26,27,24,18,13,8||Sushi;Ramen;Tempura|Wzór czystości i porządku, wszystko działa idealnie.
+KH|Phnom Penh|3|-40|R|ACG|230|1|2|0|EV30|11-3|27,28,30,31,30,29,29,28,28,28,27,26|AM|Amok;Lok lak;Kuy teav|Angkor zachwyca, ale miasta brudne i chaotyczne.
+QA|Doha|8|+25|R|DG|240|2|3|2|P90|11-3|18,19,22,27,32,35,36,36,33,30,25,20||Machboos;Harees;Balaleet|Nowoczesna, bardzo czysta i bezpieczna Doha.
+KZ|Astana|5|-35|R|CF|220|1|1|2|P30|5-9|-14,-13,-6,5,13,19,21,19,12,4,-5,-11|A|Beszbarmak;Plow;Baursaki|Nowoczesne Astana i Ałmaty, reszta kraju odstaje.
+KG|Biszkek|4|-50|R|CF|220|1|1|0|P60|6-9|-3,-1,6,13,18,23,25,24,19,11,4,-1|A|Łagman;Plow;Manty|Piękne góry, ale prowincja uboga i słabo zadbana.
+KR|Seul|10|+20|R|CF|220|0|2|2|ETA90|4-5,9-10|-2,1,6,13,18,23,25,26,22,15,8,0||Bibimbap;Bulgogi;Kimchi jjigae|Czysto, bezpiecznie i nowocześnie, standard wyższy niż europejski.
+KP|Pjongjang|1|-20|R|AC|220|0|1|0|V|5-6,9-10|-6,-3,4,11,17,21,24,25,19,12,4,-3|A|Naengmyeon;Kimchi;Bulgogi|Kraj zamknięty, praktycznie niedostępny dla turystów.
+KW|Kuwejt|7|+5|R|CG|240|2|2|2|EV90|11-3|13,15,20,26,33,37,38,38,35,29,21,15|A|Machboos;Mutabbaq samak;Harees|Wygodnie i czysto, ale bardzo upalnie i mało atrakcji.
+LA|Wientian|4|-50|R|ABCEF|230|1|1|0|EV30|11-2|21,23,26,28,28,28,28,28,28,27,24,21|AM|Laap;Khao niao;Tam mak hoong|Spokojny Luang Prabang, ale ogólnie słaba infrastruktura.
+LB|Bejrut|3|-10|R|ABCDG|220|2|3|0|VOA30|4-6,9-10|14,14,16,19,22,25,27,28,27,24,19,16|A|Tabbouleh;Kibbeh;Mezze|Kryzys gospodarczy i niestabilnie, MSZ odradza część regionów.
+MV|Malé|9|+20|L|CDGJKL|230|2|3|2|P30|12-4|28,28,29,29,29,29,28,28,28,28,28,28||Mas huni;Garudhiya;Hedhikaa|Resorty na wyspach w nienagannym standardzie.
+MY|Kuala Lumpur|7|-20|L|G|240|1|3|2|P90|5-9|27,27,28,28,28,28,28,28,27,27,27,27|A|Nasi lemak;Laksa;Roti canai|KL i Langkawi zadbane, ale wilgotno i miejscami brudno.
+MM|Naypyidaw|1|-50|R|CDFG|230|1|1|0|V|11-2|21,23,26,29,29,27,27,26,26,26,24,21|AM|Mohinga;Sałatka z herbaty;Curry birmańskie|Wojna domowa, MSZ odradza podróże.
+MN|Ułan Bator|4|-35|R|CE|230|1|1|0|P30|6-8|-22,-17,-8,2,10,15,18,16,9,0,-11,-19|A|Buuz;Khuushuur;Khorkhog|Dzika przyroda, ale stolica brudna i infrastruktura słaba.
+NP|Katmandu|3|-60|L|CDM|230|2|2|0|VOA90|10-11,3-4|10,12,16,19,21,23,24,24,23,20,15,11|AM|Momo;Dal bhat;Sel roti|Himalaje piękne, ale Katmandu zakurzone i brudne.
+OM|Maskat|8|0|R|G|240|1|3|2|P14|10-3|21,22,25,29,33,35,34,32,31,29,25,22|A|Shuwa;Majboos;Halwa omańska|Czysto, spokojnie i bezpiecznie, piękne krajobrazy.
+PK|Islamabad|2|-65|L|CD|230|1|2|0|EV30|10-3|10,12,17,23,28,32,30,29,28,23,17,12|AYM|Biryani;Nihari;Karahi|Problemy z bezpieczeństwem i higieną.
+PS|Ramallah|2|-20|R|CH|230|1|2|0|ETA90|4-5,10|8,9,12,16,20,23,24,25,23,20,15,10|A|Musakhan;Maqluba;Knafeh|Niestabilna sytuacja, MSZ odradza podróże.
+SG|Singapur|10|+90|L|G|230|0|3|1|P90|2-4|27,27,28,28,29,29,28,28,28,28,27,27||Chicken rice;Chili crab;Laksa|Jedno z najczystszych miast świata, wszystko działa.
+LK|Kolombo|5|-45|L|DGM|230|2|2|0|ETA30|12-3|27,27,28,29,29,28,28,28,28,27,27,27|A|Rice and curry;Kottu;Hoppers|Piękne plaże i plantacje, ale miasta brudne.
+SY|Damaszek|1|-50|R|CEL|220|1|1|0|V|4-5,10|7,9,12,16,21,25,27,27,24,19,13,8|A|Kibbeh;Fattoush;Shawarma|Wysokie ryzyko, MSZ odradza podróże.
+TJ|Duszanbe|3|-55|R|CF|220|1|1|0|EV60|5-6,9-10|2,4,10,16,20,25,28,26,21,15,9,4|A|Plow;Qurutob;Sambusa|Piękne Pamiry, ale bieda i słaba infrastruktura.
+TH|Bangkok|6|-20|L|ABCO|230|1|2|0|P60|11-2|27,28,30,31,30,29,29,29,28,28,28,26|A|Pad thai;Tom yum;Green curry|Wygodne resorty, ale na ulicach brud i chaos.
+TW|Tajpej|9|+5|R|AB|110|0|2|2|P90|10-12,3-4|16,16,18,22,25,28,30,30,28,25,21,18||Beef noodle soup;Xiaolongbao;Bubble tea|Czysto, bezpiecznie i świetna komunikacja, podobnie do Japonii.
+TL|Dili|2|-30|L|CEFI|220|1|1|0|VOA30|5-11|27,27,27,27,27,26,25,25,26,27,28,28|AM|Ikan sabuko;Batar daan;Tukir|Bardzo słaba infrastruktura turystyczna.
+TR|Ankara|7|-25|R|CF|230|2|2|2|P90|4-6,9-10|0,2,6,12,16,20,24,24,19,13,7,2||Kebab;Baklawa;Menemen|Kurorty i Stambuł w dobrym standardzie, prowincja mniej zadbana.
+TM|Aszchabad|2|-40|R|BCF|220|1|1|0|V|4-5,9-10|4,6,11,17,23,28,31,29,23,16,9,5|A|Plow;Dograma;Manty|Kraj bardzo zamknięty, trudno dostępny.
+UZ|Taszkent|5|-45|R|CF|220|1|1|0|P30|4-5,9-10|2,4,10,16,22,27,29,27,21,14,8,3|A|Plow;Samsa;Łagman|Samarkanda i Buchara zachwycają, reszta mniej zadbana.
+VN|Hanoi|5|-40|R|AC|220|1|2|0|P45|10-4|17,18,20,24,28,30,30,29,28,25,22,18|AM|Pho;Bun cha;Banh mi|Pyszna kuchnia, ale hałas, smog i brud w miastach.
+AE|Abu Zabi|9|+40|R|G|230|2|3|2|P90|11-3|19,20,23,27,32,34,36,36,33,30,25,21||Machboos;Luqaimat;Shawarma|Nowoczesne, bardzo czyste i bezpieczne.

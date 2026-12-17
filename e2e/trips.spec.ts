@@ -1,0 +1,60 @@
+import { expect, test } from '@playwright/test';
+import { mockNetwork, seed } from './helpers';
+
+test('adding a trip stamps the passport and marks the country on the map', async ({ page }) => {
+  await mockNetwork(page);
+  await page.goto('./#/trip/new');
+  await page.getByLabel('1 · KRAJ').fill('hiszp');
+  await page.getByRole('option', { name: 'Hiszpania' }).click();
+  await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
+  await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
+  await page.getByLabel('3 · PRZYLOT').fill('2025-03-12');
+  await page.getByLabel('POWRÓT').fill('2025-03-19');
+  await expect(page.locator('.stamp-preview')).toContainText('12.03 → 19.03');
+  await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
+
+  await expect(page).toHaveURL(/#\/passport$/);
+  await expect(page.getByRole('link', { name: /Hiszpania.*Teneryfa/ })).toBeVisible();
+  await expect(page.getByText('1 podróż · 1 kraj · od 2025')).toBeVisible();
+
+  await page.getByRole('link', { name: 'Mapa', exact: true }).click();
+  await expect(page.locator('path[data-iso="ES"]').first()).toHaveClass(/visited/);
+  await expect(page.locator('.pin-label')).toHaveText('TENERYFA');
+
+  await page.getByRole('link', { name: 'Statystyki', exact: true }).click();
+  await expect(page.getByRole('img', { name: '001' })).toBeVisible();
+  await expect(page.getByText('Hiszpania, Teneryfa · 03.2025')).toBeVisible();
+});
+
+test('a region that cannot be found still saves, without a pin', async ({ page }) => {
+  await mockNetwork(page, { place: null });
+  await page.goto('./#/trip/new/IT');
+  await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Gdzieś daleko');
+  await expect(page.getByText('Nie znalazłem tego miejsca')).toBeVisible();
+  await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
+  await expect(page.getByRole('link', { name: /Włochy.*Gdzieś daleko/ })).toBeVisible();
+});
+
+test('a trip can be edited and deleted', async ({ page }) => {
+  await mockNetwork(page);
+  await seed(page, { trips: [{ id: 't1', iso: 'PT', region: 'Lizbona', from: '2023-09-09', to: '2023-09-15' }] });
+  await page.goto('./#/passport');
+  await page.getByRole('link', { name: /Portugalia/ }).click();
+  await page.getByLabel('POWRÓT').fill('2023-09-01');
+  await page.getByRole('button', { name: 'Zapisz zmiany' }).click();
+  await expect(page.getByRole('alert')).toHaveText('Powrót nie może być przed przylotem.');
+  page.once('dialog', (d) => void d.accept());
+  await page.getByRole('button', { name: 'Usuń podróż' }).click();
+  await expect(page.getByText('Paszport jest jeszcze pusty')).toBeVisible();
+});
+
+test('a country can be marked visited without dates', async ({ page }) => {
+  await mockNetwork(page);
+  await page.goto('./#/country/DE');
+  await page.getByRole('link', { name: 'Byłem tu' }).click();
+  await page.getByRole('button', { name: 'Nie pamiętam dat, oznacz tylko jako odwiedzony' }).click();
+  await expect(page).toHaveURL(/#\/country\/DE$/);
+  await expect(page.getByText('ODWIEDZONY', { exact: true })).toBeVisible();
+  await page.goto('./#/passport');
+  await expect(page.getByRole('link', { name: 'Niemcy' })).toBeVisible();
+});

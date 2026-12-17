@@ -1,0 +1,201 @@
+import { useState } from 'preact/hooks';
+import { CountryOutline } from '../components/CountryOutline';
+import { Icon } from '../components/Icon';
+import { dateRange } from '../components/Stamp';
+import { TabBar } from '../components/TabBar';
+import { country, subregionPl } from '../lib/countries';
+import { currencyName, offsetMinutes } from '../lib/facts';
+import { signedPercent } from '../lib/format';
+import { hrefs } from '../lib/router';
+import { isOwnScore, scoreOf, setScore, setStatus, statusOf, statuses, tripsOf, visited } from '../lib/store';
+import type { Country } from '../lib/types';
+
+export function verdict(score: number): string {
+  if (score >= 9) return 'JEDŹ!';
+  if (score >= 7) return 'WARTO';
+  if (score >= 5) return 'MOŻE';
+  return 'ODPUŚĆ';
+}
+
+function utcText(c: Country): string {
+  const m = offsetMinutes(c.tz, new Date());
+  const h = m / 60;
+  const text = Number.isInteger(h) ? String(Math.abs(h)) : `${Math.trunc(Math.abs(h))}:${String(Math.abs(m) % 60).padStart(2, '0')}`;
+  return m === 0 ? 'UTC' : `UTC${m > 0 ? '+' : '−'}${text}`;
+}
+
+function NumbeoLink({ c }: { c: Country }) {
+  const href = `https://www.numbeo.com/cost-of-living/compare_countries_result.jsp?country1=Poland&country2=${encodeURIComponent(c.nameEn).replace(/%20/g, '+')}`;
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer">
+      szacunek · porównaj na Numbeo
+    </a>
+  );
+}
+
+export function CountryView({ iso }: { iso: string }) {
+  const c = country(iso);
+  const [picking, setPicking] = useState(false);
+  if (!c) {
+    return (
+      <div class="screen paper">
+        <div class="empty">
+          Nie znam takiego kraju.
+          <a class="btn outline" href={hrefs.map()}>
+            Wróć do mapy
+          </a>
+        </div>
+        <TabBar active="map" />
+      </div>
+    );
+  }
+  void statuses.value;
+  const status = statusOf(c.iso);
+  const isVisited = visited.value.has(c.iso);
+  const score = scoreOf(c);
+  const own = isOwnScore(c.iso);
+  const myTrips = tripsOf(c.iso);
+  const cur = c.currencies[0];
+  const cost = c.cost;
+  const fillLeft = cost >= 0 ? 50 : Math.max(0, 50 + cost / 2);
+  const fillWidth = Math.min(50, Math.abs(cost) / 2);
+  const long = c.name.length > 14;
+
+  return (
+    <div class="country-screen">
+      <div class="country-top">
+        <a class="pill solid" href={hrefs.map()}>
+          <Icon name="back" size={20} stroke={2} />
+          Świat
+        </a>
+        <span class="code-tag">
+          {c.iso} · {subregionPl(c)}
+        </span>
+      </div>
+      <div class="country-name">
+        <h1 class={long ? 'display long' : 'display'}>{c.name}</h1>
+        <span class="country-sub">
+          Stolica {c.capitalPl}
+          {cur ? ` · waluta ${currencyName(cur.code)} (${cur.code})` : ''} · {utcText(c)}
+        </span>
+      </div>
+      <div class="outline-wrap">
+        <CountryOutline country={c} />
+        {isVisited && <span class="visited-stamp">ODWIEDZONY</span>}
+      </div>
+      <a class="info-link" href={hrefs.details(c.iso)}>
+        Przed wyjazdem: 16 info
+        <Icon name="next" size={18} stroke={2} />
+      </a>
+
+      <section class="ticket" aria-label="Karta kraju">
+        <div class="ticket-head">
+          <div class={score <= 4 ? 'score-stamp low' : 'score-stamp'} aria-label={`Ocena ${score} na 10`}>
+            <b>
+              {score}
+              <small>/10</small>
+            </b>
+            <span>{verdict(score)}</span>
+          </div>
+          <div class="ticket-why">
+            <span class="mono-label">Czy pojechać{own ? ' · Twoja ocena' : ''}</span>
+            <p>{c.why}</p>
+            <button class="link-btn" type="button" onClick={() => setPicking(!picking)} aria-expanded={picking}>
+              {picking ? 'Gotowe' : 'Zmień moją ocenę'}
+            </button>
+          </div>
+        </div>
+        {picking && (
+          <div class="score-picker">
+            <div class="grid" role="group" aria-label="Twoja ocena">
+              {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
+                <button key={n} type="button" aria-pressed={score === n} onClick={() => void setScore(c.iso, n === c.score ? null : n)}>
+                  {n}
+                </button>
+              ))}
+            </div>
+            {own && (
+              <button class="link-btn" type="button" onClick={() => void setScore(c.iso, null)}>
+                Przywróć ocenę aplikacji ({c.score}/10)
+              </button>
+            )}
+          </div>
+        )}
+
+        <div class="perforation" />
+
+        <div class="ticket-section">
+          <div class="cost-row">
+            <span class="mono-label">Koszty życia vs Polska</span>
+            <b>{c.iso === 'PL' ? 'DOM' : signedPercent(cost)}</b>
+          </div>
+          <div class="cost-bar" aria-hidden="true">
+            <span class={cost < 0 ? 'fill cheaper' : 'fill'} style={{ left: `${fillLeft}%`, width: `${fillWidth}%` }} />
+            <span class="home" />
+          </div>
+          <div class="cost-scale">
+            <span>taniej</span>
+            <span>| Polska</span>
+            <NumbeoLink c={c} />
+          </div>
+        </div>
+
+        <div class="ticket-section">
+          <span class="mono-label">Co zjeść</span>
+          <div class="dishes">
+            {c.dishes.map((d) => (
+              <span key={d}>{d}</span>
+            ))}
+          </div>
+        </div>
+
+        {myTrips.length > 0 && (
+          <div class="ticket-section">
+            <span class="mono-label">Twoje podróże</span>
+            <div class="my-trips">
+              {myTrips.map((t) => (
+                <a key={t.id} href={hrefs.trip(t.id)}>
+                  <span>{t.region || c.name}</span>
+                  <span>
+                    {dateRange(t)}.{t.from.slice(0, 4)}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {isVisited ? (
+          <div class="ticket-actions" style={{ gridTemplateColumns: '1fr' }}>
+            <a class="btn primary" href={hrefs.newTrip(c.iso)}>
+              <Icon name="plus" size={18} stroke={2.2} />
+              Dodaj podróż do tego kraju
+            </a>
+            {myTrips.length === 0 && (
+              <button class="link-btn" type="button" style={{ justifySelf: 'center' }} onClick={() => void setStatus(c.iso, null)}>
+                Usuń oznaczenie „odwiedzony”
+              </button>
+            )}
+          </div>
+        ) : (
+          <div class="ticket-actions">
+            <button
+              class="btn wish"
+              type="button"
+              aria-pressed={status === 'wish'}
+              onClick={() => void setStatus(c.iso, status === 'wish' ? null : 'wish')}
+            >
+              <Icon name="star" size={18} />
+              {status === 'wish' ? 'Na liście ✓' : 'Chcę jechać'}
+            </button>
+            <a class="btn outline" href={hrefs.newTrip(c.iso)}>
+              <Icon name="plus" size={18} stroke={2.2} />
+              Byłem tu
+            </a>
+          </div>
+        )}
+      </section>
+      <TabBar active="map" />
+    </div>
+  );
+}

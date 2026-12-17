@@ -1,0 +1,98 @@
+import { signal } from '@preact/signals';
+
+export type Route =
+  | { name: 'map' }
+  | { name: 'country'; iso: string }
+  | { name: 'details'; iso: string }
+  | { name: 'countries' }
+  | { name: 'passport' }
+  | { name: 'trip'; id: string | null; iso: string | null }
+  | { name: 'stats' }
+  | { name: 'collections' }
+  | { name: 'collection'; id: string }
+  | { name: 'collectionEdit'; id: string | null }
+  | { name: 'badges' }
+  | { name: 'replay' }
+  | { name: 'discover' }
+  | { name: 'settings' };
+
+const ISO = /^[A-Z]{2}$/;
+
+export function parseHash(hash: string): Route {
+  const path = hash.replace(/^#/, '') || '/';
+  const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+  switch (parts[0]) {
+    case 'country': {
+      const iso = (parts[1] ?? '').toUpperCase();
+      if (!ISO.test(iso)) return { name: 'map' };
+      return parts[2] === 'info' ? { name: 'details', iso } : { name: 'country', iso };
+    }
+    case 'countries':
+      return { name: 'countries' };
+    case 'passport':
+      return { name: 'passport' };
+    case 'trip':
+      if (parts[1] === 'new') {
+        const iso = (parts[2] ?? '').toUpperCase();
+        return { name: 'trip', id: null, iso: ISO.test(iso) ? iso : null };
+      }
+      return parts[1] ? { name: 'trip', id: parts[1], iso: null } : { name: 'trip', id: null, iso: null };
+    case 'stats':
+      return { name: 'stats' };
+    case 'collections':
+      if (parts[1] === 'new') return { name: 'collectionEdit', id: null };
+      if (parts[1] && parts[2] === 'edit') return { name: 'collectionEdit', id: parts[1] };
+      if (parts[1]) return { name: 'collection', id: parts[1] };
+      return { name: 'collections' };
+    case 'badges':
+      return { name: 'badges' };
+    case 'replay':
+      return { name: 'replay' };
+    case 'discover':
+      return { name: 'discover' };
+    case 'settings':
+      return { name: 'settings' };
+    default:
+      return { name: 'map' };
+  }
+}
+
+export const hrefs = {
+  map: () => '#/',
+  country: (iso: string) => `#/country/${iso}`,
+  details: (iso: string) => `#/country/${iso}/info`,
+  countries: () => '#/countries',
+  passport: () => '#/passport',
+  newTrip: (iso?: string) => (iso ? `#/trip/new/${iso}` : '#/trip/new'),
+  trip: (id: string) => `#/trip/${encodeURIComponent(id)}`,
+  stats: () => '#/stats',
+  collections: () => '#/collections',
+  collection: (id: string) => `#/collections/${encodeURIComponent(id)}`,
+  collectionEdit: (id: string) => `#/collections/${encodeURIComponent(id)}/edit`,
+  collectionNew: () => '#/collections/new',
+  badges: () => '#/badges',
+  replay: () => '#/replay',
+  discover: () => '#/discover',
+  settings: () => '#/settings',
+};
+
+const hasWindow = typeof window !== 'undefined';
+
+export const route = signal<Route>(parseHash(hasWindow ? window.location.hash : ''));
+
+if (hasWindow) {
+  window.addEventListener('hashchange', () => {
+    route.value = parseHash(window.location.hash);
+    window.scrollTo(0, 0);
+  });
+}
+
+export function navigate(hash: string, opts: { replace?: boolean } = {}): void {
+  if (opts.replace) {
+    history.replaceState(null, '', hash);
+    route.value = parseHash(hash);
+    window.scrollTo(0, 0);
+  } else {
+    window.location.hash = hash;
+  }
+}
