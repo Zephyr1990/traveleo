@@ -3,16 +3,16 @@
 A|atakama|*|Dolina Księżycowa|San Pedro de Atacama|natura|Solne formacje i wydmy o zachodzie słońca.|en:Valle de la Luna (Chile)|-22.9100|-68.2800
 A|atakama||Gejzery El Tatio|San Pedro de Atacama|natura|Pola gejzerów na wysokości 4300 m o świcie.|en:El Tatio|-22.3300|-68.0100
 A|atakama||Laguna Miscanti|Socaire|natura|Błękitne laguny altiplano pod wulkanami.|en:Miscanti Lake|-23.7400|-67.7700
-A|atakama||Salar de Atacama|San Pedro de Atacama|natura|Solnisko z flamingami w lagunie Chaxa.|en:Salar de Atacama|-23.5000|-68.2500
-A|santiago|*|Valparaíso|Valparaíso|miasto|Kolorowe wzgórza, windy i murale portowego miasta.|en:Valparaíso|-33.0472|-71.6127
+A|atakama||Salar de Atacama|San Pedro de Atacama|natura|Solnisko z flamingami w lagunie Chaxa.|pl:Salar de Atacama|-23.5000|-68.2500
+A|santiago|*|Valparaíso|Valparaíso|miasto|Kolorowe wzgórza, windy i murale portowego miasta.|pl:Valparaíso|-33.0472|-71.6127
 A|santiago||Wzgórze San Cristóbal|Santiago|miasto|Kolejka na wzgórze z widokiem na Andy.|en:San Cristóbal Hill|-33.4250|-70.6330
-A|santiago||Dolina Colchagua|Santa Cruz|natura|Winnice carménère pod Andami.|en:Santa Cruz, Chile|-34.6390|-71.3650
-A|santiago||Dolina Elqui|Vicuña|natura|Pisco, obserwatoria i najczystsze niebo do oglądania gwiazd.|en:Elqui Valley|-30.0300|-70.5000
-A|jeziora|*|Wulkan Osorno|Puerto Varas|gory|Idealny stożek nad jeziorem Llanquihue.|en:Osorno (volcano)|-41.1000|-72.4930
-A|jeziora||Wulkan Villarrica|Pucón|gory|Czynny wulkan z jeziorem lawy, wejście z przewodnikiem.|en:Villarrica (volcano)|-39.4200|-71.9400
-A|jeziora||Kościoły na Chiloé|Castro|zabytek|Drewniane kościoły z listy UNESCO na wyspie Chiloé.|en:Churches of Chiloé|-42.4800|-73.7600
+A|santiago||Dolina Colchagua|Santa Cruz|natura|Winnice carménère pod Andami.|pl:Santa Cruz (Chile)|-34.6390|-71.3650
+A|santiago||Dolina Elqui|Vicuña|natura|Pisco, obserwatoria i najczystsze niebo do oglądania gwiazd.|en:Elqui Province|-30.0300|-70.5000
+A|jeziora|*|Wulkan Osorno|Puerto Varas|gory|Idealny stożek nad jeziorem Llanquihue.|pl:Osorno (wulkan)|-41.1000|-72.4930
+A|jeziora||Wulkan Villarrica|Pucón|gory|Czynny wulkan z jeziorem lawy, wejście z przewodnikiem.|pl:Villarrica (wulkan)|-39.4200|-71.9400
+A|jeziora||Kościoły na Chiloé|Castro|zabytek|Drewniane kościoły z listy UNESCO na wyspie Chiloé.|pl:Kościoły drewniane w Chiloé|-42.4800|-73.7600
 A|jeziora||Wodospady Petrohué|Petrohué|natura|Turkusowe kaskady pod wulkanem Osorno.|en:Petrohué Waterfalls|-41.1600|-72.4100
-A|patagonia|*|Torres del Paine|Puerto Natales|gory|Granitowe wieże, lodowce i szlak W.|en:Torres del Paine National Park|-51.0000|-73.0000
+A|patagonia|*|Torres del Paine|Puerto Natales|gory|Granitowe wieże, lodowce i szlak W.|pl:Torres del Paine|-51.0000|-73.0000
 A|patagonia||Lodowiec Grey|Torres del Paine|natura|Rejs pod czoło lodowca z błękitnymi górami lodowymi.|en:Grey Glacier|-51.0000|-73.2500
-A|patagonia||Marmurowe Katedry|Puerto Río Tranquilo|natura|Marmurowe jaskinie na jeziorze General Carrera.|en:Marble Caves|-46.6500|-72.6200
-A|patagonia||Carretera Austral|Coyhaique|natura|Szutrowa droga przez lasy deszczowe i lodowce.|en:Carretera Austral|-45.5700|-72.0700
+A|patagonia||Marmurowe Katedry|Puerto Río Tranquilo|natura|Marmurowe jaskinie na jeziorze General Carrera.|pl:Marmurowe Jaskinie w Chile|-46.6500|-72.6200
+A|patagonia||Carretera Austral|Coyhaique|natura|Szutrowa droga przez lasy deszczowe i lodowce.|pl:Carretera Austral|-45.5700|-72.0700

@@ -1,23 +1,23 @@
 # Nowa Zelandia. Atrakcje: A|region|*=na karcie kraju|nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|polnoc|*|Bay of Islands|Paihia|natura|144 wyspy, delfiny i miejsce traktatu Waitangi.|en:Bay of Islands|-35.2200|174.1200
-A|polnoc||Sky Tower|Auckland|miasto|Wieża nad Auckland z widokiem na zatoki i wulkany.|en:Sky Tower (Auckland)|-36.8485|174.7622
-A|polnoc||Waiheke|Auckland|natura|Wyspa winnic i plaż 40 minut promem od miasta.|en:Waiheke Island|-36.8000|175.1000
+A|polnoc|*|Bay of Islands|Paihia|natura|144 wyspy, delfiny i miejsce traktatu Waitangi.|pl:Bay of Islands|-35.2200|174.1200
+A|polnoc||Sky Tower|Auckland|miasto|Wieża nad Auckland z widokiem na zatoki i wulkany.|pl:Sky Tower (Auckland)|-36.8485|174.7622
+A|polnoc||Waiheke|Auckland|natura|Wyspa winnic i plaż 40 minut promem od miasta.|pl:Waiheke|-36.8000|175.1000
 A|polnoc||Przylądek Reinga|Cape Reinga|natura|Latarnia na styku Morza Tasmana i Pacyfiku.|en:Cape Reinga|-34.4290|172.6810
 A|srodek|*|Hobbiton|Matamata|zabytek|Wioska hobbitów z planu Władcy Pierścieni.|en:Hobbiton Movie Set|-37.8721|175.6829
 A|srodek||Te Puia|Rotorua|natura|Gejzer Pōhutu, błota i kultura Maorysów.|en:Te Puia|-38.1630|176.2510
-A|srodek||Jaskinie Waitomo|Waitomo|natura|Rejs łodzią pod sklepieniem świetlików.|en:Waitomo Glowworm Caves|-38.2610|175.1040
-A|srodek||Tongariro Alpine Crossing|Tongariro|gory|Najsłynniejszy jednodniowy szlak przez wulkany.|en:Tongariro Alpine Crossing|-39.1330|175.6500
-A|srodek||Te Papa|Wellington|muzeum|Muzeum narodowe z kolekcją maoryską i kałamarnicą olbrzymią.|en:Museum of New Zealand Te Papa Tongarewa|-41.2905|174.7820
-A|nelson|*|Park Narodowy Abel Tasman|Marahau|plaza|Złote zatoczki, kajaki i nadmorski szlak.|en:Abel Tasman National Park|-40.9000|173.0000
+A|srodek||Jaskinie Waitomo|Waitomo|natura|Rejs łodzią pod sklepieniem świetlików.|pl:Waitomo Glowworm|-38.2610|175.1040
+A|srodek||Tongariro Alpine Crossing|Tongariro|gory|Najsłynniejszy jednodniowy szlak przez wulkany.|pl:Tongariro Alpine Crossing|-39.1330|175.6500
+A|srodek||Te Papa|Wellington|muzeum|Muzeum narodowe z kolekcją maoryską i kałamarnicą olbrzymią.|pl:Muzeum Narodowe Nowej Zelandii Te Papa Tongarewa|-41.2905|174.7820
+A|nelson|*|Park Narodowy Abel Tasman|Marahau|plaza|Złote zatoczki, kajaki i nadmorski szlak.|pl:Abel Tasman National Park|-40.9000|173.0000
 A|nelson||Lodowiec Franz Josef|Franz Josef|natura|Lodowiec schodzący do lasu deszczowego.|en:Franz Josef Glacier|-43.4660|170.1830
-A|nelson||Punakaiki|Punakaiki|natura|Skały naleśnikowe i gejzery morskie.|en:Punakaiki|-42.1100|171.3270
+A|nelson||Punakaiki|Punakaiki|natura|Skały naleśnikowe i gejzery morskie.|pl:Punakaiki|-42.1100|171.3270
 A|nelson||Marlborough Sounds|Picton|natura|Zatopione doliny, rejsy i szlak Queen Charlotte.|en:Marlborough Sounds|-41.1000|174.0000
-A|canterbury|*|Aoraki/Mount Cook|Mount Cook Village|gory|Najwyższa góra kraju i szlak Hooker Valley.|en:Aoraki / Mount Cook|-43.5950|170.1420
-A|canterbury||Jezioro Tekapo|Tekapo|natura|Turkusowe jezioro, łubiny i rezerwat ciemnego nieba.|en:Lake Tekapo|-43.9000|170.5000
-A|canterbury||Kaikōura|Kaikōura|natura|Rejsy do kaszalotów i fok.|en:Kaikōura|-42.4000|173.6800
-A|canterbury||Akaroa|Akaroa|miasto|Francuskie miasteczko w kraterze wulkanu z delfinami.|en:Akaroa|-43.8040|172.9680
-A|otago|*|Milford Sound|Fiordland|natura|Fiord z wodospadami spadającymi z pionowych ścian.|en:Milford Sound|-44.6400|167.9000
-A|otago||Queenstown|Queenstown|miasto|Stolica przygody nad jeziorem Wakatipu.|en:Queenstown, New Zealand|-45.0312|168.6626
-A|otago||Wānaka|Wānaka|natura|Samotne drzewo w jeziorze i szlak Roys Peak.|en:Wānaka|-44.7000|169.1400
+A|canterbury|*|Aoraki/Mount Cook|Mount Cook Village|gory|Najwyższa góra kraju i szlak Hooker Valley.|pl:Góra Cooka|-43.5950|170.1420
+A|canterbury||Jezioro Tekapo|Tekapo|natura|Turkusowe jezioro, łubiny i rezerwat ciemnego nieba.|pl:Tekapo (jezioro)|-43.9000|170.5000
+A|canterbury||Kaikōura|Kaikōura|natura|Rejsy do kaszalotów i fok.|pl:Kaikoura|-42.4000|173.6800
+A|canterbury||Akaroa|Akaroa|miasto|Francuskie miasteczko w kraterze wulkanu z delfinami.|pl:Akaroa|-43.8040|172.9680
+A|otago|*|Milford Sound|Fiordland|natura|Fiord z wodospadami spadającymi z pionowych ścian.|pl:Zatoka Milforda|-44.6400|167.9000
+A|otago||Queenstown|Queenstown|miasto|Stolica przygody nad jeziorem Wakatipu.|pl:Queenstown (Nowa Zelandia)|-45.0312|168.6626
+A|otago||Wānaka|Wānaka|natura|Samotne drzewo w jeziorze i szlak Roys Peak.|pl:Wanaka (Nowa Zelandia)|-44.7000|169.1400
 A|otago||Półwysep Otago|Dunedin|natura|Albatrosy królewskie i pingwiny żółtookie.|en:Otago Peninsula|-45.8300|170.6300
