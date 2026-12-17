@@ -1,6 +1,6 @@
 # Tonga. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Vava'u|Neiafu|natura|Pływanie z humbakami.|en:Vavaʻu|-18.6500|-173.9800
+A|-||Vava'u|Neiafu|natura|Pływanie z humbakami.|pl:Vavaʻu|-18.6500|-173.9800
 A|-||Ha'amonga 'a Maui|Niutōua|zabytek|Kamienny trylit z XIII wieku.|en:Haʻamonga ʻa Maui|-21.1330|-175.0450
-A|-||Nuku'alofa|Nuku'alofa|miasto|Pałac królewski nad laguną.|en:Nukuʻalofa|-21.1390|-175.2040
+A|-||Nuku'alofa|Nuku'alofa|miasto|Pałac królewski nad laguną.|pl:Nukuʻalofa|-21.1390|-175.2040
 A|-||'Eua|'Eua|natura|Klify i lasy deszczowe.|en:ʻEua|-21.3700|-174.9300

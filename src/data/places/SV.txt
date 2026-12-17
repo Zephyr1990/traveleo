@@ -1,7 +1,7 @@
 # Salwador. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Joya de Cerén|San Juan Opico|zabytek|Wioska Majów zasypana popiołem.|en:Joya de Cerén|13.8270|-89.3570
-A|-||Juayúa|Juayúa|miasto|Kolonialne miasteczko na Ruta de las Flores.|en:Juayúa|13.8417|-89.7456
-A|-||El Tunco|La Libertad|plaza|Surfing na plażach Pacyfiku.|en:El Tunco|13.4930|-89.3830
-A|-||Wulkan Santa Ana|Cerro Verde|gory|Turkusowe jezioro w kraterze.|en:Santa Ana Volcano|13.8530|-89.6300
+A|-||Joya de Cerén|San Juan Opico|zabytek|Wioska Majów zasypana popiołem.|pl:Joya de Cerén|13.8270|-89.3570
+A|-||Juayúa|Juayúa|miasto|Kolonialne miasteczko na Ruta de las Flores.|pl:Juayúa|13.8417|-89.7456
+A|-||El Tunco|La Libertad|plaza|Surfing na plażach Pacyfiku.|en:Tourism in El Salvador|13.4930|-89.3830
+A|-||Wulkan Santa Ana|Cerro Verde|gory|Turkusowe jezioro w kraterze.|pl:Santa Ana (wulkan)|13.8530|-89.6300
 A|-||Suchitoto|Suchitoto|miasto|Kolonialne miasteczko nad jeziorem.|en:Suchitoto|13.9380|-89.0270

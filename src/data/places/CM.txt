@@ -1,6 +1,6 @@
 # Kamerun. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Góra Kamerun|Buea|gory|Czynny wulkan, najwyższy szczyt Afryki Zachodniej.|pl:Kamerun (wulkan)|4.2033|9.1700
-A|-||Wodospady Lobé|Kribi|plaza|Wodospady wpadające prosto do morza.|en:Kribi|2.8800|9.9000
+A|-||Wodospady Lobé|Kribi|plaza|Wodospady wpadające prosto do morza.|pl:Kribi|2.8800|9.9000
 A|-||Park Narodowy Waza|Waza|natura|Sawanna z lwami i słoniami.|pl:Park Narodowy Waza|11.3333|14.6667
 A|-||Limbe|Limbe|plaza|Czarne wulkaniczne plaże i ogród botaniczny.|pl:Limbé|4.0167|9.2000

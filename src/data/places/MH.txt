@@ -1,6 +1,6 @@
 # Wyspy Marshalla. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Atol Bikini|Bikini|natura|Wraki po próbach jądrowych, z listy UNESCO.|en:Bikini Atoll|11.5833|165.3833
-A|-||Majuro|Majuro|miasto|Stolica na wąskim atolu.|en:Majuro|7.0897|171.3803
-A|-||Atol Arno|Arno|plaza|Spokojny atol niedaleko Majuro.|en:Arno Atoll|7.0900|171.6800
-A|-||Atol Kwajalein|Kwajalein|natura|Jedna z największych lagun świata.|en:Kwajalein Atoll|9.1900|167.4200
+A|-||Atol Bikini|Bikini|natura|Wraki po próbach jądrowych, z listy UNESCO.|pl:Bikini (atol)|11.5833|165.3833
+A|-||Majuro|Majuro|miasto|Stolica na wąskim atolu.|pl:Majuro|7.0897|171.3803
+A|-||Atol Arno|Arno|plaza|Spokojny atol niedaleko Majuro.|pl:Arno (atol)|7.0900|171.6800
+A|-||Atol Kwajalein|Kwajalein|natura|Jedna z największych lagun świata.|pl:Kwajalein|9.1900|167.4200

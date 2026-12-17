@@ -3,5 +3,5 @@
 A|-||Wyspy Mamanuca|Denarau|plaza|Wysepki z rafami i resortami.|en:Mamanuca Islands|-17.6700|177.1000
 A|-||Wyspy Yasawa|Nacula|plaza|Łańcuch wysp z białymi plażami.|en:Yasawa Islands|-17.0000|177.3000
 A|-||Wydmy Sigatoka|Sigatoka|natura|Park narodowy wydm.|en:Sigatoka Sand Dunes National Park|-18.1700|177.5000
-A|-||Taveuni|Taveuni|natura|Ogrodowa wyspa z wodospadami.|en:Taveuni|-16.8500|-179.9700
-A|-||Levuka|Ovalau|zabytek|Dawna stolica kolonialna z listy UNESCO.|en:Levuka|-17.6830|178.8390
+A|-||Taveuni|Taveuni|natura|Ogrodowa wyspa z wodospadami.|pl:Taveuni|-16.8500|-179.9700
+A|-||Levuka|Ovalau|zabytek|Dawna stolica kolonialna z listy UNESCO.|pl:Levuka|-17.6830|178.8390

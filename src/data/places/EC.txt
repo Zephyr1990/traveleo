@@ -1,7 +1,7 @@
 # Ekwador. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Galapagos|Puerto Ayora|natura|Żółwie olbrzymie i nieustraszone zwierzęta.|en:Galápagos Islands|-0.7400|-90.3100
-A|-||Quito|Quito|miasto|Kolonialne centrum na wysokości 2800 m.|en:Quito|-0.2200|-78.5125
-A|-||Cotopaxi|Latacunga|gory|Ośnieżony stożek wulkanu.|en:Cotopaxi|-0.6838|-78.4370
-A|-||Baños|Baños|natura|Wodospady i huśtawka na końcu świata.|en:Baños de Agua Santa|-1.3964|-78.4247
-A|-||Cuenca|Cuenca|miasto|Kolonialne miasto z niebieskimi kopułami.|en:Cuenca, Ecuador|-2.9001|-79.0059
+A|-||Galapagos|Puerto Ayora|natura|Żółwie olbrzymie i nieustraszone zwierzęta.|pl:Galapagos|-0.7400|-90.3100
+A|-||Quito|Quito|miasto|Kolonialne centrum na wysokości 2800 m.|pl:Quito|-0.2200|-78.5125
+A|-||Cotopaxi|Latacunga|gory|Ośnieżony stożek wulkanu.|pl:Cotopaxi|-0.6838|-78.4370
+A|-||Baños|Baños|natura|Wodospady i huśtawka na końcu świata.|pl:Baños (Ekwador)|-1.3964|-78.4247
+A|-||Cuenca|Cuenca|miasto|Kolonialne miasto z niebieskimi kopułami.|pl:Cuenca (Ekwador)|-2.9001|-79.0059

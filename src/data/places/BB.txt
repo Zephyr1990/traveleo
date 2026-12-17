@@ -1,7 +1,7 @@
 # Barbados. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Bathsheba|Bathsheba|plaza|Skały na dzikim wschodnim wybrzeżu.|en:Bathsheba, Barbados|13.2100|-59.5200
-A|-||Harrison's Cave|Welchman Hall|natura|Jaskinia zwiedzana kolejką.|en:Harrison's Cave|13.1800|-59.5700
-A|-||Bridgetown|Bridgetown|zabytek|Historyczne centrum i garnizon z listy UNESCO.|en:Historic Bridgetown and its Garrison|13.0950|-59.6100
-A|-||The Crane|St. Philip|plaza|Różowy piasek pod klifem.|en:The Crane, Barbados|13.1050|-59.4450
+A|-||Bathsheba|Bathsheba|plaza|Skały na dzikim wschodnim wybrzeżu.|pl:Bathsheba|13.2100|-59.5200
+A|-||Harrison's Cave|Welchman Hall|natura|Jaskinia zwiedzana kolejką.|pl:Harrison’s Cave|13.1800|-59.5700
+A|-||Bridgetown|Bridgetown|zabytek|Historyczne centrum i garnizon z listy UNESCO.|en:Garrison Historic Area|13.0950|-59.6100
+A|-||The Crane|St. Philip|plaza|Różowy piasek pod klifem.|pl:Crane (miasto na Barbadosie)|13.1050|-59.4450
 A|-||Mount Gay|Bridgetown|muzeum|Destylarnia najstarszej marki rumu.|en:Mount Gay Rum|13.1150|-59.6300

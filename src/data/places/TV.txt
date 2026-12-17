@@ -1,5 +1,5 @@
 # Tuvalu. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Funafuti|Funafuti|miasto|Stolica na wąskim atolu.|en:Funafuti|-8.5211|179.1983
+A|-||Funafuti|Funafuti|miasto|Stolica na wąskim atolu.|pl:Funafuti|-8.5211|179.1983
 A|-||Rezerwat Funafuti|Funafuti|natura|Laguna z żółwiami i ptakami.|en:Funafuti Conservation Area|-8.5600|179.1000
-A|-||Nanumea|Nanumea|plaza|Odległy atol na północnym zachodzie.|en:Nanumea|-5.6700|176.1200
+A|-||Nanumea|Nanumea|plaza|Odległy atol na północnym zachodzie.|pl:Nanumea|-5.6700|176.1200

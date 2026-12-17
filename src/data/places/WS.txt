@@ -1,6 +1,6 @@
 # Samoa. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||To Sua|Lotofaga|natura|Naturalny basen w zapadlisku.|en:To Sua Ocean Trench|-14.0050|-171.5470
+A|-||To Sua|Lotofaga|natura|Naturalny basen w zapadlisku.|en:Lotofaga|-14.0050|-171.5470
 A|-||Lalomanu|Lalomanu|plaza|Plaża z tradycyjnymi chatami fale.|en:Lalomanu|-14.0520|-171.4350
-A|-||Savai'i|Salelologa|natura|Pola lawy i gejzery Alofaaga.|en:Savaiʻi|-13.6200|-172.4500
-A|-||Vailima|Apia|muzeum|Willa Roberta Louisa Stevensona.|en:Vailima|-13.8600|-171.7700
+A|-||Savai'i|Salelologa|natura|Pola lawy i gejzery Alofaaga.|pl:Savaiʻi|-13.6200|-172.4500
+A|-||Vailima|Apia|muzeum|Willa Roberta Louisa Stevensona.|en:Vailima, Samoa|-13.8600|-171.7700

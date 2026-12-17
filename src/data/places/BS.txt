@@ -1,7 +1,7 @@
 # Bahamy. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Exuma|George Town|plaza|Pływające świnki i turkusowe płycizny.|en:Exuma|23.5100|-75.7800
-A|-||Harbour Island|Dunmore Town|plaza|Plaża z różowym piaskiem.|en:Harbour Island, Bahamas|25.5000|-76.6333
-A|-||Nassau|Nassau|miasto|Kolonialna stolica i Paradise Island.|en:Nassau, Bahamas|25.0443|-77.3504
+A|-||Harbour Island|Dunmore Town|plaza|Plaża z różowym piaskiem.|pl:Harbour Island|25.5000|-76.6333
+A|-||Nassau|Nassau|miasto|Kolonialna stolica i Paradise Island.|pl:Nassau (Bahamy)|25.0443|-77.3504
 A|-||Dean's Blue Hole|Long Island|natura|Jedna z najgłębszych podwodnych jaskiń świata.|en:Dean's Blue Hole|23.1060|-75.0040
-A|-||Andros|Andros Town|natura|Rafy i niebieskie dziury największej wyspy.|en:Andros, Bahamas|24.7000|-77.7700
+A|-||Andros|Andros Town|natura|Rafy i niebieskie dziury największej wyspy.|pl:Andros (Bahamy)|24.7000|-77.7700
