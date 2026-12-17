@@ -1,7 +1,7 @@
 # Etiopia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Lalibela|Lalibela|zabytek|Kościoły wykute w litej skale.|en:Rock-Hewn Churches, Lalibela|12.0317|39.0411
-A|-||Góry Semien|Debark|gory|Wąwozy, dżelady i koziorożce walia.|en:Simien Mountains National Park|13.1833|38.0667
-A|-||Gonder|Gonder|zabytek|Zamki cesarzy w Fasil Ghebbi.|en:Fasil Ghebbi|12.6075|37.4691
-A|-||Depresja Danakilska|Dallol|natura|Kolorowe źródła siarkowe i jezioro lawy Erta Ale.|en:Danakil Depression|14.2417|40.3000
-A|-||Aksum|Aksum|zabytek|Granitowe stele dawnego królestwa.|en:Aksum|14.1211|38.7236
+A|-||Lalibela|Lalibela|zabytek|Kościoły wykute w litej skale.|pl:Kościoły skalne w Lalibeli|12.0317|39.0411
+A|-||Góry Semien|Debark|gory|Wąwozy, dżelady i koziorożce walia.|pl:Park Narodowy Simien|13.1833|38.0667
+A|-||Gonder|Gonder|zabytek|Zamki cesarzy w Fasil Ghebbi.|pl:Fasil Ghebbi|12.6075|37.4691
+A|-||Depresja Danakilska|Dallol|natura|Kolorowe źródła siarkowe i jezioro lawy Erta Ale.|pl:Kotlina Danakilska|14.2417|40.3000
+A|-||Aksum|Aksum|zabytek|Granitowe stele dawnego królestwa.|pl:Aksum (miasto)|14.1211|38.7236

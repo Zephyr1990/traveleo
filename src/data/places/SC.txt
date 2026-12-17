@@ -1,7 +1,7 @@
 # Seszele. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Anse Source d'Argent|La Digue|plaza|Granitowe głazy i płytka turkusowa woda.|en:Anse Source d'Argent|-4.3700|55.8280
-A|-||Vallée de Mai|Praslin|natura|Las palm coco de mer z listy UNESCO.|en:Vallée de Mai|-4.3300|55.7380
+A|-||Vallée de Mai|Praslin|natura|Las palm coco de mer z listy UNESCO.|pl:Vallée de Mai|-4.3300|55.7380
 A|-||Park Narodowy Morne Seychellois|Mahé|gory|Góry i lasy nad Victorią.|en:Morne Seychellois National Park|-4.6667|55.4333
 A|-||Anse Lazio|Praslin|plaza|Jedna z najpiękniejszych plaż świata.|en:Anse Lazio|-4.2950|55.7000
-A|-||Victoria|Mahé|miasto|Mała stolica z targiem i zegarem.|en:Victoria, Seychelles|-4.6167|55.4500
+A|-||Victoria|Mahé|miasto|Mała stolica z targiem i zegarem.|pl:Victoria (Seszele)|-4.6167|55.4500

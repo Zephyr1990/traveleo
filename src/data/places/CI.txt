@@ -1,7 +1,7 @@
 # Wybrzeże Kości Słoniowej. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Bazylika Matki Bożej Królowej Pokoju|Jamusukro|zabytek|Jeden z największych kościołów świata.|en:Basilica of Our Lady of Peace of Yamoussoukro|6.8114|-5.2967
-A|-||Grand-Bassam|Grand-Bassam|zabytek|Kolonialna stolica z listy UNESCO.|en:Grand-Bassam|5.2000|-3.7333
-A|-||Park Narodowy Taï|Taï|natura|Pierwotny las z szympansami.|en:Taï National Park|5.7500|-7.1167
+A|-||Bazylika Matki Bożej Królowej Pokoju|Jamusukro|zabytek|Jeden z największych kościołów świata.|pl:Bazylika Matki Bożej Królowej Pokoju w Jamusukro|6.8114|-5.2967
+A|-||Grand-Bassam|Grand-Bassam|zabytek|Kolonialna stolica z listy UNESCO.|pl:Grand Bassam|5.2000|-3.7333
+A|-||Park Narodowy Taï|Taï|natura|Pierwotny las z szympansami.|pl:Park Narodowy Taï|5.7500|-7.1167
 A|-||Assinie|Assinie-Mafia|plaza|Plaże między laguną a oceanem.|en:Assinie-Mafia|5.1333|-3.2833
-A|-||Abidżan|Abidżan|miasto|Dzielnica Plateau nad laguną.|en:Abidjan|5.3600|-4.0083
+A|-||Abidżan|Abidżan|miasto|Dzielnica Plateau nad laguną.|pl:Abidżan|5.3600|-4.0083

@@ -1,7 +1,7 @@
 # Republika Zielonego Przylądka. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Santa Maria|Sal|plaza|Długie piaszczyste plaże i kitesurfing.|en:Santa Maria, Cape Verde|16.6000|-22.9050
-A|-||Pico do Fogo|Fogo|gory|Wulkan z winnicami w kalderze.|en:Pico do Fogo|14.9500|-24.3500
-A|-||Santo Antão|Ribeira Grande|gory|Zielone wąwozy i szlaki trekkingowe.|en:Santo Antão, Cape Verde|17.0700|-25.1700
-A|-||Cidade Velha|Santiago|zabytek|Pierwsza kolonialna osada w tropikach.|en:Cidade Velha|14.9150|-23.6050
-A|-||Boa Vista|Sal Rei|plaza|Wydmy i puste plaże.|en:Boa Vista, Cape Verde|16.1000|-22.8000
+A|-||Santa Maria|Sal|plaza|Długie piaszczyste plaże i kitesurfing.|pl:Santa Maria (Republika Zielonego Przylądka)|16.6000|-22.9050
+A|-||Pico do Fogo|Fogo|gory|Wulkan z winnicami w kalderze.|pl:Pico do Fogo|14.9500|-24.3500
+A|-||Santo Antão|Ribeira Grande|gory|Zielone wąwozy i szlaki trekkingowe.|pl:Santo Antão|17.0700|-25.1700
+A|-||Cidade Velha|Santiago|zabytek|Pierwsza kolonialna osada w tropikach.|pl:Cidade Velha|14.9150|-23.6050
+A|-||Boa Vista|Sal Rei|plaza|Wydmy i puste plaże.|pl:Boa Vista (Wyspy Zielonego Przylądka)|16.1000|-22.8000

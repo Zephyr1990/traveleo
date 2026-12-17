@@ -1,7 +1,7 @@
 # Rwanda. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Park Narodowy Wulkanów|Musanze|natura|Trekking do goryli górskich.|en:Volcanoes National Park|-1.4300|29.5300
-A|-||Jezioro Kiwu|Gisenyi|plaza|Spokojne plaże u stóp wulkanów.|en:Lake Kivu|-1.7000|29.2600
-A|-||Park Narodowy Nyungwe|Nyungwe|natura|Szympansy i kładka w koronach drzew.|en:Nyungwe National Park|-2.4800|29.2000
+A|-||Park Narodowy Wulkanów|Musanze|natura|Trekking do goryli górskich.|pl:Park Narodowy Wulkanów|-1.4300|29.5300
+A|-||Jezioro Kiwu|Gisenyi|plaza|Spokojne plaże u stóp wulkanów.|pl:Kiwu|-1.7000|29.2600
+A|-||Park Narodowy Nyungwe|Nyungwe|natura|Szympansy i kładka w koronach drzew.|pl:Park Narodowy Lasu Nyungwe|-2.4800|29.2000
 A|-||Kigali Genocide Memorial|Kigali|muzeum|Pomnik i muzeum ludobójstwa.|en:Kigali Genocide Memorial|-1.9306|30.0606
-A|-||Park Narodowy Akagera|Kayonza|natura|Safari z wielką piątką.|en:Akagera National Park|-1.8800|30.7000
+A|-||Park Narodowy Akagera|Kayonza|natura|Safari z wielką piątką.|pl:Park Narodowy Akagera|-1.8800|30.7000

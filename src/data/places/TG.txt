@@ -1,6 +1,6 @@
 # Togo. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Koutammakou|Kandé|zabytek|Gliniane domy-wieże ludu Batammariba.|en:Koutammakou|10.0000|1.1500
-A|-||Lomé|Lomé|miasto|Targ Fetyszy i Grand Marché.|en:Lomé|6.1375|1.2123
-A|-||Kpalimé|Kpalimé|gory|Zielone wzgórza z wodospadami i kawą.|en:Kpalimé|6.9000|0.6333
-A|-||Jezioro Togo|Togoville|natura|Laguna i stara wioska Togoville.|en:Lake Togo|6.2500|1.4000
+A|-||Koutammakou|Kandé|zabytek|Gliniane domy-wieże ludu Batammariba.|pl:Koutammakou|10.0000|1.1500
+A|-||Lomé|Lomé|miasto|Targ Fetyszy i Grand Marché.|pl:Lomé|6.1375|1.2123
+A|-||Kpalimé|Kpalimé|gory|Zielone wzgórza z wodospadami i kawą.|pl:Kpalimé|6.9000|0.6333
+A|-||Jezioro Togo|Togoville|natura|Laguna i stara wioska Togoville.|pl:Jezioro Togo|6.2500|1.4000

@@ -1,6 +1,6 @@
 # Mauretania. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Szinkit|Szinkit|zabytek|Karawanowe miasto z bibliotekami rękopisów.|en:Chinguetti|20.4600|-12.3600
-A|-||Ławica Arguin|Iwik|natura|Park narodowy z milionami ptaków.|en:Banc d'Arguin National Park|19.8000|-16.3000
-A|-||Struktura Richat|Wadan|natura|Ogromne Oko Sahary widoczne z kosmosu.|en:Richat Structure|21.1240|-11.4010
-A|-||Wadan|Wadan|zabytek|Ruiny karawanowego miasta.|en:Ouadane|20.9300|-11.6200
+A|-||Szinkit|Szinkit|zabytek|Karawanowe miasto z bibliotekami rękopisów.|pl:Szinkit|20.4600|-12.3600
+A|-||Ławica Arguin|Iwik|natura|Park narodowy z milionami ptaków.|pl:Park Narodowy Banc d’Arguin|19.8000|-16.3000
+A|-||Struktura Richat|Wadan|natura|Ogromne Oko Sahary widoczne z kosmosu.|pl:Kalb ar-Riszat|21.1240|-11.4010
+A|-||Wadan|Wadan|zabytek|Ruiny karawanowego miasta.|pl:Wadan|20.9300|-11.6200

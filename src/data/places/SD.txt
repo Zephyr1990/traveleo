@@ -1,6 +1,6 @@
 # Sudan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Piramidy w Meroe|Szendi|zabytek|Setki nubijskich piramid na pustyni.|en:Meroë|16.9380|33.7490
+A|-||Piramidy w Meroe|Szendi|zabytek|Setki nubijskich piramid na pustyni.|pl:Meroe|16.9380|33.7490
 A|-||Dżebel Barkal|Karima|zabytek|Święta góra ze świątynią Amona.|en:Jebel Barkal|18.5350|31.8280
-A|-||Chartum|Chartum|miasto|Zbieg Nilu Białego i Błękitnego.|en:Khartoum|15.5007|32.5599
-A|-||Sanganeb|Port Sudan|plaza|Atol z rafą koralową.|en:Sanganeb|19.7333|37.4333
+A|-||Chartum|Chartum|miasto|Zbieg Nilu Białego i Błękitnego.|pl:Chartum|15.5007|32.5599
+A|-||Sanganeb|Port Sudan|plaza|Atol z rafą koralową.|pl:Sanganeb|19.7333|37.4333

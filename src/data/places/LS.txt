@@ -1,6 +1,6 @@
 # Lesotho. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
 A|-||Przełęcz Sani|Mokhotlong|gory|Kręta droga na dach Afryki Południowej.|en:Sani Pass|-29.5867|29.2900
-A|-||Wodospad Maletsunyane|Semonkong|natura|Prawie 200-metrowy wodospad.|en:Maletsunyane Falls|-29.8667|28.0500
-A|-||Thaba Bosiu|Maseru|zabytek|Płaskowyż-twierdza króla Moshoeshoe.|en:Thaba Bosiu|-29.3500|27.6800
-A|-||Park Narodowy Sehlabathebe|Sehlabathebe|natura|Część parku UNESCO Maloti-Drakensberg.|en:Sehlabathebe National Park|-29.8667|29.1000
+A|-||Wodospad Maletsunyane|Semonkong|natura|Prawie 200-metrowy wodospad.|pl:Maletsunyane Falls|-29.8667|28.0500
+A|-||Thaba Bosiu|Maseru|zabytek|Płaskowyż-twierdza króla Moshoeshoe.|pl:Thaba Bosiu|-29.3500|27.6800
+A|-||Park Narodowy Sehlabathebe|Sehlabathebe|natura|Część parku UNESCO Maloti-Drakensberg.|pl:Park Narodowy Sehlabathebe|-29.8667|29.1000

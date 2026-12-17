@@ -1,7 +1,7 @@
 # Eswatini. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Rezerwat Mlilwane|Lobamba|natura|Spacery i rowery wśród zebr.|en:Mlilwane Wildlife Sanctuary|-26.4800|31.1800
-A|-||Park Narodowy Hlane|Simunye|natura|Lwy, słonie i nosorożce.|en:Hlane Royal National Park|-26.2500|31.8800
-A|-||Lobamba|Lobamba|miasto|Królewska stolica w dolinie Ezulwini.|en:Lobamba|-26.4667|31.2000
-A|-||Sibebe|Mbabane|gory|Jeden z największych granitowych monolitów świata.|en:Sibebe|-26.2500|31.1700
-A|-||Rezerwat Malolotja|Piggs Peak|natura|Góry, wodospady i most linowy.|en:Malolotja Nature Reserve|-26.1300|31.1000
+A|-||Rezerwat Mlilwane|Lobamba|natura|Spacery i rowery wśród zebr.|pl:Ostoja Dzikiej Zwierzyny Mlilwane|-26.4800|31.1800
+A|-||Park Narodowy Hlane|Simunye|natura|Lwy, słonie i nosorożce.|pl:Królewski Park Narodowy Hlane|-26.2500|31.8800
+A|-||Lobamba|Lobamba|miasto|Królewska stolica w dolinie Ezulwini.|pl:Lobamba|-26.4667|31.2000
+A|-||Sibebe|Mbabane|gory|Jeden z największych granitowych monolitów świata.|pl:Sibebe|-26.2500|31.1700
+A|-||Rezerwat Malolotja|Piggs Peak|natura|Góry, wodospady i most linowy.|pl:Malolotja Nature Reserve|-26.1300|31.1000

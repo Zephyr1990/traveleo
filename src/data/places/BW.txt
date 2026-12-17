@@ -1,6 +1,6 @@
 # Botswana. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Delta Okawango|Maun|natura|Śródlądowa delta, safari z łodzi mokoro.|en:Okavango Delta|-19.3000|22.9000
-A|-||Park Narodowy Chobe|Kasane|natura|Ogromne stada słoni nad rzeką Chobe.|en:Chobe National Park|-18.6000|24.5000
-A|-||Makgadikgadi|Gweta|natura|Białe solniska i wędrówka zebr.|en:Makgadikgadi Pan|-20.7500|25.5000
-A|-||Wzgórza Tsodilo|Shakawe|zabytek|Tysiące malowideł naskalnych ludu San.|en:Tsodilo|-18.7500|21.7333
+A|-||Delta Okawango|Maun|natura|Śródlądowa delta, safari z łodzi mokoro.|pl:Delta Okawango|-19.3000|22.9000
+A|-||Park Narodowy Chobe|Kasane|natura|Ogromne stada słoni nad rzeką Chobe.|pl:Park Narodowy Chobe|-18.6000|24.5000
+A|-||Makgadikgadi|Gweta|natura|Białe solniska i wędrówka zebr.|pl:Słonorośla Makgadikgadi|-20.7500|25.5000
+A|-||Wzgórza Tsodilo|Shakawe|zabytek|Tysiące malowideł naskalnych ludu San.|pl:Tsodilo|-18.7500|21.7333

@@ -1,5 +1,5 @@
 # Burundi. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Jezioro Tanganika|Bużumbura|plaza|Plaże nad jednym z najgłębszych jezior świata.|en:Lake Tanganyika|-3.3500|29.3300
-A|-||Park Narodowy Kibira|Kibira|natura|Górski las deszczowy z szympansami.|en:Kibira National Park|-2.8500|29.4500
-A|-||Gitega|Gitega|muzeum|Dawna stolica królewska z muzeum narodowym.|en:Gitega|-3.4271|29.9246
+A|-||Jezioro Tanganika|Bużumbura|plaza|Plaże nad jednym z najgłębszych jezior świata.|pl:Tanganika (jezioro)|-3.3500|29.3300
+A|-||Park Narodowy Kibira|Kibira|natura|Górski las deszczowy z szympansami.|pl:Park Narodowy Kibira|-2.8500|29.4500
+A|-||Gitega|Gitega|muzeum|Dawna stolica królewska z muzeum narodowym.|pl:Gitega|-3.4271|29.9246

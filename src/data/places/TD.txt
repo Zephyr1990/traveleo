@@ -1,6 +1,6 @@
 # Czad. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Płaskowyż Ennedi|Fada|natura|Skalne łuki i malowidła na pustyni.|en:Ennedi Plateau|17.0000|22.0000
-A|-||Park Narodowy Zakouma|Am Timan|natura|Odrodzone stada słoni.|en:Zakouma National Park|10.8500|19.6500
-A|-||Jeziora Ounianga|Ounianga Kebir|natura|Kolorowe jeziora na środku Sahary.|en:Lakes of Ounianga|19.0500|20.5000
-A|-||Góry Tibesti|Bardaï|gory|Wulkaniczne góry z Emi Koussi.|en:Tibesti Mountains|20.5000|17.5000
+A|-||Płaskowyż Ennedi|Fada|natura|Skalne łuki i malowidła na pustyni.|pl:Ennedi|17.0000|22.0000
+A|-||Park Narodowy Zakouma|Am Timan|natura|Odrodzone stada słoni.|pl:Park Narodowy Zakouma|10.8500|19.6500
+A|-||Jeziora Ounianga|Ounianga Kebir|natura|Kolorowe jeziora na środku Sahary.|pl:Jeziora Ounianga|19.0500|20.5000
+A|-||Góry Tibesti|Bardaï|gory|Wulkaniczne góry z Emi Koussi.|pl:Tibesti|20.5000|17.5000

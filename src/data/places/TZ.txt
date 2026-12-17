@@ -1,7 +1,7 @@
 # Tanzania. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Serengeti|Seronera|natura|Sawanna z wielką wędrówką zwierząt.|en:Serengeti National Park|-2.3333|34.8333
-A|-||Krater Ngorongoro|Karatu|natura|Kaldera pełna zwierząt.|en:Ngorongoro Crater|-3.1617|35.5877
-A|-||Kilimandżaro|Moshi|gory|Najwyższy szczyt Afryki.|en:Mount Kilimanjaro|-3.0674|37.3556
-A|-||Stone Town|Zanzibar|zabytek|Suahilijskie miasto z rzeźbionymi drzwiami.|en:Stone Town|-6.1630|39.1890
+A|-||Serengeti|Seronera|natura|Sawanna z wielką wędrówką zwierząt.|pl:Park Narodowy Serengeti|-2.3333|34.8333
+A|-||Krater Ngorongoro|Karatu|natura|Kaldera pełna zwierząt.|pl:Ngorongoro|-3.1617|35.5877
+A|-||Kilimandżaro|Moshi|gory|Najwyższy szczyt Afryki.|pl:Kilimandżaro|-3.0674|37.3556
+A|-||Stone Town|Zanzibar|zabytek|Suahilijskie miasto z rzeźbionymi drzwiami.|pl:Kamienne Miasto|-6.1630|39.1890
 A|-||Nungwi|Zanzibar|plaza|Białe plaże na północy Zanzibaru.|en:Nungwi|-5.7264|39.2981

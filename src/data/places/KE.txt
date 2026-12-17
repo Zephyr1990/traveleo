@@ -1,7 +1,7 @@
 # Kenia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Masai Mara|Narok|natura|Wielka wędrówka gnu i lwy.|en:Maasai Mara|-1.4900|35.1400
-A|-||Park Narodowy Amboseli|Amboseli|natura|Słonie na tle Kilimandżaro.|en:Amboseli National Park|-2.6527|37.2606
+A|-||Masai Mara|Narok|natura|Wielka wędrówka gnu i lwy.|pl:Masai Mara|-1.4900|35.1400
+A|-||Park Narodowy Amboseli|Amboseli|natura|Słonie na tle Kilimandżaro.|pl:Park Narodowy Amboseli|-2.6527|37.2606
 A|-||Diani|Ukunda|plaza|Białe plaże Oceanu Indyjskiego.|en:Diani Beach|-4.3170|39.5800
-A|-||Lamu|Lamu|zabytek|Suahilijskie miasteczko bez samochodów.|en:Lamu Old Town|-2.2717|40.9020
-A|-||Mount Kenya|Nanyuki|gory|Drugi szczyt Afryki.|en:Mount Kenya|-0.1521|37.3084
+A|-||Lamu|Lamu|zabytek|Suahilijskie miasteczko bez samochodów.|pl:Lamu|-2.2717|40.9020
+A|-||Mount Kenya|Nanyuki|gory|Drugi szczyt Afryki.|pl:Kenia (góra)|-0.1521|37.3084

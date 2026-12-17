@@ -1,6 +1,6 @@
 # Libia. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Leptis Magna|Al-Chums|zabytek|Jedno z najlepiej zachowanych miast rzymskich.|en:Leptis Magna|32.6383|14.2900
-A|-||Sabrata|Sabrata|zabytek|Rzymski teatr nad morzem.|en:Sabratha|32.8050|12.4850
-A|-||Ghadames|Ghadames|zabytek|Starożytna oaza zwana perłą pustyni.|en:Ghadames|30.1333|9.5000
-A|-||Cyrena|Szahhat|zabytek|Greckie miasto na wzgórzach Dżabal al-Achdar.|en:Cyrene, Libya|32.8250|21.8580
+A|-||Leptis Magna|Al-Chums|zabytek|Jedno z najlepiej zachowanych miast rzymskich.|pl:Leptis Magna|32.6383|14.2900
+A|-||Sabrata|Sabrata|zabytek|Rzymski teatr nad morzem.|pl:Sabrata|32.8050|12.4850
+A|-||Ghadames|Ghadames|zabytek|Starożytna oaza zwana perłą pustyni.|pl:Ghadamis|30.1333|9.5000
+A|-||Cyrena|Szahhat|zabytek|Greckie miasto na wzgórzach Dżabal al-Achdar.|pl:Cyrena|32.8250|21.8580

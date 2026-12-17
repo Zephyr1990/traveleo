@@ -1,6 +1,6 @@
 # Gwinea. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Fouta Djallon|Dalaba|gory|Płaskowyż z wodospadami.|en:Fouta Djallon|10.9000|-12.2000
-A|-||Wyspy Los|Konakry|plaza|Plaże naprzeciw stolicy.|en:Îles de Los|9.4833|-13.8000
+A|-||Fouta Djallon|Dalaba|gory|Płaskowyż z wodospadami.|pl:Futa Dżalon|10.9000|-12.2000
+A|-||Wyspy Los|Konakry|plaza|Plaże naprzeciw stolicy.|pl:Los (wyspy)|9.4833|-13.8000
 A|-||Góra Nimba|Lola|gory|Rezerwat UNESCO na granicy trzech krajów.|en:Mount Nimba Strict Nature Reserve|7.6000|-8.4000
-A|-||Konakry|Konakry|miasto|Stolica na półwyspie.|en:Conakry|9.5092|-13.7122
+A|-||Konakry|Konakry|miasto|Stolica na półwyspie.|pl:Konakry|9.5092|-13.7122

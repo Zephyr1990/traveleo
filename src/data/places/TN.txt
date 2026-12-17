@@ -1,7 +1,7 @@
 # Tunezja. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Kartagina|Tunis|zabytek|Ruiny punickiego i rzymskiego miasta.|en:Carthage|36.8530|10.3230
-A|-||Sidi Bou Said|Sidi Bou Said|miasto|Biało-niebieskie miasteczko na klifie.|en:Sidi Bou Said|36.8687|10.3416
-A|-||Amfiteatr w El Dżem|El Dżem|zabytek|Rzymski amfiteatr na 35 tysięcy widzów.|en:Amphitheatre of El Jem|35.2964|10.7069
-A|-||Dżerba|Houmt Souk|plaza|Wyspa z plażami i synagogą El Ghriba.|en:Djerba|33.8075|10.8451
+A|-||Kartagina|Tunis|zabytek|Ruiny punickiego i rzymskiego miasta.|pl:Kartagina|36.8530|10.3230
+A|-||Sidi Bou Said|Sidi Bou Said|miasto|Biało-niebieskie miasteczko na klifie.|pl:Sidi Bu Sajd|36.8687|10.3416
+A|-||Amfiteatr w El Dżem|El Dżem|zabytek|Rzymski amfiteatr na 35 tysięcy widzów.|pl:Amfiteatr w Al-Dżamm|35.2964|10.7069
+A|-||Dżerba|Houmt Souk|plaza|Wyspa z plażami i synagogą El Ghriba.|pl:Dżerba|33.8075|10.8451
 A|-||Medyna Tunisu|Tunis|miasto|Suki i Wielki Meczet Az-Zajtuna.|en:Medina of Tunis|36.7990|10.1700

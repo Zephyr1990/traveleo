@@ -1,7 +1,7 @@
 # Egipt. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
 # Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
-A|-||Piramidy w Gizie|Giza|zabytek|Piramida Cheopsa i Sfinks.|en:Giza pyramid complex|29.9792|31.1342
-A|-||Dolina Królów|Luksor|zabytek|Grobowce faraonów i świątynie Karnaku.|en:Valley of the Kings|25.7402|32.6014
-A|-||Abu Simbel|Abu Simbel|zabytek|Skalne świątynie Ramzesa II.|en:Abu Simbel|22.3372|31.6258
-A|-||Wielkie Muzeum Egipskie|Giza|muzeum|Nowe muzeum przy piramidach ze skarbami Tutanchamona.|en:Grand Egyptian Museum|29.9940|31.1200
-A|-||Ras Muhammad|Szarm el-Szejk|plaza|Rafy koralowe na krańcu Synaju.|en:Ras Muhammad National Park|27.7300|34.2500
+A|-||Piramidy w Gizie|Giza|zabytek|Piramida Cheopsa i Sfinks.|pl:Piramidy w Gizie|29.9792|31.1342
+A|-||Dolina Królów|Luksor|zabytek|Grobowce faraonów i świątynie Karnaku.|pl:Dolina Królów|25.7402|32.6014
+A|-||Abu Simbel|Abu Simbel|zabytek|Skalne świątynie Ramzesa II.|pl:Abu Simbel|22.3372|31.6258
+A|-||Wielkie Muzeum Egipskie|Giza|muzeum|Nowe muzeum przy piramidach ze skarbami Tutanchamona.|pl:Wielkie Muzeum Egipskie|29.9940|31.1200
+A|-||Ras Muhammad|Szarm el-Szejk|plaza|Rafy koralowe na krańcu Synaju.|pl:Ras Muhammad|27.7300|34.2500
