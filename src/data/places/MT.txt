@@ -1,0 +1,7 @@
+# Malta. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Valletta|Valletta|miasto|Barokowa stolica z Konkatedrą św. Jana i Caravaggiem.|en:Valletta|35.8989|14.5146
+A|-||Mdina|Mdina|miasto|Ciche miasto za murami na wzgórzu.|en:Mdina|35.8860|14.4030
+A|-||Błękitna Laguna|Comino|plaza|Turkusowa woda między Comino a Cominotto.|en:Blue Lagoon (Malta)|36.0140|14.3250
+A|-||Hypogeum Ħal Saflieni|Paola|zabytek|Podziemna nekropolia sprzed 5000 lat.|en:Ħal Saflieni Hypogeum|35.8700|14.5070
+A|-||Cytadela na Gozo|Victoria|zabytek|Warowne miasto w centrum wyspy Gozo.|en:Cittadella (Gozo)|36.0460|14.2390

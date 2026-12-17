@@ -1,0 +1,6 @@
+# Katar. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Muzeum Sztuki Islamskiej|Doha|muzeum|Muzeum I.M. Pei z widokiem na zatokę.|en:Museum of Islamic Art, Doha|25.2950|51.5390
+A|-||Suk Wakif|Doha|miasto|Odtworzony tradycyjny targ z restauracjami.|en:Souq Waqif|25.2870|51.5330
+A|-||Muzeum Narodowe Kataru|Doha|muzeum|Budynek w kształcie pustynnej róży.|en:National Museum of Qatar|25.2870|51.5480
+A|-||Khor Al Adaid|Pustynia|natura|Morze śródlądowe wśród wydm.|en:Khor Al Adaid|24.6000|51.3200

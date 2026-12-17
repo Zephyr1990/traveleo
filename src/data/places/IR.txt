@@ -1,0 +1,6 @@
+# Iran. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Persepolis|Sziraz|zabytek|Ceremonialna stolica perskich królów.|en:Persepolis|29.9350|52.8910
+A|-||Plac Imama|Isfahan|zabytek|Ogromny plac z meczetami i pałacem.|en:Naqsh-e Jahan Square|32.6575|51.6776
+A|-||Jazd|Jazd|miasto|Gliniane miasto wież wiatrowych na pustyni.|en:Yazd|31.8974|54.3569
+A|-||Meczet Nasir al-Molk|Sziraz|zabytek|Różowy meczet z witrażami o poranku.|en:Nasir al-Mulk Mosque|29.6080|52.5480

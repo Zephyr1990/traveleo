@@ -1,0 +1,7 @@
+# Czarnogóra. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Kotor|Kotor|miasto|Weneckie miasto w głębi Zatoki Kotorskiej z murami na zboczu.|en:Kotor|42.4247|18.7712
+A|-||Sveti Stefan|Budva|zabytek|Wyspa-hotel połączona z lądem groblą.|en:Sveti Stefan|42.2560|18.8920
+A|-||Budva|Budva|plaza|Stare miasto i plaże Riwiery Budwańskiej.|en:Budva|42.2864|18.8400
+A|-||Park Narodowy Durmitor|Žabljak|gory|Kanion Tary, Czarne Jezioro i górskie szczyty.|en:Durmitor National Park|43.1500|19.0000
+A|-||Monaster Ostróg|Nikšić|zabytek|Biały monaster wbudowany w skalną ścianę.|en:Ostrog Monastery|42.6750|19.0290

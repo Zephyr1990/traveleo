@@ -1,0 +1,5 @@
+# Tadżykistan. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Trakt Pamirski|Murgab|gory|Jedna z najwyżej położonych dróg świata.|en:Pamir Highway|38.1700|73.9600
+A|-||Iskanderkul|Góry Fańskie|natura|Turkusowe jezioro w Górach Fańskich.|en:Iskanderkul|39.0800|68.3700
+A|-||Góry Fańskie|Pendżikent|gory|Siedem jezior i szlaki trekkingowe.|en:Fann Mountains|39.1000|68.1000

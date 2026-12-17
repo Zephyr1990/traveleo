@@ -1,0 +1,6 @@
+# Andora. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Caldea|Escaldes-Engordany|zabytek|Szklane termy w kształcie katedry, największe spa Pirenejów.|en:Caldea|42.5110|1.5360
+A|-||Andora la Vella|Andora la Vella|miasto|Kamienna starówka i bezcłowe zakupy.|en:Andorra la Vella|42.5063|1.5218
+A|-||Dolina Madriu-Perafita-Claror|Andora la Vella|gory|Lodowcowa dolina z listy UNESCO i szlaki.|en:Madriu-Perafita-Claror Valley|42.4900|1.5900
+A|-||Grandvalira|Soldeu|gory|Największy ośrodek narciarski Pirenejów.|en:Grandvalira|42.5400|1.7000

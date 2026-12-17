@@ -1,0 +1,6 @@
+# Kosowo. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Prizren|Prizren|miasto|Osmańskie miasto z meczetami i kamiennym mostem.|en:Prizren|42.2139|20.7397
+A|-||Monaster Visoki Dečani|Dečani|zabytek|Średniowieczny monaster z freskami z listy UNESCO.|en:Visoki Dečani|42.5470|20.2660
+A|-||Monaster Gračanica|Gračanica|zabytek|Serbski monaster z XIV wieku.|en:Gračanica Monastery|42.5990|21.1930
+A|-||Wąwóz Rugova|Peć|gory|Górski kanion z via ferratą.|en:Rugova Canyon|42.6800|20.2000

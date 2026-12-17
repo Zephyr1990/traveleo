@@ -1,0 +1,5 @@
+# Palestyna. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Bazylika Narodzenia Pańskiego|Betlejem|zabytek|Grota narodzin Jezusa.|en:Church of the Nativity|31.7043|35.2075
+A|-||Jerycho|Jerycho|miasto|Jedno z najstarszych miast świata w oazie.|en:Jericho|31.8667|35.4500
+A|-||Grota Patriarchów|Hebron|zabytek|Groby Abrahama i patriarchów.|en:Cave of the Patriarchs|31.5245|35.1108

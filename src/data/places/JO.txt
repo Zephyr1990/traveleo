@@ -1,0 +1,6 @@
+# Jordania. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Petra|Wadi Musa|zabytek|Skarbiec i Klasztor wykute w różowej skale.|en:Petra|30.3285|35.4444
+A|-||Wadi Rum|Wadi Rum|natura|Pustynia czerwonych skał i noc w obozie beduińskim.|en:Wadi Rum|29.5760|35.4200
+A|-||Dżerasz|Dżerasz|zabytek|Jedno z najlepiej zachowanych rzymskich miast.|en:Jerash|32.2720|35.8910
+A|-||Akaba|Akaba|plaza|Rafy Morza Czerwonego.|en:Aqaba|29.5320|35.0060

@@ -1,0 +1,5 @@
+# Syria. Atrakcje (kraj bez regionów): A|-||nazwa|miejsce|typ|opis|wikipedia|lat|lon
+# Opisy i współrzędne przygotował Claude (szacunek, do sprawdzenia przed wyjazdem).
+A|-||Palmyra|Tadmur|zabytek|Ruiny oazy na szlaku karawan.|en:Palmyra|34.5560|38.2690
+A|-||Krak des Chevaliers|Hims|zabytek|Najsłynniejszy zamek krzyżowców.|en:Krak des Chevaliers|34.7570|36.2950
+A|-||Meczet Umajjadów|Damaszek|zabytek|Jeden z najstarszych meczetów świata.|en:Umayyad Mosque|33.5115|36.3065
