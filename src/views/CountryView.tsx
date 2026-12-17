@@ -10,6 +10,7 @@ import { signedPercent } from '../lib/format';
 import { countryAttractions } from '../lib/places';
 import { loadRegionMap, regionsOf, regionWord, type RegionMap } from '../lib/regions';
 import { hrefs } from '../lib/router';
+import { myScore, shiftOf } from '../lib/profile';
 import { isOwnScore, scoreOf, setScore, setStatus, statusOf, statuses, tripsOf, visited } from '../lib/store';
 import { visitedRegions } from '../lib/tripRegions';
 import type { Country } from '../lib/types';
@@ -73,8 +74,11 @@ export function CountryView({ iso }: { iso: string }) {
   void statuses.value;
   const status = statusOf(c.iso);
   const isVisited = visited.value.has(c.iso);
-  const score = scoreOf(c);
+  /** The user's own score, else Claude's: what the picker edits. */
+  const picked = scoreOf(c);
   const own = isOwnScore(c.iso);
+  const shift = own ? null : shiftOf(c.iso);
+  const score = myScore(c);
   const myTrips = tripsOf(c.iso);
   const cur = c.currencies[0];
   const cost = c.cost;
@@ -119,12 +123,15 @@ export function CountryView({ iso }: { iso: string }) {
 
       <section class="ticket" aria-label="Karta kraju">
         <div class="ticket-head">
-          <div class={score <= 4 ? 'score-stamp low' : 'score-stamp'} aria-label={`Ocena ${score} na 10`}>
+          <div
+            class={score <= 4 ? 'score-stamp low' : 'score-stamp'}
+            aria-label={shift ? `Ocena dla Ciebie ${score} na 10, Claude ${shift.from}` : `Ocena ${score} na 10`}
+          >
             <b>
               {score}
               <small>/10</small>
             </b>
-            <span>{verdict(score)}</span>
+            <span class={shift ? 'for-you' : undefined}>{shift ? 'DLA CIEBIE' : verdict(score)}</span>
           </div>
           <div class="ticket-why">
             <span class="mono-label">Czy pojechać{own ? ' · Twoja ocena' : ''}</span>
@@ -138,7 +145,7 @@ export function CountryView({ iso }: { iso: string }) {
           <div class="score-picker">
             <div class="grid" role="group" aria-label="Twoja ocena">
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
-                <button key={n} type="button" aria-pressed={score === n} onClick={() => void setScore(c.iso, n === c.score ? null : n)}>
+                <button key={n} type="button" aria-pressed={picked === n} onClick={() => void setScore(c.iso, n === c.score ? null : n)}>
                   {n}
                 </button>
               ))}
@@ -149,6 +156,18 @@ export function CountryView({ iso }: { iso: string }) {
               </button>
             )}
           </div>
+        )}
+
+        {shift && (
+          <a class="profile-note" href={hrefs.profile()}>
+            <span class="was">Claude {shift.from} →</span>
+            <span class={shift.delta > 0 ? 'delta up' : 'delta down'}>
+              {shift.delta > 0 ? '+' : '−'}
+              {Math.abs(shift.delta)}
+            </span>
+            <span class="why">{shift.reason}</span>
+            <Icon name="next" size={18} stroke={2} />
+          </a>
         )}
 
         <div class="perforation" />

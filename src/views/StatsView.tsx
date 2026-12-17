@@ -9,7 +9,8 @@ import { hrefs } from '../lib/router';
 import { REGIONS } from '../lib/regions';
 import { tripRegions, visitedRegions } from '../lib/tripRegions';
 import { continentRows, distanceStats, lastTrip } from '../lib/stats';
-import { markedOnly, nextGoals, scoreOf, seen, statuses, trips, visited } from '../lib/store';
+import { myScore } from '../lib/profile';
+import { markedOnly, nextGoals, seen, statuses, trips, visited } from '../lib/store';
 
 const SHORT: Record<string, string> = {
   'Ameryka Północna': 'AMERYKA PN.',
@@ -35,7 +36,7 @@ export function StatsView() {
   const regionMap = tripRegions.value;
   const badges = useMemo(() => evaluateBadges({ trips: list, markedOnly: marked, tripRegions: regionMap }), [list, marked, regionMap]);
   const earned = badges.filter((b) => b.done).length;
-  const goals = nextGoals.value.slice(0, 5);
+  const goals = [...nextGoals.value].sort((a, b) => myScore(b) - myScore(a)).slice(0, 5);
   const last = lastTrip(list);
   const years = list.map((t) => Number(t.from.slice(0, 4)));
   const pct = Math.round((v.size / COUNTRY_COUNT) * 100);
@@ -177,7 +178,7 @@ export function StatsView() {
         {goals.map((c) => (
           <a key={c.iso} class="board-row" href={hrefs.country(c.iso)}>
             <Flaps text={boardName(c.name)} width={11} />
-            <span style={{ marginLeft: 'auto', font: '600 16px var(--mono)' }}>{scoreOf(c)}/10</span>
+            <span style={{ marginLeft: 'auto', font: '600 16px var(--mono)' }}>{myScore(c)}/10</span>
           </a>
         ))}
       </section>

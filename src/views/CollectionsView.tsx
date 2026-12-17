@@ -2,11 +2,11 @@ import { Icon } from '../components/Icon';
 import { TabBar } from '../components/TabBar';
 import { allCollections, isComplete, type CollectionView } from '../lib/collections';
 import { hrefs } from '../lib/router';
-import { collections, scoreOf, statuses, visited } from '../lib/store';
+import { myScore } from '../lib/profile';
+import { collections, visited } from '../lib/store';
 
 export function useCollections(): CollectionView[] {
-  const s = statuses.value;
-  return allCollections(visited.value, (c) => scoreOf(c, s), collections.value);
+  return allCollections(visited.value, myScore, collections.value);
 }
 
 export function SectionTabs({ active }: { active: 'collections' | 'badges' }) {
