@@ -40,7 +40,7 @@ Potem każdy push do `main` sam publikuje nową wersję (workflow `Deploy to Git
 | Numery alarmowe | emergency-numbers | MIT |
 | Kursy walut (na bieżąco) | [API NBP](https://api.nbp.pl/), zapasowo open.er-api.com | |
 | Temperatury (na bieżąco, raz na kraj) | [Open-Meteo](https://open-meteo.com/), średnie 2015-2024 | CC BY 4.0 |
-| Wyszukiwanie regionów | [OpenStreetMap Nominatim](https://nominatim.org/) | ODbL |
+| Wyszukiwanie regionów | [OpenStreetMap Nominatim](https://nominatim.org/), zapasowo [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api) (GeoNames) | ODbL / CC BY 4.0 |
 
 Ocena „czy pojechać”, koszty życia, dania, wtyczki, napiwki, dokumenty wjazdu, najlepsze miesiące i szczepienia są opisane ręcznie
 w `src/data/curated/*.txt` (stan wiedzy 2026). To szacunki, nie dane urzędowe: przy formalnościach aplikacja zawsze linkuje do gov.pl.

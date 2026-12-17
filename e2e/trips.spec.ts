@@ -58,3 +58,14 @@ test('a country can be marked visited without dates', async ({ page }) => {
   await page.goto('./#/passport');
   await expect(page.getByRole('link', { name: 'Niemcy' })).toBeVisible();
 });
+
+test('an island is still found when OpenStreetMap refuses the search', async ({ page }) => {
+  await mockNetwork(page);
+  await page.route(/nominatim\.openstreetmap\.org/, (r) => r.fulfill({ status: 429, body: '' }));
+  await page.route(/geocoding-api\.open-meteo\.com/, (r) =>
+    r.fulfill({ json: { results: [{ name: 'Teneryfa', latitude: 28.33, longitude: -16.51 }] } }),
+  );
+  await page.goto('./#/trip/new/ES');
+  await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
+  await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
+});

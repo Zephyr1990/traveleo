@@ -87,7 +87,7 @@ export function SettingsView() {
           <li>Numery alarmowe: emergency-numbers (MIT).</li>
           <li>Kursy walut: NBP (na bieżąco), zapasowo open.er-api.com.</li>
           <li>Temperatury: Open-Meteo, średnie z lat 2015-2024.</li>
-          <li>Wyszukiwanie regionów: OpenStreetMap (Nominatim); wysyłana jest tylko wpisana nazwa regionu i kod kraju.</li>
+          <li>Wyszukiwanie regionów: OpenStreetMap (Nominatim), a gdy nie odpowie, Open-Meteo (GeoNames); wysyłana jest tylko wpisana nazwa regionu i kod kraju.</li>
         </ul>
         <p>
           Ocena „czy pojechać”, koszty życia, dania, wtyczki, napiwki, wizy i szczepienia to opis przygotowany w aplikacji (stan wiedzy
