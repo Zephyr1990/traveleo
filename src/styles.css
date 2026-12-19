@@ -10,6 +10,7 @@
   --land: #2f4d66;
   --territory: #22394d;
   --visited: #e8743f;
+  --partial: #7a5a4a;
   --wish: #f2c14e;
   --stamp: #b4471e;
   --navy: #24476b;
@@ -3441,4 +3442,208 @@ input[type='date'].input {
   font-size: 12px;
   line-height: 1.4;
   color: var(--muted);
+}
+
+/* ---------- Trip dates: one range calendar ---------- */
+
+.range-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.range-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.range-summary .mono {
+  font: 500 16px var(--mono);
+  flex: 1;
+  min-width: 0;
+}
+
+.range-days {
+  font: 600 11px var(--mono);
+  letter-spacing: 1px;
+  color: var(--stamp);
+  text-transform: uppercase;
+}
+
+.calendar {
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cal-head select {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 600 15px var(--sans);
+  padding: 0 8px;
+}
+
+.cal-nav {
+  width: 38px;
+  height: 38px;
+  border-radius: 19px;
+  border: 0;
+  background: var(--paper-2);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  row-gap: 2px;
+}
+
+.cal-wd {
+  text-align: center;
+  font: 600 10px var(--mono);
+  color: var(--muted);
+  padding: 2px 0 4px;
+}
+
+.cal-day {
+  height: 40px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 500 15px var(--mono);
+  border-radius: 0;
+}
+
+.cal-day.today {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cal-day.inside {
+  background: rgba(232, 116, 63, 0.22);
+}
+
+.cal-day.start,
+.cal-day.end {
+  background: var(--visited);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.cal-day.start {
+  border-radius: 20px 0 0 20px;
+}
+
+.cal-day.end {
+  border-radius: 0 20px 20px 0;
+}
+
+.cal-day.start.end {
+  border-radius: 20px;
+}
+
+.cal-day.tentative.inside {
+  background: rgba(232, 116, 63, 0.1);
+}
+
+.cal-day.tentative.end {
+  background: transparent;
+  box-shadow: inset 0 0 0 2px var(--visited);
+}
+
+.cal-hint {
+  text-align: center;
+}
+
+/* ---------- Passport: smooth scrolling with many trips ---------- */
+
+/* The guilloche is painted once at screen size instead of over the whole tall page. */
+.passport {
+  background-image: none;
+  position: relative;
+  isolation: isolate;
+}
+
+.passport::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: repeating-radial-gradient(circle at 50% 40%, transparent 0 13px, rgba(36, 71, 107, 0.06) 13px 14px);
+  transform: translateZ(0);
+}
+
+/* Years off screen are skipped by layout and paint until they scroll near. */
+.passport .year-block {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 360px;
+}
+
+.passport .stamp {
+  contain: layout paint;
+}
+
+/* ---------- Map: whole countries or regions ---------- */
+
+.map-svg path.land.partial,
+.map-svg .tiny.partial {
+  fill: var(--partial);
+}
+
+.map-svg path.region {
+  fill: transparent;
+  stroke: rgba(14, 34, 51, 0.55);
+  stroke-width: 0.5;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.map-svg path.region.visited {
+  fill: var(--visited);
+}
+
+.map-mode {
+  display: flex;
+  align-self: flex-start;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 20px;
+  background: rgba(14, 34, 51, 0.85);
+}
+
+.map-mode button {
+  min-height: 32px;
+  padding: 4px 14px;
+  border: 0;
+  border-radius: 17px;
+  background: transparent;
+  color: var(--pale);
+  font: 600 13px var(--sans);
+}
+
+.map-mode button[aria-pressed='true'] {
+  background: var(--paper);
+  color: var(--ink);
 }

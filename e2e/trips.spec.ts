@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { mockNetwork, seed } from './helpers';
+import { mockNetwork, pickDates, seed } from './helpers';
 
 test('adding a trip stamps the passport and marks the country on the map', async ({ page }) => {
   await mockNetwork(page);
@@ -8,8 +8,9 @@ test('adding a trip stamps the passport and marks the country on the map', async
   await page.getByRole('option', { name: 'Hiszpania' }).click();
   await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
   await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
-  await page.getByLabel('3 · PRZYLOT').fill('2025-03-12');
-  await page.getByLabel('POWRÓT').fill('2025-03-19');
+  await pickDates(page, '2025-03-12', '2025-03-19');
+  await expect(page.getByRole('button', { name: /^Termin:/ })).toContainText('12.03.2025 → 19.03.2025');
+  await expect(page.getByRole('button', { name: /^Termin:/ })).toContainText('8 dni');
   await expect(page.locator('.stamp-preview')).toContainText('12.03 → 19.03');
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
 
@@ -48,11 +49,10 @@ test('a trip can be edited and deleted', async ({ page }) => {
   await page.goto('./#/passport');
   await page.getByRole('link', { name: /WJAZD.*Portugalia/ }).click();
   await expect(page.getByRole('link', { name: 'Leć jeszcze raz' })).toHaveAttribute('href', '#/flight/t1');
-  await page.getByLabel('POWRÓT').fill('2023-09-01');
-  await page.getByRole('button', { name: 'Zapisz zmiany' }).click();
-  await expect(page.getByRole('alert')).toHaveText('Powrót nie może być przed przylotem.');
+  // An edit opens with the calendar folded, showing the saved dates.
+  await expect(page.getByRole('button', { name: 'Termin: 09.09.2023 → 15.09.2023' })).toHaveAttribute('aria-expanded', 'false');
+  await pickDates(page, '2023-09-09', '2023-09-16');
   // Saving an edit goes back to the passport, without a flight.
-  await page.getByLabel('POWRÓT').fill('2023-09-16');
   await page.getByRole('button', { name: 'Zapisz zmiany' }).click();
   await expect(page).toHaveURL(/#\/passport$/);
   await page.getByRole('link', { name: /WJAZD.*Portugalia/ }).click();
@@ -83,12 +83,18 @@ test('an island is still found when OpenStreetMap refuses the search', async ({ 
   await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
 });
 
-test('the return date follows the arrival date until it is picked by hand', async ({ page }) => {
+test('one calendar picks the whole trip, a week long until the return is tapped', async ({ page }) => {
   await mockNetwork(page);
   await page.goto('./#/trip/new/IT');
-  await page.getByLabel('3 · PRZYLOT').fill('2019-08-03');
-  await expect(page.getByLabel('POWRÓT')).toHaveValue('2019-08-10');
-  await page.getByLabel('POWRÓT').fill('2019-08-14');
-  await page.getByLabel('3 · PRZYLOT').fill('2019-08-05');
-  await expect(page.getByLabel('POWRÓT')).toHaveValue('2019-08-14');
+  const summary = page.getByRole('button', { name: /^Termin:/ });
+  await pickDates(page, '2019-08-03');
+  await expect(summary).toContainText('03.08.2019 → 10.08.2019');
+  await expect(page.getByText('Teraz stuknij dzień powrotu')).toBeVisible();
+  // A day before the arrival starts the trip again from that day.
+  await page.getByRole('button', { name: '1 sierpnia 2019', exact: true }).click();
+  await expect(summary).toContainText('01.08.2019 → 08.08.2019');
+  await page.getByRole('button', { name: '14 sierpnia 2019', exact: true }).click();
+  await expect(summary).toContainText('01.08.2019 → 14.08.2019');
+  await expect(summary).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('.stamp-preview')).toContainText('01.08 → 14.08');
 });

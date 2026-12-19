@@ -122,3 +122,27 @@ test('a region name that the map search does not know still gets a pin in that r
   expect(trip.lat).toBeLessThan(40);
   expect(trip.lon).toBeLessThan(-24);
 });
+
+test('the map can mark regions instead of whole countries', async ({ page }) => {
+  await seed(page, {
+    trips: [{ id: 't1', iso: 'ES', region: 'Teneryfa', from: '2024-02-01', lat: 28.29, lon: -16.63 }],
+    statuses: [{ iso: 'DE', status: 'visited', score: null }],
+  });
+  await page.goto('./#/map');
+  await expect(page.locator('path.land[data-iso="ES"]').first()).toHaveClass(/visited/);
+  await expect(page.locator('path.region')).toHaveCount(0);
+
+  await page.getByRole('button', { name: 'Regiony' }).click();
+  await expect(page.getByRole('button', { name: 'Regiony' })).toHaveAttribute('aria-pressed', 'true');
+  // Spain is drawn region by region: only the Canaries are lit, the rest of the country is muted.
+  await expect(page.locator('path.region[data-iso="ES"]')).toHaveCount(7);
+  await expect(page.locator('path.region.visited')).toHaveCount(1);
+  await expect(page.locator('path.region.visited')).toHaveAttribute('data-region', 'kanary');
+  await expect(page.locator('path.land[data-iso="ES"]').first()).toHaveClass(/partial/);
+  await expect(page.locator('.ticket-bar')).toContainText('Odwiedzone regiony');
+
+  // The choice is remembered.
+  await page.reload();
+  await expect(page.getByRole('button', { name: 'Regiony' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('path.region.visited')).toHaveCount(1);
+});

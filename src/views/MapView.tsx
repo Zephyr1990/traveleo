@@ -9,7 +9,9 @@ import { TabBar } from '../components/TabBar';
 import { country, COUNTRIES, COUNTRY_COUNT } from '../lib/countries';
 import { COUNTRY_FORMS, plural } from '../lib/format';
 import { hrefs, navigate } from '../lib/router';
+import { hasRegions, loadRegionMap, regionKey, regionsOf } from '../lib/regions';
 import { trips, visited, wished } from '../lib/store';
+import { visitedRegions } from '../lib/tripRegions';
 import { countryShape, mainland, type Shape } from '../lib/world';
 
 /** Map units: the world is W wide at zoom 1. */
@@ -57,6 +59,48 @@ const TINY = COUNTRIES.filter((c) => c.area < 2600 || c.iso === 'TV').map((c) =>
 /** Where the map was left, so coming back from a card does not reset it. */
 let saved: { t: ZoomTransform; zoomOut: boolean } | null = null;
 const HINT_KEY = 'traveleo.mapHintSeen';
+const MODE_KEY = 'traveleo.mapMode';
+
+/** Whole countries, or only the regions with a trip (countries without regions in the app stay whole). */
+type MapMode = 'countries' | 'regions';
+
+function savedMode(): MapMode {
+  try {
+    return localStorage.getItem(MODE_KEY) === 'regions' ? 'regions' : 'countries';
+  } catch {
+    return 'countries';
+  }
+}
+
+function saveMode(mode: MapMode) {
+  try {
+    localStorage.setItem(MODE_KEY, mode);
+  } catch {
+    // Private mode: the choice lasts until the app closes.
+  }
+}
+
+interface RegionPath {
+  key: string;
+  iso: string;
+  id: string;
+  d: string;
+}
+
+const regionPathCache = new Map<string, RegionPath[]>();
+
+/** Region outlines of one country in map units; computed once per country. */
+async function regionPaths(iso: string): Promise<RegionPath[]> {
+  const hit = regionPathCache.get(iso);
+  if (hit) return hit;
+  const map = await loadRegionMap(iso).catch(() => null);
+  const known = new Set(regionsOf(iso).map((r) => r.id));
+  const out = (map?.shapes ?? [])
+    .filter((s) => known.has(s.properties.id))
+    .map((s) => ({ key: regionKey(iso, s.properties.id), iso, id: s.properties.id, d: path(s) ?? '' }));
+  regionPathCache.set(iso, out);
+  return out;
+}
 
 function hintSeen(): boolean {
   try {
@@ -81,6 +125,9 @@ export function MapView() {
   const overlayRef = useRef<SVGGElement>(null);
   const labelRef = useRef<HTMLDivElement>(null);
   const [showHint] = useState(() => !hintSeen());
+  const [mode, setMode] = useState<MapMode>(savedMode);
+  const [regionShapes, setRegionShapes] = useState<RegionPath[]>([]);
+  const vr = visitedRegions.value;
   const v = visited.value;
   const w = wished.value;
   const shapes = useMemo(() => (world ? mapShapes(world) : null), [world]);
@@ -97,6 +144,20 @@ export function MapView() {
         return [{ key, x, y, label: t.region || country(t.iso)?.name || t.iso }];
       });
   }, [trips.value]);
+
+  // Countries split into regions in the app: in region mode they are drawn region by region.
+  const regionIsos = useMemo(() => [...v].filter(hasRegions).sort(), [v]);
+  useEffect(() => {
+    if (mode !== 'regions' || !regionIsos.length) {
+      setRegionShapes([]);
+      return;
+    }
+    let live = true;
+    void Promise.all(regionIsos.map(regionPaths)).then((all) => live && setRegionShapes(all.flat()));
+    return () => {
+      live = false;
+    };
+  }, [mode, regionIsos.join(',')]);
 
   useEffect(() => {
     const svgEl = svgRef.current;
@@ -208,6 +269,12 @@ export function MapView() {
   }, [shapes, world, pins]);
 
   function onTap(e: MouseEvent) {
+    const regionEl = (e.target as Element).closest('[data-region]');
+    if (regionEl) {
+      markHintSeen();
+      navigate(hrefs.region(regionEl.getAttribute('data-iso')!, regionEl.getAttribute('data-region')!));
+      return;
+    }
     const target = (e.target as Element).closest('[data-iso]');
     const iso = target?.getAttribute('data-iso');
     if (!iso) return;
@@ -217,7 +284,15 @@ export function MapView() {
 
   const count = v.size;
   const pct = Math.round((count / COUNTRY_COUNT) * 100);
-  const cls = (iso: string | null) => (!iso ? 'land territory' : v.has(iso) ? 'land visited' : w.has(iso) ? 'land wish' : 'land');
+  const split = mode === 'regions' ? new Set(regionShapes.map((r) => r.iso)) : null;
+  const cls = (iso: string | null) =>
+    !iso ? 'land territory' : split?.has(iso) ? 'land partial' : v.has(iso) ? 'land visited' : w.has(iso) ? 'land wish' : 'land';
+  const regionCount = vr.size;
+  const regionCountries = new Set([...vr].map((k) => k.slice(0, 2))).size;
+  function changeMode(next: MapMode) {
+    setMode(next);
+    saveMode(next);
+  }
 
   return (
     <div class="map-screen">
@@ -225,6 +300,9 @@ export function MapView() {
         <g ref={gRef}>
           {shapes?.map((s, i) => (
             <path key={i} d={s.d} class={cls(s.iso)} data-iso={s.iso ?? undefined} />
+          ))}
+          {regionShapes.map((r) => (
+            <path key={r.key} d={r.d} class={vr.has(r.key) ? 'region visited' : 'region'} data-iso={r.iso} data-region={r.id} />
           ))}
         </g>
         <g ref={overlayRef}>
@@ -267,24 +345,57 @@ export function MapView() {
           </a>
         </div>
         <a class="ticket-bar" href={hrefs.stats()}>
-          <div>
-            <span class="mono-label">Odwiedzone</span>
-            <span class="num">
-              {count} <small>/ {COUNTRY_COUNT} {plural(COUNTRY_COUNT, COUNTRY_FORMS)}</small>
-            </span>
-          </div>
-          <div class="right">
-            <span class="mono-label">Świat</span>
-            <span class="num" style={{ color: 'var(--stamp)' }}>
-              {pct}%
-            </span>
-          </div>
+          {mode === 'countries' ? (
+            <>
+              <div>
+                <span class="mono-label">Odwiedzone</span>
+                <span class="num">
+                  {count} <small>/ {COUNTRY_COUNT} {plural(COUNTRY_COUNT, COUNTRY_FORMS)}</small>
+                </span>
+              </div>
+              <div class="right">
+                <span class="mono-label">Świat</span>
+                <span class="num" style={{ color: 'var(--stamp)' }}>
+                  {pct}%
+                </span>
+              </div>
+            </>
+          ) : (
+            <>
+              <div>
+                <span class="mono-label">Odwiedzone regiony</span>
+                <span class="num">
+                  {regionCount}
+                </span>
+              </div>
+              <div class="right">
+                <span class="mono-label">W krajach</span>
+                <span class="num" style={{ color: 'var(--stamp)' }}>
+                  {regionCountries}
+                </span>
+              </div>
+            </>
+          )}
         </a>
+        <div class="map-mode" role="group" aria-label="Co zaznaczać na mapie">
+          <button type="button" aria-pressed={mode === 'countries'} onClick={() => changeMode('countries')}>
+            Całe kraje
+          </button>
+          <button type="button" aria-pressed={mode === 'regions'} onClick={() => changeMode('regions')}>
+            Regiony
+          </button>
+        </div>
         <div class="legend">
           <span>
             <i class="dot" style={{ background: 'var(--visited)' }} />
-            Odwiedzone
+            {mode === 'regions' ? 'Odwiedzone regiony' : 'Odwiedzone'}
           </span>
+          {mode === 'regions' && (
+            <span>
+              <i class="dot" style={{ background: 'var(--partial)' }} />
+              Reszta kraju
+            </span>
+          )}
           <span>
             <i class="dot" style={{ background: 'var(--wish)' }} />
             Chcę jechać

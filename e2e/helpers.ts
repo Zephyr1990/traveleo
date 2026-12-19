@@ -70,3 +70,20 @@ export async function seed(page: Page, data: Seed): Promise<void> {
   // The app read its data before the seed was written.
   await page.reload();
 }
+
+const MONTHS_GEN = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+
+async function tapDay(page: Page, key: string): Promise<void> {
+  const [y, m, d] = key.split('-').map(Number);
+  await page.getByLabel('Rok', { exact: true }).selectOption(String(y));
+  await page.getByLabel('Miesiąc', { exact: true }).selectOption(String(m - 1));
+  await page.getByRole('button', { name: `${d} ${MONTHS_GEN[m - 1]} ${y}`, exact: true }).click();
+}
+
+/** Picks a trip's dates in the range calendar: arrival, then return if given. */
+export async function pickDates(page: Page, from: string, to?: string): Promise<void> {
+  const summary = page.getByRole('button', { name: /^Termin:/ });
+  if ((await summary.getAttribute('aria-expanded')) !== 'true') await summary.click();
+  await tapDay(page, from);
+  if (to) await tapDay(page, to);
+}
