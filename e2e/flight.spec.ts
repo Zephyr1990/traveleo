@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { mockNetwork, seed } from './helpers';
+import { mockNetwork, pickDates, seed } from './helpers';
 
 test('a return visit gets a "powrót" stamp with the visit number', async ({ page }) => {
   await mockNetwork(page);
@@ -7,7 +7,7 @@ test('a return visit gets a "powrót" stamp with the visit number', async ({ pag
   await page.goto('./#/trip/new/ES');
   await page.getByLabel('2 · REGION (WPISZ DOWOLNIE)').fill('Teneryfa');
   await expect(page.getByText('Znaleziono na mapie')).toBeVisible();
-  await page.getByLabel('3 · PRZYLOT').fill('2025-03-12');
+  await pickDates(page, '2025-03-12');
   await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
   const stamp = page.locator('.flight-stamp');
   await expect(stamp).toContainText('POWRÓT · RETURN');
@@ -24,7 +24,7 @@ test.describe('with motion', () => {
   test('a new trip flies from Warsaw, and a tap skips to the stamp', async ({ page }) => {
     await mockNetwork(page);
     await page.goto('./#/trip/new/KR');
-    await page.getByLabel('3 · PRZYLOT').fill('2026-04-14');
+    await pickDates(page, '2026-04-14');
     await page.getByRole('button', { name: 'Przybij pieczątkę' }).click();
 
     await expect(page.getByText('NOWY WYJAZD ZAPISANY')).toBeVisible();

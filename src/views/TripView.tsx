@@ -1,18 +1,16 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { DateRangePicker, TRIP_DAYS } from '../components/DateRangePicker';
 import { Icon } from '../components/Icon';
 import { Stamp } from '../components/Stamp';
 import { TabBar } from '../components/TabBar';
 import { country, flagUrl, searchCountries } from '../lib/countries';
-import { addDays, isDateKey, todayKey } from '../lib/dates';
+import { addDays, todayKey } from '../lib/dates';
 import { geocodeRegion, type Place } from '../lib/geocode';
 import { hasRegions, labelPoint, loadRegionMap, region as regionByKey, regionKey, regionsOf, regionWord, tripRegionId, type RegionMap } from '../lib/regions';
 import { hrefs, navigate } from '../lib/router';
 import { deleteTrip, saveTrip, setStatus, trips, visited } from '../lib/store';
 
 type Lookup = { state: 'idle' } | { state: 'searching' } | { state: 'found'; place: Place } | { state: 'missing' };
-
-/** Default trip length: the return date starts a week after arrival. */
-const TRIP_DAYS = 7;
 
 export function TripView({ id, iso: presetIso, region: presetRegion = null }: { id: string | null; iso: string | null; region?: string | null }) {
   const existing = id ? trips.value.find((t) => t.id === id) : undefined;
@@ -25,8 +23,6 @@ export function TripView({ id, iso: presetIso, region: presetRegion = null }: { 
   const [regionMap, setRegionMap] = useState<RegionMap | null>(null);
   const [from, setFrom] = useState(existing?.from ?? todayKey());
   const [to, setTo] = useState(existing ? (existing.to ?? '') : addDays(todayKey(), TRIP_DAYS));
-  // The return date follows the arrival date until it is picked by hand, so old trips need no scrolling.
-  const toFollows = useRef(!existing);
   const [lookup, setLookup] = useState<Lookup>(() =>
     existing?.lat != null && existing.lon != null
       ? { state: 'found', place: { lat: existing.lat, lon: existing.lon, name: existing.region } }
@@ -37,14 +33,6 @@ export function TripView({ id, iso: presetIso, region: presetRegion = null }: { 
   const request = useRef(0);
   const pending = useRef<Promise<Lookup> | null>(null);
   const initialKey = useRef(existing ? `${existing.iso}|${existing.region}` : '');
-
-  function changeFrom(value: string) {
-    setFrom(value);
-    if (isDateKey(value) && (toFollows.current || !to)) {
-      toFollows.current = true;
-      setTo(addDays(value, TRIP_DAYS));
-    }
-  }
 
   function runLookup(isoNow: string | null, regionNow: string): Promise<Lookup> {
     const n = ++request.current;
@@ -245,25 +233,18 @@ export function TripView({ id, iso: presetIso, region: presetRegion = null }: { 
             )}
           </div>
 
-          <div class="two-cols">
-            <div class="field">
-              <label for="f-from">3 · PRZYLOT</label>
-              <input id="f-from" class="input mono" type="date" value={from} onInput={(e) => changeFrom((e.target as HTMLInputElement).value)} />
-            </div>
-            <div class="field">
-              <label for="f-to">POWRÓT</label>
-              <input
-                id="f-to"
-                class="input mono"
-                type="date"
-                value={to}
-                min={from}
-                onInput={(e) => {
-                  toFollows.current = false;
-                  setTo((e.target as HTMLInputElement).value);
-                }}
-              />
-            </div>
+          <div class="field">
+            <span class="mono-label" id="f-dates">3 · TERMIN (PRZYLOT → POWRÓT)</span>
+            <DateRangePicker
+              label="Termin"
+              from={from}
+              to={to}
+              initiallyOpen={!existing}
+              onChange={(f, t) => {
+                setFrom(f);
+                setTo(t);
+              }}
+            />
           </div>
 
           <div class="stamp-preview">
